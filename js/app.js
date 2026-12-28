@@ -125,10 +125,13 @@
     });
   }
   function ingest(d) {
-    ALL = (d.items || []).filter(function (i) { return i && i.title && i.url && i.img; });
+    LASTD = d;
+    ALL = mineItems().concat(d.items || []).filter(function (i) { return i && i.title && i.url && i.img; });
     BY = {}; ALL.forEach(function (i) { BY[i.id] = i; i.places = i.places || []; i.topics = i.topics || []; i.also = i.also || []; i.hot = i.hot || 1; });
     UPDATED = d.updated;
   }
+  var LASTD = null;
+  function mineItems() { return (store.get("mine_items", []) || []).map(function (i) { i.scope = "kota"; return i; }); }
   function kota() { return ALL.slice(); }
   function score(i) { var hrs = (Date.now() - new Date(i.published)) / 36e5; return i.hot * 4 + Math.max(0, 24 - hrs) / 3 + (i.strict ? 1 : 0) + (i.places.length ? 1 : 0); }
   function filtered() {
@@ -283,7 +286,7 @@
     var also = it.also.length ? '<div class="tip"><b>dibahas juga oleh</b>' + it.also.map(function (a) { return esc(a.source); }).join(", ") + "</div>" : '<div class="tip none"></div>';
     var ST = ["chrome-06","y2k-04","half-04","retro-12","y2k-06","chrome-07","retro-05","y2k-03"], sk = hash(it.id) % 4 === 0 ? '<img class="stk cs" src="assets/stickers/' + ST[hash(it.id) % ST.length] + '.png" alt="">' : "";
     return '<article class="card ' + (read.has(it.id) ? "read" : "") + '" data-id="' + it.id + '">' + sk + also + '<div class="cph" data-act="zoom" data-id="' + it.id + '">' + art(it, { k: "c" }) + '</div><div class="ctx"><h3><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener" data-act="read" data-id="' + it.id + '" style="text-decoration:inherit">' + esc(it.title) + '</a></h3>' + (it.desc ? '<p class="c-desc">' + esc(it.desc) + "</p>" : "") + '<div class="meta">' +
-      (fresh(it) ? '<span class="pill new">baru</span>' : "") + (it.hot > 1 ? '<span class="pill hot">' + icon("bolt") + it.hot + " media</span>" : "") + '<span class="src">' + esc(it.source) + "</span><span>" + ago(it.published) + "</span>" + (it.kec ? '<span class="pill kec">' + esc(it.kec) + "</span>" : "") + '<span class="pill cat">' + esc(it.cat) + "</span>" + (it.places[0] ? '<button type="button" class="pill loc" data-place="' + esc(it.places[0]) + '" style="cursor:pointer">' + icon("pin") + esc(it.places[0]) + "</button>" : "") + '</div><div class="acts"><button type="button" class="fav ' + (saved.has(it.id) ? "on" : "") + '" data-act="save" data-id="' + it.id + '" aria-label="Simpan" aria-pressed="' + saved.has(it.id) + '">' + icon("heart") + '</button><button type="button" data-act="zoom" data-id="' + it.id + '" aria-label="Perbesar">' + icon("loupe") + '</button><button type="button" data-act="wa" data-id="' + it.id + '" aria-label="Bagikan ke WhatsApp">' + icon("share") + '</button><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener" data-act="read" data-id="' + it.id + '" aria-label="Buka di ' + esc(it.source) + '">' + icon("link") + '</a></div></div><i class="hold-ring"></i></article>';
+      (it.mine ? '<span class="pill new">kirimanmu</span>' : "") + (fresh(it) ? '<span class="pill new">baru</span>' : "") + (it.hot > 1 ? '<span class="pill hot">' + icon("bolt") + it.hot + " media</span>" : "") + '<span class="src">' + esc(it.source) + "</span><span>" + ago(it.published) + "</span>" + (it.kec ? '<span class="pill kec">' + esc(it.kec) + "</span>" : "") + '<span class="pill cat">' + esc(it.cat) + "</span>" + (it.places[0] ? '<button type="button" class="pill loc" data-place="' + esc(it.places[0]) + '" style="cursor:pointer">' + icon("pin") + esc(it.places[0]) + "</button>" : "") + '</div><div class="acts"><button type="button" class="fav ' + (saved.has(it.id) ? "on" : "") + '" data-act="save" data-id="' + it.id + '" aria-label="Simpan" aria-pressed="' + saved.has(it.id) + '">' + icon("heart") + '</button><button type="button" data-act="zoom" data-id="' + it.id + '" aria-label="Perbesar">' + icon("loupe") + '</button><button type="button" data-act="wa" data-id="' + it.id + '" aria-label="Bagikan ke WhatsApp">' + icon("share") + '</button><a href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener" data-act="read" data-id="' + it.id + '" aria-label="Buka di ' + esc(it.source) + '">' + icon("link") + '</a></div></div><i class="hold-ring"></i></article>';
   }
   function renderFeed() {
     viewList = filtered();
@@ -450,6 +453,79 @@
   function reload(manual) {
     return load().then(function (d) { ingest(d); renderAll(); if (manual) toast("berita dimuat ulang"); }).catch(function () { if (manual) toast("gagal memuat, coba lagi"); else $("#feed").innerHTML = '<p class="empty">Data berita belum bisa dimuat. Jalankan scripts/fetch_news.py dulu, atau tunggu pembaruan otomatis.</p>'; });
   }
+
+
+  /* ---------- kirim berita (tersimpan di browser pengirim) ---------- */
+  var subImg = "", subLinkData = null;
+  function subOpen(o) { $("#sub").hidden = !o; if (o) { subList(); var t = $("#sm_time"); if (t && !t.value) { var n = new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 16); t.value = n; } } }
+  function subTab(k) { $$("[data-subtab]").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-subtab") === k); }); $("#subLink").hidden = k !== "link"; $("#subManual").hidden = k !== "manual"; }
+  function subSave(it) {
+    var L = store.get("mine_items", []) || []; L.unshift(it); L = L.slice(0, 30);
+    try { localStorage.setItem("bts_mine_items", JSON.stringify(L)); } catch (e) { toast("penyimpanan browser penuh, hapus kiriman lama"); return false; }
+    if (LASTD) { ingest(LASTD); renderAll(); } subList(); return true;
+  }
+  function subList() {
+    var L = store.get("mine_items", []) || [];
+    $("#subList").innerHTML = L.length ? "<b>kiriman saya (" + L.length + ")</b>" + L.map(function (i) { return '<div class="sub-row"><span>' + esc(i.title.slice(0, 60)) + '</span><button type="button" class="mini" data-subdel="' + esc(i.id) + '">hapus</button></div>'; }).join("") : "";
+  }
+  function shrink(src, cb) {
+    var im = new Image(); im.crossOrigin = "anonymous";
+    im.onload = function () { try { var w = Math.min(720, im.naturalWidth), h = Math.round(im.naturalHeight * w / im.naturalWidth), c = document.createElement("canvas"); c.width = w; c.height = h; c.getContext("2d").drawImage(im, 0, 0, w, h); cb(c.toDataURL("image/jpeg", 0.74)); } catch (e) { cb(null); } };
+    im.onerror = function () { cb(null); }; im.src = src;
+  }
+  function fileToData(f, cb) { var r = new FileReader(); r.onload = function () { shrink(r.result, cb); }; r.onerror = function () { cb(null); }; r.readAsDataURL(f); }
+  function hostOf(u) { try { return new URL(u).hostname.replace(/^www\./, ""); } catch (e) { return ""; } }
+  function subFetch() {
+    var u = $("#sl_url").value.trim(), note = $("#slNote"), prev = $("#slPrev");
+    if (!/^https?:\/\//i.test(u)) { note.textContent = "Tempel link lengkap yang diawali https://"; return; }
+    note.textContent = "mengambil berita..."; prev.hidden = true; subLinkData = null;
+    fetch("https://api.microlink.io/?url=" + encodeURIComponent(u)).then(function (r) { return r.json(); }).then(function (j) {
+      if (j.status !== "success" || !j.data || !j.data.title) throw 0;
+      var d = j.data, img = d.image && d.image.url;
+      subLinkData = { title: d.title, desc: (d.description || "").slice(0, 300), source: d.publisher || hostOf(u), url: d.url || u, published: d.date || new Date().toISOString(), img: img || "" };
+      var show = function (im) {
+        subLinkData.img = im || ""; subLinkData.imgOk = !!im;
+        prev.innerHTML = (im ? '<img src="' + esc(im) + '" alt="" referrerpolicy="no-referrer">' : "") + "<div><b>" + esc(d.title) + "</b><small>" + esc(subLinkData.source) + "</small></div>" +
+          (im ? "" : '<label class="fld"><span>Foto tidak ditemukan, unggah foto *</span><input type="file" id="sl_img" accept="image/*"></label>') + '<button type="button" class="btn" id="slOk">tayangkan</button>';
+        prev.hidden = false; note.textContent = "";
+      };
+      if (!img) return show("");
+      shrink(img, function (data) { show(data || img); });
+    }).catch(function () { note.textContent = "Link tidak bisa dibaca otomatis. Pakai tab isi manual."; });
+  }
+  function subPublishLink() {
+    var d = subLinkData; if (!d) return;
+    var go = function (img) {
+      if (!img) { $("#slNote").textContent = "Foto wajib ada."; return; }
+      var ok = subSave({ id: "m" + Date.now(), title: d.title, source: d.source, domain: hostOf(d.url), url: d.url, published: d.published, cat: "Umum", kec: "", places: [], topics: [], strict: true, hot: 1, img: img, desc: d.desc, mine: true });
+      if (ok) { toast("berita ditayangkan di browser ini"); $("#slPrev").hidden = true; $("#sl_url").value = ""; subLinkData = null; subOpen(false); goTo("terbaru"); }
+    };
+    var fi = $("#sl_img");
+    if (d.img) go(d.img); else if (fi && fi.files[0]) fileToData(fi.files[0], function (x) { go(x); }); else go("");
+  }
+  function subPublishManual(e) {
+    e.preventDefault();
+    var f = $("#sm_img").files[0], note = $("#smNote"); if (!f) { note.textContent = "Foto wajib ada."; return; }
+    var title = $("#sm_title").value.trim(), place = $("#sm_place").value.trim();
+    fileToData(f, function (img) {
+      if (!img) { note.textContent = "Foto tidak bisa dibaca."; return; }
+      var id = "m" + Date.now(), t = $("#sm_time").value;
+      var ok = subSave({ id: id, title: title, source: $("#sm_src").value.trim() || "Laporan pribadi", domain: "", url: location.origin + location.pathname + "#" + id, published: t ? new Date(t + ":00+07:00").toISOString() : new Date().toISOString(), cat: $("#sm_cat").value || "Umum", kec: $("#sm_kec").value, places: place ? [place] : [], topics: [], strict: true, hot: 1, img: img, desc: $("#sm_desc").value.trim(), mine: true });
+      if (ok) { toast("berita ditayangkan di browser ini"); $("#subManual").reset(); note.textContent = ""; subOpen(false); goTo("terbaru"); }
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var t = e.target, el;
+    if (t.closest("[data-sub=open]")) { e.preventDefault(); subOpen(true); return; }
+    if (t.closest("#subClose")) { subOpen(false); return; }
+    if (t.id === "sub") { subOpen(false); return; }
+    if ((el = t.closest("[data-subtab]"))) { subTab(el.getAttribute("data-subtab")); return; }
+    if (t.closest("#slGet")) { subFetch(); return; }
+    if (t.closest("#slOk")) { subPublishLink(); return; }
+    if ((el = t.closest("[data-subdel]"))) { var id = el.getAttribute("data-subdel"); store.set("mine_items", (store.get("mine_items", []) || []).filter(function (i) { return i.id !== id; })); if (LASTD) { ingest(LASTD); renderAll(); } subList(); return; }
+  });
+  document.addEventListener("submit", function (e) { if (e.target.id === "subManual") subPublishManual(e); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !$("#sub").hidden) subOpen(false); });
 
   drawLogo(); hydrate(document); buildStart(); tick(); setInterval(tick, 20000);
   renderWeather();
