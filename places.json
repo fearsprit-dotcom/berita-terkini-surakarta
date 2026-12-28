@@ -1,0 +1,678 @@
+{
+ "places": [
+  {
+   "name": "Stadion Manahan",
+   "type": "Olahraga",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Stadion Manahan",
+    "Manahan"
+   ]
+  },
+  {
+   "name": "Stadion Sriwedari",
+   "type": "Olahraga",
+   "kec": "Laweyan",
+   "aliases": [
+    "Stadion Sriwedari",
+    "Sriwedari"
+   ]
+  },
+  {
+   "name": "Jl. Slamet Riyadi",
+   "type": "Jalan",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Slamet Riyadi"
+   ]
+  },
+  {
+   "name": "Bandara Adi Soemarmo",
+   "type": "Transportasi",
+   "kec": "",
+   "aliases": [
+    "Adi Soemarmo",
+    "Adisumarmo",
+    "Adi Sumarmo",
+    "Bandara Solo"
+   ]
+  },
+  {
+   "name": "Jl. Ahmad Yani",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Ahmad Yani Solo",
+    "Jalan Ahmad Yani Solo"
+   ]
+  },
+  {
+   "name": "Jl. Veteran",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Jalan Veteran Solo",
+    "Jl. Veteran Solo"
+   ]
+  },
+  {
+   "name": "Jl. Gatot Subroto",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Gatot Subroto Solo"
+   ]
+  },
+  {
+   "name": "Jl. Kapten Mulyadi",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Kapten Mulyadi"
+   ]
+  },
+  {
+   "name": "Jl. Dr. Radjiman",
+   "type": "Jalan",
+   "kec": "Laweyan",
+   "aliases": [
+    "Dr. Radjiman",
+    "Jalan Radjiman"
+   ]
+  },
+  {
+   "name": "Jl. Yos Sudarso",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Yos Sudarso Solo"
+   ]
+  },
+  {
+   "name": "Jl. Brigjen Katamso",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Katamso"
+   ]
+  },
+  {
+   "name": "Jl. Monginsidi",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Monginsidi Solo"
+   ]
+  },
+  {
+   "name": "Jl. Kolonel Sutarto",
+   "type": "Jalan",
+   "kec": "Jebres",
+   "aliases": [
+    "Kolonel Sutarto"
+   ]
+  },
+  {
+   "name": "Jl. Honggowongso",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Honggowongso"
+   ]
+  },
+  {
+   "name": "Jl. Gajah Mada",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Gajah Mada Solo"
+   ]
+  },
+  {
+   "name": "Balai Kota",
+   "type": "Pemerintahan",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Balai Kota Solo",
+    "Balai Kota Surakarta",
+    "Balaikota Solo",
+    "Kantor Wali Kota Solo"
+   ]
+  },
+  {
+   "name": "DPRD Solo",
+   "type": "Pemerintahan",
+   "kec": "",
+   "aliases": [
+    "DPRD Solo",
+    "DPRD Surakarta",
+    "DPRD Kota Surakarta",
+    "DPRD Kota Solo"
+   ]
+  },
+  {
+   "name": "Polresta Surakarta",
+   "type": "Pemerintahan",
+   "kec": "",
+   "aliases": [
+    "Polresta Surakarta",
+    "Polresta Solo",
+    "Mapolresta Surakarta"
+   ]
+  },
+  {
+   "name": "PN Surakarta",
+   "type": "Pemerintahan",
+   "kec": "",
+   "aliases": [
+    "Pengadilan Negeri Surakarta",
+    "PN Surakarta",
+    "PN Solo"
+   ]
+  },
+  {
+   "name": "Pasar Gede",
+   "type": "Pasar",
+   "kec": "Jebres",
+   "aliases": [
+    "Pasar Gede"
+   ]
+  },
+  {
+   "name": "Pasar Klewer",
+   "type": "Pasar",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Pasar Klewer",
+    "Klewer"
+   ]
+  },
+  {
+   "name": "Pasar Legi",
+   "type": "Pasar",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Pasar Legi Solo",
+    "Pasar Legi Surakarta"
+   ]
+  },
+  {
+   "name": "Pasar Nusukan",
+   "type": "Pasar",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Pasar Nusukan"
+   ]
+  },
+  {
+   "name": "Pasar Kembang",
+   "type": "Pasar",
+   "kec": "",
+   "aliases": [
+    "Pasar Kembang Solo",
+    "Pasar Kembang Surakarta"
+   ]
+  },
+  {
+   "name": "Pasar Notoharjo",
+   "type": "Pasar",
+   "kec": "Jebres",
+   "aliases": [
+    "Notoharjo"
+   ]
+  },
+  {
+   "name": "Pasar Triwindu",
+   "type": "Pasar",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Triwindu",
+    "Windujenar"
+   ]
+  },
+  {
+   "name": "Pasar Harjodaksino",
+   "type": "Pasar",
+   "kec": "",
+   "aliases": [
+    "Harjodaksino"
+   ]
+  },
+  {
+   "name": "Pasar Singosaren",
+   "type": "Pasar",
+   "kec": "",
+   "aliases": [
+    "Singosaren"
+   ]
+  },
+  {
+   "name": "Ngarsopuro",
+   "type": "Pasar",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Ngarsopuro"
+   ]
+  },
+  {
+   "name": "PGS",
+   "type": "Pasar",
+   "kec": "",
+   "aliases": [
+    "Pusat Grosir Solo",
+    "PGS Solo",
+    "Pasar PGS"
+   ]
+  },
+  {
+   "name": "Solo Paragon",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Solo Paragon",
+    "Paragon Mall Solo"
+   ]
+  },
+  {
+   "name": "Solo Grand Mall",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Solo Grand Mall",
+    "SGM Solo",
+    "Neo SGM"
+   ]
+  },
+  {
+   "name": "Solo Square",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Solo Square"
+   ]
+  },
+  {
+   "name": "The Park Mall",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "The Park Mall Solo",
+    "The Park Solo"
+   ]
+  },
+  {
+   "name": "Transmart Solo",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Transmart Solo",
+    "Transmart Surakarta",
+    "Transmart Pabelan"
+   ]
+  },
+  {
+   "name": "Hartono Mall",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Hartono Mall Solo",
+    "Hartono Solo"
+   ]
+  },
+  {
+   "name": "Luwes",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Luwes Solo",
+    "Luwes Gentan"
+   ]
+  },
+  {
+   "name": "Beteng Trade Center",
+   "type": "Mal",
+   "kec": "",
+   "aliases": [
+    "Beteng Solo",
+    "Beteng Trade Center"
+   ]
+  },
+  {
+   "name": "UNS",
+   "type": "Kampus",
+   "kec": "Jebres",
+   "aliases": [
+    "UNS",
+    "Universitas Sebelas Maret"
+   ]
+  },
+  {
+   "name": "UMS",
+   "type": "Kampus",
+   "kec": "",
+   "aliases": [
+    "UMS",
+    "Universitas Muhammadiyah Surakarta"
+   ]
+  },
+  {
+   "name": "ISI Surakarta",
+   "type": "Kampus",
+   "kec": "",
+   "aliases": [
+    "ISI Surakarta",
+    "ISI Solo"
+   ]
+  },
+  {
+   "name": "UDB",
+   "type": "Kampus",
+   "kec": "",
+   "aliases": [
+    "Universitas Duta Bangsa",
+    "UDB Solo",
+    "UDB Surakarta"
+   ]
+  },
+  {
+   "name": "UBS",
+   "type": "Kampus",
+   "kec": "",
+   "aliases": [
+    "Universitas Batik Surakarta",
+    "UBS Solo"
+   ]
+  },
+  {
+   "name": "RS Moewardi",
+   "type": "Kesehatan",
+   "kec": "Jebres",
+   "aliases": [
+    "Moewardi",
+    "RSDM"
+   ]
+  },
+  {
+   "name": "RS dr. Oen",
+   "type": "Kesehatan",
+   "kec": "",
+   "aliases": [
+    "RS Oen",
+    "dr. Oen",
+    "RS dr Oen"
+   ]
+  },
+  {
+   "name": "RS PKU Solo",
+   "type": "Kesehatan",
+   "kec": "",
+   "aliases": [
+    "PKU Muhammadiyah Surakarta",
+    "PKU Solo"
+   ]
+  },
+  {
+   "name": "RS Kustati",
+   "type": "Kesehatan",
+   "kec": "",
+   "aliases": [
+    "Kustati"
+   ]
+  },
+  {
+   "name": "Stasiun Solo Balapan",
+   "type": "Transportasi",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Stasiun Balapan",
+    "Solo Balapan"
+   ]
+  },
+  {
+   "name": "Stasiun Purwosari",
+   "type": "Transportasi",
+   "kec": "Laweyan",
+   "aliases": [
+    "Stasiun Purwosari",
+    "Purwosari"
+   ]
+  },
+  {
+   "name": "Stasiun Solo Jebres",
+   "type": "Transportasi",
+   "kec": "Jebres",
+   "aliases": [
+    "Stasiun Jebres",
+    "Solo Jebres"
+   ]
+  },
+  {
+   "name": "Terminal Tirtonadi",
+   "type": "Transportasi",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Tirtonadi"
+   ]
+  },
+  {
+   "name": "Keraton Surakarta",
+   "type": "Budaya",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Keraton Solo",
+    "Keraton Surakarta",
+    "Kraton Solo",
+    "Keraton Kasunanan",
+    "Kasunanan Surakarta"
+   ]
+  },
+  {
+   "name": "Mangkunegaran",
+   "type": "Budaya",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Mangkunegaran",
+    "Pura Mangkunegaran"
+   ]
+  },
+  {
+   "name": "Taman Balekambang",
+   "type": "Wisata",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Balekambang"
+   ]
+  },
+  {
+   "name": "Taman Sriwedari",
+   "type": "Wisata",
+   "kec": "Laweyan",
+   "aliases": [
+    "Taman Sriwedari"
+   ]
+  },
+  {
+   "name": "Kampung Batik Laweyan",
+   "type": "Wisata",
+   "kec": "Laweyan",
+   "aliases": [
+    "Kampung Batik Laweyan",
+    "Kampung Laweyan"
+   ]
+  },
+  {
+   "name": "Kampung Batik Kauman",
+   "type": "Wisata",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Kauman Solo",
+    "Kampung Kauman"
+   ]
+  },
+  {
+   "name": "Benteng Vastenburg",
+   "type": "Wisata",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Vastenburg"
+   ]
+  },
+  {
+   "name": "Museum Radya Pustaka",
+   "type": "Wisata",
+   "kec": "Banjarsari",
+   "aliases": [
+    "Radya Pustaka"
+   ]
+  },
+  {
+   "name": "Galabo",
+   "type": "Wisata",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Galabo",
+    "Gladag Langen Bogan"
+   ]
+  },
+  {
+   "name": "Solo Safari",
+   "type": "Wisata",
+   "kec": "",
+   "aliases": [
+    "Solo Safari",
+    "Solo Zoo",
+    "Taman Satwa Taru Jurug",
+    "TSTJ"
+   ]
+  },
+  {
+   "name": "Lokananta",
+   "type": "Budaya",
+   "kec": "",
+   "aliases": [
+    "Lokananta"
+   ]
+  },
+  {
+   "name": "Solo Technopark",
+   "type": "Wisata",
+   "kec": "",
+   "aliases": [
+    "Solo Technopark",
+    "Technopark Solo"
+   ]
+  },
+  {
+   "name": "Masjid Agung Surakarta",
+   "type": "Ibadah",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Masjid Agung Solo",
+    "Masjid Agung Surakarta"
+   ]
+  },
+  {
+   "name": "Jembatan Jurug",
+   "type": "Jalan",
+   "kec": "Jebres",
+   "aliases": [
+    "Jembatan Jurug",
+    "Jurug"
+   ]
+  },
+  {
+   "name": "Bengawan Solo",
+   "type": "Alam",
+   "kec": "",
+   "aliases": [
+    "Bengawan Solo"
+   ]
+  },
+  {
+   "name": "Underpass Makamhaji",
+   "type": "Jalan",
+   "kec": "",
+   "aliases": [
+    "Makamhaji"
+   ]
+  },
+  {
+   "name": "Kelurahan Tipes",
+   "type": "Alam",
+   "kec": "Serengan",
+   "aliases": [
+    "Tipes"
+   ]
+  },
+  {
+   "name": "Kelurahan Sangkrah",
+   "type": "Alam",
+   "kec": "Pasar Kliwon",
+   "aliases": [
+    "Sangkrah"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "name": "Banjir",
+   "re": "banjir|luapan|tergenang|rendam|bengawan solo meluap"
+  },
+  {
+   "name": "Kebakaran",
+   "re": "kebakaran|terbakar|api melahap|damkar|pemadam"
+  },
+  {
+   "name": "Kecelakaan",
+   "re": "kecelakaan|tabrakan|tabrak|laka |tewas di jalan|kereta tertabrak"
+  },
+  {
+   "name": "Macet & Parkir",
+   "re": "macet|kemacetan|parkir liar|parkir|rekayasa lalu lintas|jalan ditutup|penutupan jalan"
+  },
+  {
+   "name": "PKL & Relokasi",
+   "re": "pkl|relokasi|pedagang kaki lima|penertiban|satpol pp"
+  },
+  {
+   "name": "Persis Solo",
+   "re": "persis solo|laskar sambernyawa|persis"
+  },
+  {
+   "name": "Keraton & Adat",
+   "re": "keraton|sekaten|grebeg|kirab|malam 1 suro|jamasan|pakubuwana|paku buwono|sinuhun"
+  },
+  {
+   "name": "Demo",
+   "re": "demo|unjuk rasa|aksi massa|orasi|mahasiswa turun"
+  },
+  {
+   "name": "Narkoba",
+   "re": "narkoba|sabu|ganja|pil koplo|bnn"
+  },
+  {
+   "name": "Kejahatan Jalanan",
+   "re": "begal|jambret|curanmor|pencurian motor|perampokan|tawuran|klitih"
+  },
+  {
+   "name": "MBG",
+   "re": "mbg|makan bergizi gratis|keracunan makanan|keracunan mbg"
+  },
+  {
+   "name": "Harga & Sembako",
+   "re": "harga cabai|harga beras|harga sembako|harga bawang|inflasi|operasi pasar"
+  },
+  {
+   "name": "Viral",
+   "re": "viral|heboh|ramai dibicarakan|warganet|netizen"
+  },
+  {
+   "name": "Nataru",
+   "re": "nataru|natal|tahun baru|libur akhir tahun|malam pergantian tahun"
+  },
+  {
+   "name": "Event & Festival",
+   "re": "festival|solo menari|konser|pameran|karnaval|marathon|fun run|hut kota|cfd|car free day"
+  }
+ ]
+}
