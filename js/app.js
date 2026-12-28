@@ -250,8 +250,20 @@
       }).then(drawWeather).catch(function () { $("#weatherBody").innerHTML = '<p class="mut">Cuaca belum termuat. Cek lagi nanti.</p>'; });
     });
   }
-  function renderBanner() {
-    $("#banner").innerHTML = '<img class="stk b1" src="assets/stickers/chrome-05.png" alt=""><img class="stk b2" src="assets/stickers/y2k-09.png" alt=""><img class="stk b3" src="assets/stickers/half-06.png" alt=""><div><h2>Solo hari ini</h2><button class="btn pink" type="button" data-go="semua" style="margin-top:14px">baca semua berita ' + icon("arrow") + "</button></div>";
+  var MK = { tab: "indeks" };
+  function fmtNum(v, cur) { if (v == null) return "-"; var d = Math.abs(v) >= 1000 ? 0 : Math.abs(v) >= 1 ? 2 : 4; return (cur === "USD" && Math.abs(v) < 1e6 ? "$" : "") + v.toLocaleString("en-US", { maximumFractionDigits: d, minimumFractionDigits: Math.abs(v) < 1000 && Math.abs(v) >= 1 ? 2 : 0 }); }
+  function fmtCap(v) { if (!v) return "-"; var u = [[1e12, "T"], [1e9, "M"], [1e6, "Jt"]]; for (var i = 0; i < u.length; i++) if (v >= u[i][0]) return "$" + (v / u[i][0]).toFixed(v / u[i][0] >= 100 ? 0 : 2) + " " + u[i][1]; return "$" + Math.round(v); }
+  function drawMarket(d) {
+    var tabs = [["indeks", "indeks"], ["saham", "saham besar"], ["kripto", "kripto"], ["lain", "kurs dan emas"]], rows = d[MK.tab] || [], cap = MK.tab === "saham" || MK.tab === "kripto";
+    $("#marketBody").innerHTML = '<div class="mk-tabs" role="tablist">' + tabs.map(function (t) { return '<button type="button" role="tab" aria-selected="' + (MK.tab === t[0]) + '" class="fchip ' + (MK.tab === t[0] ? "on" : "") + '" data-mk="' + t[0] + '">' + t[1] + "</button>"; }).join("") + "</div>" +
+      '<table class="mk"><thead><tr><th>nama</th><th>harga</th><th>perubahan</th>' + (cap ? "<th>kap. pasar</th>" : "") + "</tr></thead><tbody>" +
+      rows.map(function (r) { var up = (r.c || 0) >= 0, c = r.c == null ? "-" : (up ? "&#9650; +" : "&#9660; ") + r.c.toFixed(2) + "%"; return "<tr><td><b>" + esc(r.n) + "</b><small>" + esc(r.s) + "</small></td><td>" + fmtNum(r.p, r.cur) + '</td><td class="' + (r.c == null ? "" : up ? "up" : "dn") + '">' + c + "</td>" + (cap ? "<td>" + fmtCap(r.m) + "</td>" : "") + "</tr>"; }).join("") +
+      '</tbody></table><p class="wx-src">Tertunda dan hanya informasi, bukan saran investasi. Sumber: Yahoo Finance, CoinGecko &middot; data ' + new Date(d.saved).toLocaleString("id-ID", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) + "</p>";
+  }
+  function renderMarket() {
+    fetch("data/market.json").then(function (r) { if (!r.ok) throw 0; return r.json(); }).catch(function () {
+      return new Promise(function (res, rej) { if (window.MARKET_DATA) return res(window.MARKET_DATA); var s = document.createElement("script"); s.src = "data/market.js"; s.onload = function () { res(window.MARKET_DATA); }; s.onerror = rej; document.head.appendChild(s); });
+    }).then(function (d) { window.__MK = d; drawMarket(d); }).catch(function () { $("#marketBody").innerHTML = '<p class="mut">Data pasar belum termuat.</p>'; });
   }
   function renderMine() {
     var last = recent.map(function (id) { return BY[id]; }).filter(Boolean)[0];
@@ -280,7 +292,7 @@
     $("#feedCount").textContent = "menampilkan " + part.length + " dari " + viewList.length;
     $("#btnMore").hidden = part.length >= viewList.length;
   }
-  function renderAll() { renderTicker(); renderCats(); renderWelcome(); renderHero(); renderMsg(); renderPlayer(); renderSticky(); renderWa(); renderNew(); renderPlaces(); renderQueue(); renderBanner(); renderMine(); renderFilters(); renderFeed(); hydrate(document); }
+  function renderAll() { renderTicker(); renderCats(); renderWelcome(); renderHero(); renderMsg(); renderPlayer(); renderSticky(); renderWa(); renderNew(); renderPlaces(); renderQueue(); renderMine(); renderFilters(); renderFeed(); hydrate(document); }
   function refreshFilterViews() { renderCats(); renderPlaces(); renderFilters(); renderFeed(); hydrate(document); }
 
   /* ---------- penampil zoom ---------- */
@@ -388,6 +400,7 @@
     if (t.id === "msgOk") { lastVisit = new Date().toISOString(); store.set("last", lastVisit); $("#winPesan").classList.add("closed"); closedWins.add("pesan"); renderTasks(); $("#trayNew").textContent = ""; return; }
     if (t.closest("#btnQuick")) return openQuick();
     if (t.closest("#btnReload")) { return reload(true); }
+    if ((el = t.closest("[data-mk]")) && window.__MK) { MK.tab = el.getAttribute("data-mk"); drawMarket(window.__MK); return; }
     if (t.closest("#btnMore")) { S.shown += 25; renderFeed(); hydrate($("#feed")); return; }
     if ((el = t.closest("[data-mode]"))) {
       var md = el.getAttribute("data-mode"); $$("#heroChips button").forEach(function (b) { b.classList.toggle("on", b === el); });
@@ -440,6 +453,7 @@
 
   drawLogo(); hydrate(document); buildStart(); tick(); setInterval(tick, 20000);
   renderWeather();
+  renderMarket();
   reload(false).then(function () {
     setInterval(function () { reload(false); }, 10 * 60 * 1000);
     window.addEventListener("pagehide", function () { store.set("last", new Date().toISOString()); });

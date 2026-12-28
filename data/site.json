@@ -1119,10 +1119,72 @@
     {
      "t": "section",
      "a": {
-      "class": "banner",
-      "aria-label": "Sambutan",
-      "id": "banner"
-     }
+      "class": "win t-mint market",
+      "data-win": "pasar",
+      "id": "pasar"
+     },
+     "c": [
+      {
+       "t": "div",
+       "a": {
+        "class": "tb"
+       },
+       "c": [
+        {
+         "t": "svg",
+         "a": {
+          "data-i": "globe"
+         }
+        },
+        {
+         "t": "b",
+         "c": [
+          "pasar dunia"
+         ]
+        },
+        {
+         "t": "span",
+         "a": {
+          "class": "ctl"
+         },
+         "c": [
+          {
+           "t": "button",
+           "a": {
+            "data-c": "min",
+            "aria-label": "Ciutkan"
+           }
+          },
+          {
+           "t": "button",
+           "a": {
+            "data-c": "close",
+            "aria-label": "Tutup"
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "t": "div",
+       "a": {
+        "class": "wb",
+        "id": "marketBody"
+       },
+       "c": [
+        {
+         "t": "p",
+         "a": {
+          "class": "mut"
+         },
+         "c": [
+          "memuat data pasar..."
+         ]
+        }
+       ]
+      }
+     ]
     },
     {
      "t": "section",

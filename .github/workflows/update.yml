@@ -19,6 +19,7 @@ jobs:
       - run: pip install pillow
       - run: python scripts/fetch_news.py
       - run: python scripts/cache_images.py
+      - run: python scripts/fetch_market.py || true
       - name: Simpan data
         run: |
           git config user.name "berita-bot"
