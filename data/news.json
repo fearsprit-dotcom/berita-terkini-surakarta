@@ -1,96 +1,1040 @@
 {
- "updated": "2026-12-28T17:25:21Z",
+ "updated": "2026-12-29T01:11:15Z",
  "count": 450,
  "items": [
   {
-   "title": "Jadwal KRL Jogja ke Solo Berlaku 29 Desember 2026 hingga 3 Januari 2027, Harga Rp 8.000",
-   "source": "Tribunambon.com",
-   "domain": "ambon.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFItUGQ1Y0NHWFRNV3l4Sld3YllPZ055WndWM2dGNGctU3lkVVJka01QeDQzXzV0ajRHZ2hCMFNQYWJ6aXJ2cUxwcTgtdGI5Zzk3T3VwVEdrYllicEs3SkFEbjJmT1hyc01ZNF9DdW03QmJtQ2JiSnZZb1lncXBRaDM1THdTYThSaVZwd1NZQnJLaFFiOFBNOHJlOHJSOWxFU1RiMGVxYXpGOHAta2t6SVN4R1lIbXhGOEFqZ21zd0tjcjNSLVVV?oc=5",
-   "published": "2026-12-28T17:07:03Z",
+   "title": "Studi Tiru Sekolah ke SD Muhammadiyah PK Solo, Tim Metro Pelajari Budaya Mutu dan Kesejahteraan Guru",
+   "source": "PWM Jateng",
+   "domain": "pwmjateng.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnkteFpyalg4a1k3VXVqSGFkXzd3ZUlIX0pmcFgyWHRpbEhKWmYxVm1lYUZFR2dEVEIwc3lPTEw4NHRyS3p0dFVWWllSX19kS1oyRVpPNzc4cUlUR0NxUHhpQTdsSTlWLUlWWkdiem15LWtOVUZTcFN5ZGpCQW45cGVIR3dZS0lWY2JrVENwa1hfbjBPb0YzZkdsQXZ2WHYwZi1ZWjJTMElJRXl5RnRRMHRsbGhpMk00d2RGajNQTQ?oc=5",
+   "published": "2026-12-29T01:08:41Z",
+   "cat": "Budaya & Wisata",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "Pikiran Rakyat Solo Raya",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRkk1Zm4zLVdjbzl4RHNEUXhjVEFVcGVxSTFLRUItWTAydnkyZDdadmZTcnJ4eHM3dkwzWDVmMk1TREYxaml6U2NMT0tvaVdwLWJwcUJEMUhuV3MwUjdvTnAtTG1UTkpZUTlZeFhRRS1nUm8xb2dCbm4wcnR5RlY3SmFjRlJ5UTJFdkxieGQ5eGlRM1BXOUNxUW9iNWpGRkJXVG9ONDJXRUpBU29JM3o5Mkl1cDBMbDdnN2xtR0VWbFlRUENTMW1BblIwaldxMzM5MVlqS0piM3FOeTExdFBIRV9wbU1udjFPTzlSYk5mTU40T0Q0c21GRG5PN1U?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "adcc8ccd29",
+   "src": "https://pwmjateng.com/studi-tiru-sekolah-ke-sd-muhammadiyah-pk-solo-tim-metro-pelajari-budaya-mutu-dan-kesejahteraan-guru/",
+   "img": "data/img/adcc8ccd29.jpg",
+   "desc": "Studi tiru sekolah SD Muhammadiyah Metro Pusat ke Solo mengupas budaya mutu, kesejahteraan guru, dan strategi TKA.",
+   "img0": "https://pwmjateng.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-16.20.11.jpeg"
+  },
+  {
+   "title": "Prakiraan Cuaca Kota Solo Hari Ini Selasa 29 Desember 2026: Hujan Petir",
+   "source": "Tribunsolo.com",
+   "domain": "solo.tribunnews.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZGJOOFhFSUdQdEtfY0tFVmxPUmhUUzV1NDI2Q3pqRzY4Y3ZuMXNIalRuRDdxVVRGSmlOamo4OTRITDJDZmlfR2EzdXAzazdWV2FYTS1aV2tCNm95b19ZdTBZaFhtbDBlU1FtNWJVT2hES05vUzdvZDFhQUJlNW9zakNrX3BFTGF5el9YWVdfQ2F1UF9sOGtjUE1FTllfa3RnM2lhZWdfbmZyWG5LY2pj?oc=5",
+   "published": "2026-12-29T01:06:53Z",
+   "cat": "Bencana & Cuaca",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 2,
+   "id": "45e51b4c8c",
+   "src": "https://solo.tribunnews.com/solo/356389/prakiraan-cuaca-kota-solo-hari-ini-selasa-29-desember-2026-hujan-petir",
+   "img": "",
+   "desc": "",
+   "tries": 1
+  },
+  {
+   "title": "Solo Siapkan Lima Strong Point untuk Amankan Malam Tahun Baru 2027",
+   "source": "Inilahjateng",
+   "domain": "inilahjateng.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGRmV0FwRm0zcWRvUkN2WlBrWmx5VlJjNkpQMzRLLWRYdk5LNGRvNlVlRGdIQTNXb2lRQkp2UFNRaUE1M3pHcjNmdU9pbm9YTm9fTmw3SlhmTk13RFUxZXBzcFVTWG0yNFpST3NSTlRNWnhHbldWNF9pLUNIQTJkT1JHSEJWTkxmekZZSmU2Q18weVFhUFE4?oc=5",
+   "published": "2026-12-29T01:04:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Nataru"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "65bc6893a4",
+   "src": "https://inilahjateng.com/solo-siapkan-lima-strong-point-untuk-amankan-malam-tahun-baru-2027/",
+   "tries": 1
+  },
+  {
+   "title": "Tabrakan Hiace dan Truk di Tol Batang Tewaskan Tiga Warga Klaten",
+   "source": "MediaKompeten",
+   "domain": "mediakompeten.co.id",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMF9vSDB0dVVTcWhuYnpCWmNRUHRaLVBvOHhjaXg0UWJnYTM3UWN6alY2LU5hLWdsNGRVVlpDbmRZQnNqUVdVUm5teDJheGxtcnVLd2tnem5QVTFFdDA5bDhVZ0hLdU9ZdVprNWxNcTkzZFBUUmQyUTRkSlFFZzkwRTVMS2RrR3F2d1M1anRPRENBVkFzSWtHYmtOUjI?oc=5",
+   "published": "2026-12-29T00:45:04Z",
+   "cat": "Lalu Lintas",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Kecelakaan"
+   ],
+   "scope": "raya",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "7980136f1d",
+   "src": "https://www.mediakompeten.co.id/tabrakan-hiace-dan-truk-di-tol-batang-tewaskan-tiga-warga-klaten",
+   "img": "data/img/7980136f1d.jpg",
+   "desc": "Tiga warga Sekarsuli, Klaten, meninggal dalam kecelakaan Toyota Hiace dan truk di Tol Batang. Polisi menyelidiki truk yang meninggalkan lokasi.",
+   "img0": "https://cdn.mediakompeten.co.id/media/images/2026/12/BnoCWiIjbU.jpeg?location=1&width=1200&height=674&quality=80&watermark=1"
+  },
+  {
+   "title": "Setyo Sukarno Dicap Cuma Mengekor Mas Jekek, Bupati Wonogiri Akhirnya Buka Suara",
+   "source": "JOGLOSEMAR NEWS",
+   "domain": "joglosemarnews.com",
+   "url": "https://joglosemarnews.com/2026/12/setyo-sukarno-dicap-cuma-mengekor-mas-jekek-bupati-wonogiri-akhirnya-buka-suara/",
+   "published": "2026-12-29T00:29:19Z",
+   "img": "data/img/44c4f2ff6b.jpg",
+   "desc": "WONOGIRI, JOGLOSEMARNEWS.COM – Bupati Wonogiri Setyo Sukarno masih dianggap dibayangi nama besar pendahulunya, Joko Sutopo alias Mas Jekek. Kritik yang beredar di media sosial bahkan menyebut kepemimpinan Setyo belum menunjukkan gebrakan berarti dan terkesan hanya meneruskan pekerjaan bupati sebelumnya. Sindiran itu tidak berhenti pada persoalan gaya kepemimpinan. Ada pula...",
+   "src": "https://joglosemarnews.com/2026/12/setyo-sukarno-dicap-cuma-mengekor-mas-jekek-bupati-wonogiri-akhirnya-buka-suara/",
+   "cat": "Pemkot & Politik",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "44c4f2ff6b",
+   "img0": "https://joglosemarnews.com/images/2026/12/IMG-20261229-WA0007.webp"
+  },
+  {
+   "title": "Jadwal KRL Jogja Solo 29 Desember 2026 hingga 31 Desember",
+   "source": "MediaKompeten",
+   "domain": "mediakompeten.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84c1ZBVERhMWtpa1RIR1FMZ2ZuZEJacGtSWVZGVDgwQWpLSmdQUnI3YjBYbDk3Szk5d3I1aEZQUE42bFlQTkJYUlU5SlRHYUk0Y2R0cUxpYjZkNlg5YkhvaXBYUVp2bTZ2WDZqMURwZlRsUjZ3NjRkeDlR?oc=5",
+   "published": "2026-12-29T00:29:02Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VN3RiNzB5YzZMZnZ6aEFzSFAyU1hBU2JNV09mSUxJdlJaTzFFUWhfa1BNNklJMnRzZEhxVnJJRXBNMDZEWjNyWV9wMmlLcmhubTY5bmdob25OQVF4Tkh3MHZka3M2eDhLeE44cg?oc=5"
+    },
+    {
+     "source": "Limapagi",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yY1BlTldYUUFXSk1HSXk0YTUxdDFsMl9majJvblZQTVp5TzBGMFJ2aWRiblJNdjdmT0k5ajdNRS1hdGthamZXenRDb2VsZWVsT3RkYXBockZrZEVxVDVZOTZseVhGN3dfSWR6V2RJcw?oc=5"
+    },
+    {
+     "source": "BeritaJejaring.co.id",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rdGVoVEcxOFo0em91ZWZXUktyVXNSVndjSkhLSU5nYUFGdG5HT2dWSUFVaWN3SnZlUC1ocEYtbXpCWnY5WXo3YTFzMC1qN2JVRE01ZG0wbnlEUkEwaWlNYnRhVXphLW9kSFlHLUVidVZxb1FCM2c?oc=5"
+    },
+    {
+     "source": "Liputan6.com",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmNpZEJueUtMeHQ2ZXY5NzcwbHB6OEJJRTFDRVlyWWROXzV2UVRmU284ZHdOaFVxVFlCV18xNThtRVNScGxsTHVxakFjelpoZnJQdDhyQlNKVUJ4S0dfQmwyUEJSdFJ5SXFVXy1ZNGxGM2ZtaUE2ZHRMWXU3VWtWVTRmOEIwTUZEVUtyaE44Tnk2eVViRzU1VkRvVWF0ZnhW?oc=5"
+    },
+    {
+     "source": "Tribunambon.com",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNFItUGQ1Y0NHWFRNV3l4Sld3YllPZ055WndWM2dGNGctU3lkVVJka01QeDQzXzV0ajRHZ2hCMFNQYWJ6aXJ2cUxwcTgtdGI5Zzk3T3VwVEdrYllicEs3SkFEbjJmT1hyc01ZNF9DdW03QmJtQ2JiSnZZb1lncXBRaDM1THdTYThSaVZwd1NZQnJLaFFiOFBNOHJlOHJSOWxFU1RiMGVxYXpGOHAta2t6SVN4R1lIbXhGOEFqZ21zd0tjcjNSLVVV?oc=5"
+    },
+    {
+     "source": "Tribunnews.com",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlJHZGstRHk2WGJXZ2xnNC04b3FiYlBGdU41OXpsWWJHS0FUT09LNXBZekpQRmRYbUVLQVhHZXhWVkRwUzllenRvV0prYUxvaldVTUN3VEllUkJmLXN4WVU3TzZwZWN4QUVlRVJLckUwM3NEVWJiMU1teHZ4X2hfeUtIb1BNUHR1QXpWeWJHU1NyOGVPNW04bERjNzgzWVFTV1l3LThIRUt3WjN0RGRqMnBUdlFjTzZZSnMyTnN1b05YWmpxb18yeEJ3?oc=5"
+    }
+   ],
+   "hot": 14,
+   "id": "a0eac685a4",
+   "src": "https://www.mediakompeten.co.id/jadwal-krl-jogja-solo-29-desember-2026",
+   "img": "data/img/a0eac685a4.jpg",
+   "desc": "Jadwal KRL Jogja Solo pada 29, 30, dan 31 Desember 2026 tersedia dengan 17 perjalanan dari pagi hingga malam.",
+   "img0": "https://cdn.mediakompeten.co.id/media/images/2026/12/KVkpyUTYya.jpeg?location=1&width=1200&height=674&quality=80&watermark=1"
+  },
+  {
+   "title": "Kunjungan Wisata Karanganyar Tembus Sejuta saat Natal, Bidik Wellness Tourism",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaWtja1pyajBwZDViS01OT1lDX1BzN19aOGNCWHFaS0lrWDR5aTBWV01WVnlxSFdqa2xlQ1FLcUt3aFJxbnBUVWdVT2tOU0RsSHVQTnUwc2R0dXZrek1HNklaVFExNWVjcEE4SmVMQV9xWVA2c3lndTNvTGZRUGxlOXFadTdjeEw2TGxJUm9uQXpNeFdZSDB1Yjd1ZERQcGVwaEhNZ2IyVkk0YzVTaXfSAbMBQVVfeXFMUEdKSVlhN2kwZWxQMzV6bVA2LTRHV0FHSkRKMS1rZDd6Mzdra2lvVjVuMGFDYlphNUlmN2NvYnVRcXE2dWkzVmozSGc5cWppeXVKLXNndkV2aGxpcnh5QldoUWZQa3RGMTFWT1hWZU5NWDB5bW11N0FiTVJSOEVWX213Z0VidE9SLWU1dmZrU3d2eHZTazFMVHNvQU9MaVVsUmphamVxRE5yVEFOS3VDaWU3ZDQ?oc=5",
+   "published": "2026-12-29T00:27:00Z",
+   "cat": "Budaya & Wisata",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Nataru"
+   ],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "5fa92e3fc5",
+   "src": "https://solopos.espos.id/kunjungan-wisata-karanganyar-tembus-sejuta-saat-natal-bidik-wellness-tourism-2278889",
+   "tries": 1
+  },
+  {
+   "title": "Nasib Mahasiswa FH UNS Usai Viral Bercanda Mesum Soal Anak Kecil, Tak Lagi Jabat Ketua Umum HIPMI",
+   "source": "Tribunnews.com",
+   "domain": "newsmaker.tribunnews.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNkFjeEhqazZodU1PNEVLOGttSDlHZzR3cE40SzZCWU1kTl8wU2pBbWpkbi15dm1JenNIRlV4Vm9NaGhJcUJDUWNhM2hZNl8zaVRvb0R3eGVsMVVfN2pxOWlQcEh3cEV0NlU1MGVsTUswWjVmTkFfVnVMZGZsVjZzbXNBQWh5c1NmNkwtX1o5VkhkR1Q2YWFnTHVjUFVpX2pJSHhpZS1jb1dsUHVZcXprSHFsQURweXJTbDZfNWJWWklSN2xkV0hVbFBBblpMSHZicmU1WXoteHVzZw?oc=5",
+   "published": "2026-12-29T00:19:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "Tribun Video",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGoxRmV3NzlVMzZCQllxbmZJbzUzOGRGRjE4eEFZU1hlS2w0dTNLQzlGSDYyRXh5eEtaX2QwVzY1UzYtdXdsS0dMRkVFUTVVNW1EVGt0bWU0S2ltMFU4Q0I0TjBhWUhieUVjQWgwam9uTWZUYnZCN2lTZ1FsYTdjdjMyT3p4MHM0NXpUU3NQLVRSTHIxbS1VQ3IxSG8xSmlJVEdiWEJjb0FKZUtpSDFxaTJscnczdHFiR2tla0pEYjFJdllWS3pfUnR5Sm9DaFZI?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "4a213da9cf",
+   "src": "https://newsmaker.tribunnews.com/viral/189773/nasib-mahasiswa-fh-uns-usai-viral-bercanda-mesum-soal-anak-kecil-tak-lagi-jabat-ketua-umum-hipmi",
+   "img": "",
+   "desc": "",
+   "tries": 1
+  },
+  {
+   "title": "Gerindra Solo Buka Penjaringan Bacaleg Pemilu 2029, Targetkan Tambah Kursi dan Usung \"Menang Raya\"",
+   "source": "Kompas.com",
+   "domain": "regional.kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeTlmT0xxNWYxS0JMTVpiWDVTcEQ2anZyV3owdUZ0VVk3SlN2aTJXMUF4M21FcTBkNWlySGNGRHdDY2wzRTZfV0Z0R2Q4UEhId2xqZWtRRG9raUw0VGlydmF3RDV6dU5QVFdkYnlES2FVYWg5bkd2eWEwUE1PTzVaeGxGOVFodTM2elZRMkxPdHVRM1hHUHBVVmRlZm1FNFkzYmVEcWcyOHhSQVFWbVdnSHZyUTBPTlFTSmYtVzlrM0RMb1pKdWc?oc=5",
+   "published": "2026-12-29T00:18:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "d280198246",
+   "src": "https://regional.kompas.com/read/2026/12/29/071836478/gerindra-solo-buka-penjaringan-bacaleg-pemilu-2029-targetkan-tambah-kursi",
+   "img": "data/img/d280198246.jpg",
+   "desc": "Selain mengumumkan pembukaan penjaringan bacaleg 2029, Respati menyampaikan Rakercab menjadi momentum konsolidasi organisasi.",
+   "img0": "https://asset.kompas.com/crops/hFg120QNcCOg70TGthW3LHAGL6o=/0x0:0x0/1200x675/filters:watermark(data/photo/2026/01/30/697c815a5f0b9.png,0,-0,1)/data/photo/2026/12/29/6b32a90441b19.jpg"
+  },
+  {
+   "title": "BMKG Peringatkan Hujan Lebat dan Angin Kencang di Jawa Tengah Hari Ini, Pegunungan dan Solo Raya Waspada",
+   "source": "rmol jateng",
+   "domain": "rmoljawatengah.id",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkFoV3ZQZTJJNHRRbEZOcl9MVjhBTDQ5VUY1cGVxUHBNakRjNGpFa21hZnYtUk9pNmhMd01MRlN4aFRLWHltT0Vfa1lpeWFYeDFlcXZIdk5EczRDdHpMMDdHUkZDMlA5MGZPVGludmJhSUEtRF9XQ1RoS3haSHVBc0VWVjV4dFd5cHMza3loaUpGMnVPMGN1SlRWRjJjTEEzTWw4Ym9kUXI0MVdjSUVzdG9HcHZWekxmWGQ4T2ZWZTVuTHJkaVZZWXpFaWF1dw?oc=5",
+   "published": "2026-12-29T00:09:17Z",
+   "cat": "Bencana & Cuaca",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "bdc0b8b0d0",
+   "src": "https://www.rmoljawatengah.id/bmkg-peringatkan-hujan-lebat-dan-angin-kencang-di-jawa-tengah-hari-ini-pegunungan-dan-solo-raya-waspada",
+   "img": "data/img/bdc0b8b0d0.jpg",
+   "desc": "",
+   "img0": "https://cms.rmoljawatengah.id/uploads/images/2026/04/image_750x500_69db983669020.jpg"
+  },
+  {
+   "title": "Mendagri Tunjuk Tedjowulan Pimpin Pelaksanaan di Keraton Solo",
+   "source": "Inilahjateng",
+   "domain": "inilahjateng.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOak9rZlRKUFIxNlo1bW1ydXROVlNzVmhzaWZyc21QWnVSTjQ5NUpna0RzcjJzZ29qcnlta1dNZGFsOEdPMzVXV1czV1d0bmlYSE10amNJYUI4dFZFeFBYNERPQlNjQ1dUdTllcGNmYnRLRkd5enhvbXVMZmJTRGJNdEw2d2tIRDJPWFc2dmlveEo?oc=5",
+   "published": "2026-12-29T00:04:00Z",
+   "cat": "Budaya & Wisata",
+   "kec": "Pasar Kliwon",
+   "places": [
+    "Keraton Surakarta"
+   ],
+   "topics": [
+    "Keraton & Adat"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "Tirto.id",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnBLcVRXMlRmLXFCUWdwZzFuY19xU0p0Z2ttdWJQRkdkZnQ0b2cyaEpDMjZ4ZGlWY3o4dmpkWmdTLVlrc0xQcWJZZ0NlMmVEclFnRV9PVjFQWGpLMXlwMlI2Tnhad1hOcHQtOXFOZzFKS2JlRDNiZXh2S1I4R3NWc0VUNEVSZThMaVQw?oc=5"
+    },
+    {
+     "source": "MediaKompeten",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PYjlGMWduVmNSQnNKWE5pWUoybUNyX1M1b1NpSzdxeDcwOGFlbEhRcmp0Q3FQQ3pXVTlHU2NCVnZqZ0l2MXBkMGtMWnBSMUZNU2liT0hyYUhNMkJDR2VpMVhYNTlseUxVeUxVNkRfTk1fdUttQUczWnBwWQ?oc=5"
+    },
+    {
+     "source": "detikcom",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHZGRExreTFFSEo0MHFYRmJ1bU1rMXdYRW1aOGcwMWMxbTdVeFJIbWRIcS1oaEplYXVEU09CcHIxOWtoYm5KVTdyX1VURzY3VmlsZjRLbDktTFlMalVkbUt1aGxNVkxkRm1vVHBUYXJVZHB4RnJCRUxkekpnVHZqempVZGdsb1I0dkNiRmoyV1ZYQ092MHdGWUwtWERRSWxwMVVaU1oyRTN4UWPSAbABQVVfeXFMT0t6ZWZNay1Tc1QwWnQ1RGo5N3l3RlFyQjFqZEh6Mm56Q0JQWlpnWGNBdERHYW96TkpiNWQ4SkIyQW1TeWd6bkJzeThvdWREbXh3STc2RFpFa01QZThqSmVZWGRnV29GajA5VnNpZUZKV2pabXJoTkU3WjZxa3Fhb19MRVkyTm1aWS1oaEVNcTQ2UHlvNFpmMks3c1dBcFNqcjRmdzdCeXVyVThvWTh2dnA?oc=5"
+    }
+   ],
+   "hot": 4,
+   "id": "c51da6a770",
+   "src": "https://inilahjateng.com/mendagri-tunjuk-tedjowulan-pimpin-pelaksanaan-di-keraton-solo/",
+   "tries": 1
+  },
+  {
+   "title": "Sabu-sabu Diselundupkan Lewat Kepala Ayam di LP Sragen, 1 Orang Buron",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZy05dC1xYVFqOWRnRHRybWtmTHlMTVhkcnBqRWJlLVc5LTJIaWRyUTJ5Qjladzl3RzRmYTBJWXNIeEYwbW1jaUJMbU53WTZaS2FkeW9hRjJtdDg2OW44TmpYcG9DMzhhTmhQczROVGx6aU5NU3FaZHh5RjVNZEJrM0lXam5GNE5SbFJJM2JVWVUtZTA2dWJvUHMwNXhtWWI1cmVyZHFRWE_SAagBQVVfeXFMTWctOXQtcWFRajlkZ0R0cm1rZkx5TE1YZHJwakViZS1XOS0ySGlkclEyeUI5Wnc5d0c0ZmEwSVlzSHhGMG1tY2lCTG1Od1k2WkthZHlvYUYybXQ4NjluOE5qWHBvQzM4YU5oUHM0TlRsemlOTVNxWmR4eUY1TWRCazNJV2puRjROUmxSSTNiVVlVLWUwNnVib1BzMDV4bVliNXJlcmRxUVhP?oc=5",
+   "published": "2026-12-29T00:01:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Narkoba"
+   ],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "812224ae0d",
+   "src": "https://solopos.espos.id/sabu-sabu-diselundupkan-lewat-kepala-ayam-di-lp-sragen-1-orang-buron-2278903/amp",
+   "tries": 1
+  },
+  {
+   "title": "Korkom IMM UMS Gelar AKSARA PPK Ormawa 2026, Siapkan Tim Pengusul Program 2027",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGVpS1Bwa3JwXzFBMGhnRjM2OWlDVS1IWXM1dmZURVlwREh6dHBsNnhxc1V4MW5CNW5DLXQ5TWZLUk9OeHZQOXY2SXAzZ09rRmdkcjRjb0NhQ3pGZWo3TUpJemRZc1VacU4zanlGbEVVSlBZdnRmckdxSHM2M0piazJXVEtfNDZzT3RPWUJ2amExejJCbW8tY2hicWpLc1BuVE9TYndLdnlQZFBJM2pDeXoyNGkwcHU4MzJvbzJGSQ?oc=5",
+   "published": "2026-12-29T00:00:00Z",
+   "cat": "Pendidikan",
+   "kec": "",
+   "places": [
+    "UMS"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "ANTARA News Jateng",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWxBY2o0dHJJSTFoaC1nQ0RWODhubnNySWQ4TFF3UFU0NGlNRHUyUjZYM1lQcndSSExNWmlKdXNmVFdkYUVTbGtXMURVckZPZGkydDRLUUF5U2dYSjF3Mm9uWU1nMzNDNXZYcDdiWXBxN2poU2pGbVNRSFQ3Wlk4MWthRHgzeWdJcHJNWGI3RV9ZMjQtbjJXZGU2WDNJUUI3UGItX3E1UmZ6Sm1GWlhROTJfZEFWbXVqU1dlUVBB?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "a3d1e6e91f",
+   "src": "https://rri.co.id/surakarta/regional/3016014/korkom-imm-ums-gelar-aksara-ppk-ormawa-2026-siapkan-tim-pengusul-program-2027",
+   "img": "data/img/a3d1e6e91f.jpg",
+   "desc": "Koordinator Komisariat Ikatan Mahasiswa Muhammadiyah (Korkom IMM) Universitas Muhammadiyah Surakarta (UMS) ums.ac.id memperkuat kapasitas organisasi kemahasiswaan dalam merancang program pemberdayaan masyarakat berbasis potensi lokal melalui kegiatan AKSARA PPK Ormawa 2026.",
+   "img0": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/surakarta/thumbs/xl_file_6b32f7786a0a94.26487087.webp"
+  },
+  {
+   "title": "Mahasiswa UMS Raih Gold Medal dan Grand Prize I2ASPO 2026",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUW1ZRzVxN2k0MGxJcHIwYy1LTnh5YVY5czlZZmxDSnJOYmc3bldNdmhSZW5pWU5mcG1qVDlfVDY0UmtYLWE1TDVTRC1vVm95bGdHRTNLeXltdnhMSmV6T0k2d1hHYlFoY01WcnNKTHl0VGg3X2hJQlA4YlR5cjdHTzRpU1lqM3h0c3B1X25ocGdLS0lqQS1uU2RNeUJEbWVobTlZXw?oc=5",
+   "published": "2026-12-29T00:00:00Z",
+   "cat": "Pendidikan",
+   "kec": "",
+   "places": [
+    "UMS"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "ANTARA News Jateng",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRkFiblFBSTV3VFg0elEwOEQ3N3MtaXVCRXpsa3V2VDhNaE9NaS1NS0NkRmNfZzBvZ2FFM0xkY2QxajY4NlNZSU16T2ZwdW9hZklyZDRVZ3dUZGRRdVNEUEpjVXJlVHpKMWdCcUNMMFhPWTNHckh1UUFhaGdMeE50SGhla1pXZ3E4d1ZiWHp1VVd2ZXQ5c1k1YXJVV2VXbndJTktSUzBvcVJQdWFYdk1TQ1ZjZU9mWlNVc2RCSk5UaFpaSWNaQTlSdXRrMlNqNW9XbjJRcDdHU2xIdGtkOVA3SW93MkFRQQ?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "631864f31f",
+   "src": "https://rri.co.id/surakarta/regional/3016007/mahasiswa-ums-raih-gold-medal-dan-grand-prize-i2aspo-2026",
+   "img": "data/img/631864f31f.jpg",
+   "desc": "Lima mahasiswa Universitas Muhammadiyah Surakarta https://www.ums.ac.id/ (UMS) berhasil meraih Gold Medal kategori Applied Social Sciences dan Grand Prize (1st Place) dalam ajang Indonesia International Applied Science Project Olympiad (I2ASPO) 2026. Prestasi internasional tersebut diraih melalui inovasi pengelolaan pangan berbasis Artificial Intelligence (AI) dan blockchain...",
+   "img0": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/surakarta/thumbs/xl_file_6b32f6b72754c8.84121941.webp"
+  },
+  {
+   "title": "Menanti Sanksi UNS untuk Mahasiswa Hukum yang Fantasi Seksualnya Viral",
+   "source": "Liputan6.com",
+   "domain": "liputan6.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGlFVWIxYlViOG56RTByQ2dEbTJ1NzYyTUpjTDV3TXJTNk4wcGpNbjJCSHZwcFliakx1OHlDWlVnaU9JUUhXZC1zVXdocFBMVTdqNjBvRnBkaWVtc2dkMlpFRWo5aUhLYTNvTTlCZk5KaUNFZzJsd0Q5SnFvbURJLXc5YmVhSHJUSzdvQ2d6b2ZRMVJ5QVBla0tfUkJjcmVyWHk0aUNUVXNHLTNBb1lOamlHTE1UcHR30gGrAUFVX3lxTE53aWNnaEs5SFVrWHFvOFFrYkxKWW9nRl8xdVVhSlV3bTFROENNdjNoR1NfLS1RdWQ5YTU4cEZ3TTNXbTNhVjNfaDB3ZF9Nby0wZWxST25hd2EyakdVdTJlQjlIejZqby1remlkWDV0NlU0S21pejQ1NXAwR2IyUmhLSEZiYWlVWHRuUFhDVnpid2xFeUY2dUxCX1g0SlZkYUpxbVpnamVjTUtwWQ?oc=5",
+   "published": "2026-12-29T00:00:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "bf97abc9b4",
+   "src": "https://www.liputan6.com/regional/read/8361409/menanti-sanksi-uns-untuk-mahasiswa-hukum-yang-fantasi-seksualnya-viral",
+   "img": "data/img/bf97abc9b4.jpg",
+   "desc": "Video mahasiswa UNS viral di media sosial karena dianggap mengandung unsur kekerasan seksual secara verbal kepada anak-anak.",
+   "img0": "https://cdn0-production-images-kly.akamaized.net/nnVTzAZb5aUC25vF3LDQ9wm4NE0=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/2848933/original/011772300_1562719306-Kampus_uns3.JPG"
+  },
+  {
+   "title": "Perayaan Malam Tahun Baru 2027 di Boyolali, Ini Titik Lokasi Keramaiannya - Suara Merdeka Solo",
+   "source": "Suara Merdeka Solo",
+   "domain": "solo.suaramerdeka.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVJvTWJXQmxsN3BrZXhld2pDWFNPWWhObDMtMExjTXZXQ3VuOHdZeGVJdjdWLVFhaHhOR3NOLUVnVENoNTRYVjlMVXNyLWdNdm05amtZUEhyWVQwcjhVWkZoUzUxeE4zR28zVFpqMV9yZDFlaVFMV1U1c3NvYnFhdGZTbmNuN1RYN1M3aFNURWZLNThKWXFtTXJDN1FuSWhkU3BPeW5zUlB2Qm83UFd2dldrNU4tNC1aZXBLc01aQXDSAcYBQVVfeXFMT0RaLXd4RDloeC1ySDBJMDRHTjdlVk1XLXJaaFEwaWZKeVpJOTY5ZTJleDZRZkFsaXlObXFjcU5xZ2RMU0o1dlQ4TUZqamsxMkM0TUJkUDNudi04VTVxSGZyRjZaQ2ZhanV0VXFEVlVZX1JMRk9RTXZwRWk3M0N2RjVMM3lWQ0J3MFY3RlJHYlVlUTc0NXh6QmJvNWQ3YWFDd2NkNlJpYlplMDRick4tcU16RzJJSnVzRndKaEpoc0FMaF9pWGN3?oc=5",
+   "published": "2026-12-28T23:53:54Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Nataru"
+   ],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "a6dc404c03",
+   "src": "https://solo.suaramerdeka.com/solo-raya/0518099451/perayaan-malam-tahun-baru-2027-di-boyolali-ini-titik-lokasi-keramaiannya",
+   "tries": 1
+  },
+  {
+   "title": "Video Viral Percakapan Seksual Seret Nama Mahasiswa, UNS Janji Tindak Tegas",
+   "source": "rmol jateng",
+   "domain": "rmoljawatengah.id",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1lGMWl0MmdnVUh0Ti1yeklTUzNFV3M3ZU9sTHYwMFoyUGd3Q25VYVQxWXMtdmxJS0cyWC1rM1pNS25PeFBwczlZdi1XODBjc21WZHVOaXp0cWtIcEEwZzJ3ZWdNZHFJOG1XemZnUnFtYTJUV2x1MUwtMEJ3RVpTaldqUHIzdTZqSk84b1BBNjJ0a3dBVDc2bEEwNTJKR20tc0N6Q1FURQ?oc=5",
+   "published": "2026-12-28T23:42:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "08d285d3c3",
+   "src": "https://www.rmoljawatengah.id/video-viral-percakapan-seksual-seret-nama-mahasiswa-uns-janji-tindak-tegas",
+   "img": "data/img/08d285d3c3.jpg",
+   "desc": "",
+   "img0": "https://cms.rmoljawatengah.id/uploads/images/2026/12/image_750x500_6b32f3919dbea.jpg"
+  },
+  {
+   "title": "Polisi Tangkap Penipu yang Mengaku Pegawai KPK di Solo",
+   "source": "MediaKompeten",
+   "domain": "mediakompeten.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lWGc0TlM1MDMyOGJlOGN2Z1ItdWtlYUpnX2lNVWlUaEd3WUZubWhuXzV3aVJ4alZMaXZSdExSbUlkOGhYMUt1blBIdUZGYWdnR0R3NndUTk5SWExtY1RaT2FuaTR5Z2w2bEpFeENQVE1ObkQ1ZmdYMFdR?oc=5",
+   "published": "2026-12-28T23:37:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "b21dbafec2",
+   "src": "https://www.mediakompeten.co.id/polisi-tangkap-penipu-pegawai-kpk-solo",
+   "img": "data/img/b21dbafec2.jpg",
+   "desc": "Pria berinisial IS ditangkap di Solo setelah menipu empat ASN Pemkot Madiun dengan mengaku sebagai pegawai KPK dan meminta uang hingga Rp 10 juta.",
+   "img0": "https://cdn.mediakompeten.co.id/media/images/2026/12/7G7NljMkdA.jpeg?location=1&width=1200&height=674&quality=80&watermark=1"
+  },
+  {
+   "title": "Aksi Tipu-tipu Pegawai KPK Gadungan Berujung Diciduk di Solo",
+   "source": "detikcom",
+   "domain": "detik.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaGNReDFCaVNjM2xnb2hidXp5d0VoNXg4a0NWa2twRGZxUkV1RjZpeFBhaDlCZFRlcGZiaDdvSWItd2V1UHExOWRDSEtGTmlUQnZnajYwZFFHM2lqdDk3S2c5Y2hWdnc2Mkp1cjZJa2t2VXRNU08xYUxoUk5BcE9WNjMyMm9hOEZGcTA2WF9iVGFQRmdyYmVMVFFSYml1SndJU0NRaW54WWU5MGJfTTdTRGwta1pBX2o4b0HSAb8BQVVfeXFMTklXZWdPbU9kaHBzZHRXWktDNTk5UkhBQ3BGcjhMWlpNc1J6d1M2YzQzckJBUm53QzR4WjYxUTQydmhTcXYtLXVFV2I2bDIzRHpLekZKSTVNSU9iQ1ZrS2RRQm5VRU1ITWpxOFlXM0lHbk1CQUVvbEZUbFRvTlZMTWptQ2dFMzRNVVByRkMzbEd0OG1xcHRFU20xRUlHd3duYmlpVzZqMlFTam1kTlhNLTNRT1NqQmNyNXdjQ2Vla2c?oc=5",
+   "published": "2026-12-28T23:30:55Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "07fbb39f45",
+   "src": "https://www.detik.com/jateng/hukum-dan-kriminal/d-8817635/aksi-tipu-tipu-pegawai-kpk-gadungan-berujung-diciduk-di-solo",
+   "tries": 1
+  },
+  {
+   "title": "Pasar Darurat Sidoharjo Klaten Bakal Tampung 101 Pedagang Korban Kebakaran - Suara Merdeka Solo",
+   "source": "Suara Merdeka Solo",
+   "domain": "solo.suaramerdeka.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzBjYjRvY3lWRWUzdFlGd3p1YnZYZ0daY2JONTJFRUlRUDVtYzNOSkJsWnZXY196NTBGd0NGeWZrempGc0lCazN2UXJ2bU91Q2JidksyU3Q5QWFvYk1BTXdUYjluZ1MzMFFNQURQYVk3eVhjeDBsbEFCZFV4SERGckxLOW9TMUJRZ3QtcktpNWhNT2NUOFJVb2Z5V0hIbFNoZ1Bxclc5TXE5QzlVLUhvTUhXUjRUN2N6MFdnVWRPU3I0VmPSAcgBQVVfeXFMT2JkMjRiTUp2S2ZXdnhKZDFZU1ZHckh4VEJxZVl5a0p0ckNaTktDLUJVeWNVaWJfQWlyUnZNT3ZQdmlKVmZHQlRld2xCdXNCbm16TGotV2dGOXB3ekhtVHJZWjdYNmY0ZzlRYnY5M2c5ZGVaT29zc3JlYW1MYmRLanNiN09oVXB1NmdtdFVmdlBTdk41Tm90d2hvdWJRZlVNMXl5UUFlYTYxWEN4ODJFYUhMNFF3REV1NkhBaERFZC1XcGNmRFlUWXg?oc=5",
+   "published": "2026-12-28T23:27:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Kebakaran"
+   ],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "e5cc1716a0",
+   "src": "https://solo.suaramerdeka.com/solo-raya/0518099380/pasar-darurat-sidoharjo-klaten-bakal-tampung-101-pedagang-korban-kebakaran",
+   "tries": 1
+  },
+  {
+   "title": "3 Warga Klaten Meninggal dalam Kecelakaan Hiace di Tol Batang-Semarang",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmtPS2NoRjhyVml5cEpyNDVqWlJ4d2lZdERhNzZNVVVCaVZXN2RqRnROM2o1UzR1V0dHUXVQVmlpU0hWNlRuN0pnMjQ3ekpmX3VpSTRaMWt2NmNOMlJTMGtpQW1WZmNRX0RFY2pMTW9QYnRCd3VTVU5IVzVKY2xSc2tHOWxUQU13akQtbXZnNUsybXhqX2lNS2NaT24xZVgweUhNMmxCM2s3SjDSAasBQVVfeXFMT1prT0tjaEY4clZpeXBKcjQ1alpSeHdpWXREYTc2TVVVQmlWVzdkakZ0TjNqNVM0dVdHR1F1UFZpaVNIVjZUbjdKZzI0N3pKZl91aUk0WjFrdjZjTjJSUzBraUFtVmZjUV9ERWNqTE1vUGJ0Qnd1U1VOSFc1SmNsUnNrRzlsVEFNd2pELW12ZzVLMm14al9pTUtjWk9uMWVYMHlITTJsQjNrN0ow?oc=5",
+   "published": "2026-12-28T23:17:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Kecelakaan"
+   ],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "9631923da1",
+   "src": "https://solopos.espos.id/3-warga-klaten-meninggal-dalam-kecelakaan-hiace-di-tol-batang-semarang-2278901/amp",
+   "tries": 1
+  },
+  {
+   "title": "Polres Wonogiri Sisir Lapas, Nihil Temuan Narkoba",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbEpPcVcwcDN4X1FqeVhldl80OXRSdlMtUTZQSkQ1LU1CQ3FhcmtsRmdXMktQajhuN2RrVm10Wk04UUZUa2hfWEJLS2VaaVAyQmFCXzZRSTUzR0cxVHQ5clhQZ2tiRzJlNXRlazhTM2xnNDN5b2tHcTlHYTZUU2tuZnpJLW5WeTI5WW1BSEhVMGNucXBSQmExOA?oc=5",
+   "published": "2026-12-28T23:14:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Narkoba"
+   ],
+   "scope": "raya",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "8897fa8954"
+  },
+  {
+   "title": "Gerindra Solo Buka Penjaringan Bakal Calon Legislatif Pemilu 2029",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzRzNXh6YV92RGV0QUdweXVERTZnb1pLdDJ3b3F2aGxTS0JvVFRvM3IwTUx3d0trSlNVcG1JTnJDUGhfNkg4Ui1VUERqTEtNb1pYUFZwc0RjeGhfQzEzQm1TaDZMbndVVlY4X2hxRGZXX3lpSnYyRUYtTWd6S1hsdDBONGdpYkFEYmVLUjFsVGQ4RzNNckM5ODNlbDZEbC1OYnYzMjExaEhncDkwejNn?oc=5",
+   "published": "2026-12-28T23:10:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "500b0ff01d"
+  },
+  {
+   "title": "Jika Proyek Renovasi Stadion 45 Tak Rampung Akhir 2026, Kontraktor Harus Bayar Denda - Suara Merdeka Solo",
+   "source": "Suara Merdeka Solo",
+   "domain": "solo.suaramerdeka.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZUJLVjVRMVcxVnZlRk5XVXNXXzdWMmV2R0Vqd01DM3lpOXFndVU5VEIyTVFLcUxoQTNfMlJ0MnY4VmJ0VkpYM1JOdlBuR3ZFMmI3X2RoMHJKelpGVnNOejRoSS1STEFuNEtDMjZydk9vYXAxZU5QSXkzQ2h4MUFZdzhpTkhiUUNDaGhoZHZySFU2OVA4eUVUTkVhTHkxNmtnTm9UdDZxNXBwdF94Y0ZkMDJ1OXphTVRFZnREZFMzZnpxcXdZa21LeXA0NE9LbknSAdQBQVVfeXFMTkMxZ0VuZDMwVHc3aWVkTTNHazRCVnE0a1Nyb2VUTkZtd29pRVZzczJjMWZSZm1FZm1Fb080NWJVZ3lwelVzRTNFOWFmLTZ1eEFJN3pjYmEwTTlneXNLdnpSVE1nSDlkdi1sU1A4bnYzbzFMRnBzQkZDSk14ZHZHc2VhMUNjY1hkWVpvOUlLX3VfaGQ0d2hBaXhIQmVhVS1ING94cEZiSVowWi1TOWowaDhheHM2UEtoQ1NaaFU3cWtWN0hDUzhmWVdnZ2lvVXhja0hQOUE?oc=5",
+   "published": "2026-12-28T23:10:00Z",
+   "cat": "Olahraga",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "4104a83a40"
+  },
+  {
+   "title": "UNS Proses Laporan Video Percakapan Bernuansa Seksual yang Sempat Viral",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX3c2eF9jdWdwVlJlWjU4V2d5eDhZMVJGMlp3VWluN3RlY1Q4Zk1vSzBKUWZobV9ERE9RNlI2ekEtZ0RYOE94ck45YjM4R1NHSnVubmw1aW1FeW0zbjlYTGxLZUtGVmJEbF9SRG8yNU93N1ZyQnhiLVU5Y2hEa282OUN6TWlMQnlKRUQ3RXpLLWc1UVo5QnF6M29MZFh5bkRoM0lFZVJTaVpQdnF4VE5zMGVOc213aVU?oc=5",
+   "published": "2026-12-28T23:09:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "Kompas.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeDhSdGNIaVlLZEgzeFVVRXA2VDA1cWlPcTJiYlVBMHJjb0dOdTNicC1sTUg2bkNvVTBXQ0o5V2pfVlVCbVdfbHFrSmZlVkFfSG5OUTZPTEgxX0Y3VzFkUzdkcHZnbFVoWXU0b0k2UE83djNseWpfbHJVQVFDZ0FJQ3N3cEpsVnR2dWxucUpDc1g2Y0pOMDdNQ2d5LVNKcXFVN1ZYZk1LaEtjV1d5UTNMZjRVMkRzVV9aWkd0QlY2dnZlV0M3NEVVWlZLQnRuQQ?oc=5"
+    },
+    {
+     "source": "Tribunnewsbogor.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcy1nU1VUSk9jM0hTQzgzT2xKRWJuc0kyVXJUSEM5S3lPc2d2blFieTZXMnM3T3JyYXZsTjRhTnM4MkdpZ3lGcGhqcEhUczNZcERoVTFFaFYyQ0RSNnhhWEo5TldjNFhoSURHaHJVYm9aaXRVRkwwNnpPMW9jTWdaRFlWRGFfMXljRHIxVDV6QkZKWWxYdlRvRWwyUUhSNWRvU01sVFBBUFVXZ0lUWU8ybVoxVVNjS05fZk8zbE1kN09zOGZEcFNPbDIySzVjQQ?oc=5"
+    }
+   ],
+   "hot": 3,
+   "id": "8c841f3579"
+  },
+  {
+   "title": "Polresta Surakarta Siagakan Tim Urai, Sejumlah Ruas Jalan Diantisipasi Padat Saat Tahun Baru",
+   "source": "Hariankota.com",
+   "domain": "hariankota.com",
+   "url": "https://hariankota.com/polresta-surakarta-siagakan-tim-urai-sejumlah-ruas-jalan-diantisipasi-padat-saat-tahun-baru/",
+   "published": "2026-12-28T23:06:43Z",
+   "img": "data/img/4c7fa48ab4.jpg",
+   "desc": "Di lima strong point tersebut sudah ada anggota dan masing-masing diampu perwira. Apabila terjadi trouble spot atau kepadatan, personel di lokasi akan langsung melakukan penguraian arus,” kata Tejo. Tim urai temporer nantinya menjadi kekuatan tambahan apabila petugas di lapangan membutuhkan dukungan untuk mengatasi kepadatan.",
+   "src": "https://hariankota.com/polresta-surakarta-siagakan-tim-urai-sejumlah-ruas-jalan-diantisipasi-padat-saat-tahun-baru/",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [
+    "Polresta Surakarta"
+   ],
+   "topics": [
+    "Nataru"
+   ],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "4c7fa48ab4",
+   "img0": "https://hariankota.com/wp-content/uploads/2026/12/Resizer_17984989563571.jpeg"
+  },
+  {
+   "title": "Agenda Solo Hari ini Selasa 29 Desember 2026: Wayang Orang hingga Ngarsopurock",
+   "source": "Tribunsolo.com",
+   "domain": "solo.tribunnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMmJJaW9kU1dlbWFmMFFua3ZGUFNHNWZfXzltV1BWQnMzNWJTRzR2cDZaa3JKQjVRNFdjbmlldVlPM2Y2SG9ET3NhVHkxdzFSNE5BcWRBRWFqUjFseFV1MXlFRm1OUXZuUXlKSnB0Wl9STEh4ZW40VVZZRGlUQ05YcVZNUG00OG1oNUZqalRRa1p2bnBIdlZGTHVpdjV2SC1NaXU3WHJVVzN6Q1dLX0hURm5weTQxVkwz?oc=5",
+   "published": "2026-12-28T23:06:00Z",
+   "cat": "Budaya & Wisata",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 2,
+   "id": "730f9efde6"
+  },
+  {
+   "title": "Guru Besar UNS Sahid Teguh Widodo Meninggal Dunia",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRTgyS2M1V3plaUFyZmEzYms3SWF1NDZaWU5pZENWR0x5VC1aVWh6OUVYY3lhaXhhMklobzFaRXFEUnRDaExxaG5UZHFqQlJrSFl6TjItemN1TXZuSTE3VGhSb2ZZTUpNcFJNZTMtcUlmQkRtVEJ0LWYxRG9ocHluM2lZSU1lNlNfX2NLZ0pWUVlhTmN1Q1JiOXVn?oc=5",
+   "published": "2026-12-28T23:03:00Z",
+   "cat": "Kriminal",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "MediaKompeten",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rUTRteEN3NDBfYnRfdTFnX2drWVc2cGZQWlk3c3dnMnBGb0xMUG1MVlJodkRtdTRTRTFhZl9KZzEyY04wTDZ1S1d1UnRUVGJtbHdFWHFZRThoSkRXTXFXclBYeEVGR1hMamlHOEo5Qklvel9B?oc=5"
+    },
+    {
+     "source": "Suara Pantura",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ1NMVUpzdkxjQnlhR05NZ3ZnTXpoeDVRSXAwQXFrbkJJcHJsekpsT192MkVua1FzTWtubFhBSHRDeGhHZlFxeW1SV29VdkFaWlJ4ZEZqNkI2bUtMMXJTdnRLOHhYaGowUnpxRGlxNGVIOTN2MWxmRzA2cDRrZjRxNno1U2hkNU0wcHhwUzI0OGdlV19RbDBjcjhySQ?oc=5"
+    }
+   ],
+   "hot": 3,
+   "id": "acbc66bc1c"
+  },
+  {
+   "title": "Kapolres Wonogiri Dampingi Pengecekan Jalur Batara Kresna",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHZxMWE1LW9IVkJ4TVNidHBybm9Bb3dYOWhPY2pSaE1BQXNlMTRjYkhzQXljSFJRM2RQNVMtdlNoeks2S2VKVE1DV1RvN1NpaUtDNFZ4c0RjRU9TeHBqQnYxV1ZJWklIRnhpdUhBemEyNnd5N01MQW5HdjdiRk5lRUlnREZFdDZTbnltSm9rLXhhNWoxR1NmOVdYQUF6c2h1RGtXUQ?oc=5",
+   "published": "2026-12-28T23:03:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "a51b3a9ca7"
+  },
+  {
+   "title": "Diduga Rem Blong, Truk Boks Hantam Motor dan Mobil di Getasan, Sopir Terjepit Kabin Ringsek",
+   "source": "JOGLOSEMAR NEWS",
+   "domain": "joglosemarnews.com",
+   "url": "https://joglosemarnews.com/2026/12/diduga-rem-blong-truk-boks-hantam-motor-dan-mobil-di-getasan-sopir-terjepit-kabin-ringsek/",
+   "published": "2026-12-28T23:00:18Z",
+   "img": "data/img/5f984cb95c.jpg",
+   "desc": "UNGARAN, JOGLOSEMARNEWS.COM – Dugaan kegagalan fungsi pengereman membuat sebuah truk boks mengalami kecelakaan beruntun di wilayah Getasan, Kabupaten Semarang. Truk tersebut menghantam mobil dan sepeda motor yang melaju searah di depannya hingga akhirnya terguling dengan kondisi kabin depan hancur. Kecelakaan yang melibatkan tiga kendaraan itu terjadi di Jalan...",
+   "src": "https://joglosemarnews.com/2026/12/diduga-rem-blong-truk-boks-hantam-motor-dan-mobil-di-getasan-sopir-terjepit-kabin-ringsek/",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "5f984cb95c",
+   "img0": "https://joglosemarnews.com/images/2018/10/ilustrasijs-kecelakaan-5.jpg"
+  },
+  {
+   "title": "Pagi-pagi Kulineran di Solo, Mampir Yuk ke 5 Tempat Sarapan Legendaris Ini",
+   "source": "detikFood",
+   "domain": "food.detik.com",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbEZJU1R1NWRzQTBkM0hSU09MZGxpSEpWRDljRm1UNFdrSnNSLVZxYWJwTWZJMXF2RnByY1pVZ2hxOTFfWi1LSi1qM05NR2hFYkUxOUJCMVpqd2Z4QmZnZXFCZDkybmFxLUE3Nnl1MDU2MlpWYy0zN01zQVZZOFFwWFgxVkFuSEpSTUE2WGJ4eUphQVpVYjJ6SDMtMzRNTDJ6WUtaLVVEOC1ybGM2U0RLNU9XVi1STzNKOEHSAb8BQVVfeXFMUG9ab2czM21rZEJ6aFZxU3pjV1llbm9PTkszcjY5ZHg5aXF5V2E2aTBOUzhMeUFsTm9tcjdkYXBBNDhHazF0VFVKcTJWT1RJeEdOai1HUkI1amtIRWh5a0tiTUYxVUd0SEcybWUxa0YzbFEtZXBIUHNhVUJTUmJHTHhhOEZwTmJWRjRsUnZzWjlqeEZBTlhiQTlGSkZJRTBIWXRSdVBZRnlaTHdqSUpNd0pyNEg0d3F5c0ptaERhRnM?oc=5",
+   "published": "2026-12-28T23:00:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "496fe67e2a"
+  },
+  {
+   "title": "Bukan Tempat Wisata, Rumah Jokowi di Solo Dikunjungi 1.600 Orang Sehari.",
+   "source": "rmol jateng",
+   "domain": "rmoljawatengah.id",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0RmZkQ5cUxxd1VNS0doalZOZFRrX0wzM1AwUzJNQ0RuREE0eUt1bDFBb3I4WVdCWVotMUF0V0JBcXVDOVBFeC12c3ViTk9LWFIzY2FZU3dKQWJxVks5VVRCRjlfNGhmRzB4bV9SWmNySFc2YkhTbHNmSTBPYV9wRXBKaFRDU2phTG82a2tzXzA1WDVtYUh2aTcxZlpqMHBW?oc=5",
+   "published": "2026-12-28T22:50:34Z",
+   "cat": "Budaya & Wisata",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "457907e8f3"
+  },
+  {
+   "title": "KPAI Soroti Video Viral Percakapan Seksual Mahasiswa FH UNS: Tak Boleh Dianggap Sepele",
+   "source": "Kompas.com",
+   "domain": "regional.kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNazFfWEFaRkV3b3UyUFM2dHVURXkzaGpTYnBLeHZHQjBENXRfX3k5d0s2NXdPWHhVWnVQajhSQzJXVVM0Q0RsaGVCak5BUkFJWkpkYnkzVTF2OEN3S0d2OTdJZGpESENNajhKeTlWRUFRLThlc0cwbXhOaWhPNGMzWm5ycGhGS3ZJOUpYellQUHlHQ1RLVEhTSkpOUGg3dGNlTm5uWGZWY3JYMWNqNDAxS2NRMlVKbjdtek1uUTIyT0Y?oc=5",
+   "published": "2026-12-28T22:45:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "282fa7e0fc"
+  },
+  {
+   "title": "Kapolresta Surakarta: Warga Solo Berperan Aktif Jaga Kamtibmas Selama Lebaran 2023",
+   "source": "Tribratanews",
+   "domain": "tribratanews.polri.go.id",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObV9IbF9palpRYkp3a1pQcjBPazloT1MxYS1kZ2lhLUZMUjBMNnVWUkFKeGFEd1YyTzhxYUwtWW9ZQTJsT0hKTGhJU1RhNUhHbTVpR1Z5NXFOYU9BWUI4Y2FZQllIUV9Zc0k4bVdhM2pWU2FMeUVpYUNIRHpNWDRIeGhkNGV5OUwxZ0VWeVg3aTZ6X3d3bUlDNkNkSlZiVndBR21CRG9RZzVQN1diOEgzOVQ3cVotVGtDV2UyVzcycw?oc=5",
+   "published": "2026-12-28T22:38:22Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "b6df45e9b5"
+  },
+  {
+   "title": "Solo Siapkan Pecatur Muda, PERCASI Mulai Bidik Porprov 2030",
+   "source": "Hariankota.com",
+   "domain": "hariankota.com",
+   "url": "https://hariankota.com/solo-siapkan-pecatur-muda-percasi-mulai-bidik-porprov-2030/",
+   "published": "2026-12-28T22:30:39Z",
+   "img": "",
+   "desc": "SOLO, HARIANKOTA.COM – Persiapan menghadapi Pekan Olahraga Provinsi (Porprov) 2030 mulai dilakukan Persatuan Catur Seluruh Indonesia (PERCASI) Kota Surakarta dengan menjaring bibit atlet sejak usia dini. Salah satu upaya tersebut diwujudkan melalui Kejuaraan Catur Junior 2026 yang berlangsung di Neo Solo Grand Mall, Senin (28/12/2026). Ajang ini menjadi wadah bagi pecatur muda...",
+   "src": "https://hariankota.com/solo-siapkan-pecatur-muda-percasi-mulai-bidik-porprov-2030/",
+   "cat": "Olahraga",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "637a532e9f",
+   "tries": 1
+  },
+  {
+   "title": "Tedjowulan Ditunjuk Jadi Penanggung Jawab Keraton Solo",
+   "source": "Suara Pantura",
+   "domain": "suarapantura.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN0VTaGwwaUJBelBaTHhXMWx6aEYyMGk0bVhVa3BtV3l3NkJyMnhZZkhIejd2cFJiYjJGZDRyLWdsUF9wY09oSTJTeTZtdVBzQ2pnRGxJTmlCWjBJVHVQWGhjNFluLVpQVWctWVVKMy0tSlpxSnhoZXNfbVBwcG9HeVRnbmRQQkVPc1FsSXV2OWczOTltYXBrVHg5bHF4VE5TN0E?oc=5",
+   "published": "2026-12-28T22:25:37Z",
+   "cat": "Budaya & Wisata",
+   "kec": "Pasar Kliwon",
+   "places": [
+    "Keraton Surakarta"
+   ],
+   "topics": [
+    "Keraton & Adat"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "3d2f369846"
+  },
+  {
+   "title": "Pemanfaatan Air Bengawan Solo Diusulkan Wabuo Blora untuk Atasi Kekeringan di Randublatung dan Jati",
+   "source": "BloraKab",
+   "domain": "blorakab.go.id",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUGZ5dTUyOHc3ZmJIeEV3ODF5amJISGttSjJzMlF4ZVpwNTRBZG5sbkN1XzFwYUdIZ2lBMEpHMWpuWF84VFItZFo5LTU3MWV6TUhUUkJOMlVSelo2RWhCcWNNcEZialhiSGZpemp0bXZ1d1VYMDkwMGNzcVhjSUJ3UU95OEJCdDRZS1dmNE53aGFLMlJNQU1qaGNzMXlYazJMWVVRNG0wbnlzMEVoUldMUGtBQm9sZzRHSFM4Z0JTOVBGZDY3ZFlYdWJnZEFlVTFFMS1oRDc2aHhnNVo4TGstSlNWUEd6Nmh3TjFCaURRUnFTQnYt?oc=5",
+   "published": "2026-12-28T22:23:19Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [
+    "Bengawan Solo"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "Tribunjateng.com",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWVCZU1QZ1FYNThMRm1JUWlvNXJmQWNpT2hieXBZSE1TZHRNeVBKUkNfc2FzRUYweTQxS0hCdURQWG51NEZZOTVVNzFsODcwZ2doSnMzaUYwWU4tbGpjTHZsRW5qeHlndVRmaEpWbWZBQXQ2WVRMUEZ3TVVSUXktN1VrdVhDVUZXeVhfT0F1bHlUOHRqX3ZhcnMyZEE0RUsyYXNGZEdIdmtqbW44NEpkN3Y0NnI0X1pHYnBwQVJndmt2QW91MnVYeHUxaW5iRmFZdmNRWlgwNDgydmczVXU0SFBDU1FzUHM?oc=5"
+    },
+    {
+     "source": "Lingkar TV",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GaU1lYW50elNxUzJWdEUzY2pYUldqeHVFWUFzd2owa19ZT3hXSm9sM3ljLW9VZnI4bHpSYURrMThlN0Z4Z2s0ZVRtT0RqUU9KSktWb09pS0gtZHY1RWFYcXpuV1dXUTBaVUZ6NnBsSGthZGpSdHhaRXMySjY?oc=5"
+    }
+   ],
+   "hot": 3,
+   "id": "412bb7a359"
+  },
+  {
+   "title": "Sengketa Ruang Bilas Manahan Solo, Progres Beda 40 dan 27%",
+   "source": "JournalArta",
+   "domain": "journalarta.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdTN6QldtNVNWSnpXeUg0WlhWSVNVRWxNRER6OVBhTlhJLXlnTW1JRDhxT2RGRUVJNVVDempWN1ZqZVNaUThxdzRvVHNjQTZhaVJ3VjJmQlRqYXBRR0RtZ2wzX1FXWGZiSjJyR1lrcHdDZFFfWFJ6YkVnSWRjb0NIV05iRUFVZ3Y1UkQ3QW1QTFE0cmdpZmJyOEZKLWd0b2czNkZsYVBR?oc=5",
+   "published": "2026-12-28T22:22:09Z",
+   "cat": "Olahraga",
+   "kec": "Banjarsari",
+   "places": [
+    "Stadion Manahan"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "4f71d62754"
+  },
+  {
+   "title": "Bank Daerah Karanganyar Targetkan Pertumbuhan Aset, Siap Luncurkan Kredit Baru Dengan Bunga Ringan",
+   "source": "Hariankota.com",
+   "domain": "hariankota.com",
+   "url": "https://hariankota.com/bank-daerah-karanganyar-targetkan-pertumbuhan-aset-siap-luncurkan-kredit-baru-dengan-bunga-ringan/",
+   "published": "2026-12-28T22:17:47Z",
+   "img": "data/img/3f17fcf4d2.jpg",
+   "desc": "KARANGANYAR, HARIANKOTA.COM – Bank Daerah Karanganyar memasang target bisnis lebih besar pada 2027. Setelah berhasil membukukan aset Rp680 miliar atau melampaui target awal Rp650 miliar pada 2026, bank milik daerah tersebut kini menyiapkan produk kredit baru dengan bunga ringan 6 persen per tahun untuk memperluas pembiayaan masyarakat.",
+   "src": "https://hariankota.com/bank-daerah-karanganyar-targetkan-pertumbuhan-aset-siap-luncurkan-kredit-baru-dengan-bunga-ringan/",
+   "cat": "Ekonomi",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "3f17fcf4d2",
+   "img0": "https://hariankota.com/wp-content/uploads/2026/12/Resizer_17984956790531.jpeg"
+  },
+  {
+   "title": "Pemkot Solo Siapkan Dukungan Pengelolaan Keraton, Anggaran 2027 Dievaluasi",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdFp6WllNVVN4aDM3TjJ0NUJyWldJTU4yUllRUi1sNWlOdVRLTXBQSDFPWHFXRFdGbzBENDdFekhBeFB4UU42T3hXSHRfU2F5RTd6N0JDUDl0d3NVQ25EVE1Sa3FOeEZZZnpaX2FDSk9HQmJCRzVFNWhidUNmcy1Vczc4dEQ0NDFIVmVZcW9NTTktLWpTQ1pHOEJYQkpQVmhhNVF0d0JlSXF2UdIBrwFBVV95cUxOcmpMLTM2VVM5YmtOdlpQS3lSMG5FVFp2RmM5X0QwNWdIYVQtQmQ4d0dyMjRUcEd1Z2NZUTF3V2lpUkJBcWVSczl3dGFkaEtwWlo2TWhUTk5EQjUxWDRxOWRWa3BuM05Ya1VJcVpDRmZuZnhkamlQWVIyeFZZU1A0c1dMbWRFcmROMzdneDZrNWdnVGJnWUxjLTJ6dzZvT0k1cVRRWm05TFdSLUktM0pn?oc=5",
+   "published": "2026-12-28T22:10:00Z",
+   "cat": "Pemkot & Politik",
+   "kec": "Pasar Kliwon",
+   "places": [],
+   "topics": [
+    "Keraton & Adat"
+   ],
+   "scope": "kota",
+   "strict": true,
+   "also": [
+    {
+     "source": "infojateng.id",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRTJUcV9pNm83MWdRQlRNbU56b1hFd01zT2dvdUxpSDAyUloyQ3ZManc3N1paajRGN2drR0h0VGRsZTFqRWtTUHZ2aEROMnlxMUgtMWZ4Rzh3UUEza2M2RXpaWDdRbmRKczRZVjFESERyVDlFNjB3QWdiakRjYUhhQkR4dXhjNXFxdUU0VkdvNUNLMVIteVU2d3ZnR3RIN3FuR2E0SnJPdHFOVWgtaVR2X3hR?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "e4e017b523"
+  },
+  {
+   "title": "Kejuaraan Catur Junior Surakarta Jadi Ajang Cetak Atlet Muda, Bidik Porprov 2030",
+   "source": "rmol jateng",
+   "domain": "rmoljawatengah.id",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3ktZi1QZ3ZSdEpsRTF5UGt6U09uYU9FY0hTUDFhdWFCcVFXdlJqaERLZUkyZ0ppbk95ZE16dE1aUWt4STJKbi1LdFREM1lyMk9RaEJLU21OQ3B0bGNBYkZzU1hsSGhLN2VZZzVRNXpKWG9TaU9kRVBjWXN6bnVsUUJTRkk1OWhYUkNHdk85cXdlY2NFam9oLTBkWGhsZWlPNGNzV2tMLURDZ1pOaEE?oc=5",
+   "published": "2026-12-28T21:41:31Z",
+   "cat": "Olahraga",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "760a742177"
+  },
+  {
+   "title": "[HOAKS] Wapres Gibran Mengundurkan Diri",
+   "source": "Tribratanews",
+   "domain": "tribratanews.polri.go.id",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTBBMU9YdklwUGwweGVFeUVLbmhUS0JrY25QNzJ3bk1wek1UNm1oUXNrZkg3N1FpZDJsT0hEXzRZcnlDRWhHWEUwNkJzMFMwZS1VYUZMeEptUHBFX0IwX09uUzlLSUtoUjdZMWNqdU1NMzZoQUFJX1NQelQzVE9KNlh4V1U?oc=5",
+   "published": "2026-12-28T20:02:35Z",
+   "cat": "Pemkot & Politik",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "5c23b7d8b3"
+  },
+  {
+   "title": "Tiga Penumpang Hiace Tewas dalam Tabrakan di Tol Batang-Semarang, Truk yang Ditabrak Kabur",
+   "source": "JOGLOSEMAR NEWS",
+   "domain": "joglosemarnews.com",
+   "url": "https://joglosemarnews.com/2026/12/tiga-penumpang-hiace-tewas-dalam-tabrakan-di-tol-batang-semarang-truk-yang-ditabrak-kabur/",
+   "published": "2026-12-28T20:00:13Z",
+   "img": "data/img/a5144ff756.jpg",
+   "desc": "BATANG, JOGLOSEMARNEWS.COM – Kecelakaan maut di ruas Tol Batang-Semarang menyisakan persoalan serius. Sebuah truk yang terlibat tabrakan dengan Toyota Hiace justru meninggalkan lokasi kejadian setelah benturan terjadi. Sementara itu, tiga penumpang Hiace meninggal dunia dan sembilan orang lainnya mengalami luka-luka. Insiden tersebut berlangsung di KM 349 jalur B, wilayah Desa...",
+   "src": "https://joglosemarnews.com/2026/12/tiga-penumpang-hiace-tewas-dalam-tabrakan-di-tol-batang-semarang-truk-yang-ditabrak-kabur/",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Kecelakaan"
+   ],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "a5144ff756",
+   "img0": "https://joglosemarnews.com/images/2025/10/3110-mayat.jpeg"
+  },
+  {
+   "title": "UNS Proses 4 Aduan Video Viral Dugaan Objektifikasi Seksual terhadap Anak",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOC1PX1J4UENYZW94RkUtcmNickMxM1llOUpkYXMxRE1seE9ycTZoaXRUX1Zmamh6cy1xbXJVTHRadUdzVmZMbTl1SVpwREYxaElIdEpDN3JDNEpuYlhzaWkwcXlRVG5GSlRBLUFhQVkzYzBmZDFBTmtMdzA3YnJadDdfV3dkX2xIU2J0Y1N3Z0x4ckpFa0Z2WVJEZEtRTUF6WDZIV2UycjN4Z9IBrwFBVV95cUxOdWIzc2xTYWl4X3dzZU1Ga0Z0OVR5QXpYb2tucHRPSkgtSGtNNVFJT3ROclI3WXRWVFowSlRSSzh5d2pYUXNUczRyaVZaWHJ2Vzk4ak14aXdDTkMyUnEta3FJbncyS3QwYUx2S1ZGcU9Pak52MWt0MjFmaXpqeUc3MGJYV0gzSDhrMHlPb2ZETEZReDNCUk94TGtJV2JvbG95Tlpfa1V1UUFZOWF1dEtJ?oc=5",
+   "published": "2026-12-28T18:57:27Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "12c91a7f1c"
+  },
+  {
+   "title": "Posko Desil PDIP Sragen Terima 284 Aduan Warga dalam 9 Hari",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSUo4QlRJbkJxWUhzSVQ4bnc0eUFwYzZhNHlkSHh6SkVJSFFSbUNPRHVnRkIwaXVTUGNtTndkaHFYcDBaT29iUGVKZ3BRaVZNVUpIY0prV1A0QnA0dFllZTZydDJEWFRDemZEUmNUU3ZBY25XNXZnZDZLc3dmUUl0UEw5d25yOU5MRVZSLThaTl9lamIzRG5B0gGcAUFVX3lxTE5tdnZYcWtNU0g0Z0tUMS1lT1p1NDNsZHFPekprMXJBajZ0VWZNZ29WMmlsYnNuckx3VUx1WGsyUXBEbEpTTVJiUU4zc0JRVzNwcWdBcU5CenVqZXFwVFdLalBYb3hFZThhRk1OeWdKVzFOTmtiUGtLXzJhRTJXNENiaU9zaW5rMkpNYlIxdDZtWGNySTlEX3pjM2p1MA?oc=5",
+   "published": "2026-12-28T18:50:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "e6b4ca3d71"
+  },
+  {
+   "title": "Rakorda MUI Soloraya Perkuat Ekosistem Halal bagi UMKM",
+   "source": "Suara Pantura",
+   "domain": "suarapantura.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVERwZXR4OHlSZXpoTDlRSktodzJsOWo3cGVYV0FzaFotM0xLTkY4WmJicTB0V3BkUVo1Vlpvc2N0SU1VWndycVZ5allrU19mdmZILTdCaUg3XzhzZnlXZmVRbkVITXdwTlNwQmgxV19tVE1Ed0c4OXBvcTg0dTk0dTM2UzBnRGpfNDRIRzB6UEJUdzFkOUNOaEFpRk8zamgtUlE?oc=5",
+   "published": "2026-12-28T18:26:35Z",
    "cat": "Ekonomi",
    "kec": "",
    "places": [],
    "topics": [],
    "scope": "kota",
    "strict": false,
-   "also": [
-    {
-     "source": "FORTUNE Indonesia",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMVIzZTVmMjFnTjBSSzZKMGRIbDROSGU0bm1qcHFZUzZWM2kzcDhJMTNjcWhSeVBCOWRjSUVlU1pMZEdjWFp6YjUyckJtaU03YnIxaFR5TUIzNTRUd2FwS0lUSmJZWHZYZ0hyc0hJQ29tTUtCTVBrZThKd2o2YU5VSjg0OTZDYkJoekN2dWJZX3M3bk1QVU9HTkpSaE0wbmxya29XelVQV2xaWlRlakxkeWlHT29TaVXSAbwBQVVfeXFMTVlYUWpKTlMwQXRJNzFkRXJzZ3p5TDBTZnNrNVFEQnFzM01BWVY1VFlfVEExNWNsWEFScnNobmctZ2FROGxJdktOemRHMk1YUUJVOHptMW5odGJOSVgzTThpZXQ4cnQ3OHNGNG94T0QzQkVrMHFuVHB1aDl3aVg0UEFES2pnQnc1dTRrbjFjY0ZGRHFTVEVzTjdRSmJMMlRZZ3hmdGNMdC0wWUU4LWlqZ3dTWTVkcG91LV9NRGI?oc=5"
-    },
-    {
-     "source": "kontan.co.id",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUlhmS19ySmlFaUFuckw4dDBNTnVJcGtQZVJRTXpjU2JHU2d3b2VvMF92X0R0cjJtS0pHSkhLbmNXb1NrTlZSbVJPX0JTbzY5QnZ3LVd5bDRuWEFTbXVVSzg2eTBHYm1ZWkhWa1lGYWdOU21faVJncUVwY3dZRU9JbWxaS2k3cDlxaFJEVURnX0V0M3Y0M0VKcGVucVZaN0hCQm84V3ctWVJpc0hJQXhYd3lGUG0xNDFCaV9id0gyWQ?oc=5"
-    },
-    {
-     "source": "kontan.co.id",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnVsUU5KT2lCeDJsWW5kRUpOWlVETngydHVXbzJ3VzJiUS1RMFF3U1NYWDcyR0ZQWDZ1enBuU2FBV3JBR2wtNHYzdEgxb0gtVzNBRTNHY2pxRFdaZzVFcjNNdkxkUk8yOU9qZTlPN2FkRzRsbk1GSUZuWU1KR21tRURHVnZMUTlnblQxcVp1N2dNYy0ycVY2bXZFVmcySWc?oc=5"
-    },
-    {
-     "source": "detikcom",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXBYaV9MUlNzalhXTFd4U3JUdGgtbzBuZ2xlZDUwLUVBUms5SW1yTTg4NEJPVUhZMVZ1MWNYS3VLWEJYbzlGVmpsRUI3SWlDSHRXa1JDOS1laTVMcjVwcVh3TnYybjZCNEIta2FhWC0tSVJmcEd4a0tRQWFiR2VaYVZ5eUpwV2pvOE9uVUg0VUN0WEVULUpfUDk5LWNtU3dmVW5JUmdXSVRkMW5FWGfSAbMBQVVfeXFMT3FEUU92dEJOYXZQS2Z5dS1qV3pFTFluNGhuemRnT0xaQ3puVXk2SlJ2amVrdFVuNHNnRmVxblBSeU1GN2RCQ1lJSDNFRWJkbFVwSnItR1RzQl9kRU5Hekh6NkRtU1hZVlhUVUhCZ1pBMDF4Vk4xdW9zNEo5cHNReU1MU2NGZWtQV2U1STNmUGstVzlFSE5WRW1GNm1jakN3V0M4TnBBdl9Mci1NS0RjSmNlNVU?oc=5"
-    },
-    {
-     "source": "detikcom",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOGM4NHlKLXFsb0IycVQ0R0xvWTFraHo4dmMwdGZUZnJKaUVyV0hrVXdScFJtbzNTcjQ0NThObHlQRlR6RFpYeWFpcnBjT0diWlVVWkc1SDNqRjkwX1hZWXJMQlZyVTQ1YU93WHNzNWl3SEVPQTdiSkRQM2xRU0hWYlJ1c0VTbGlUMzl5MXREUGpFcEFENE9zZVNGUUJ6SXpLdXZJekU4bm81QXRf0gGyAUFVX3lxTE1Qc1VxTEZxQzlCNmd4ZkZOUFJ4VjRLbURTNUlGWG5vVmRaek12cEhZZ0kzclZsYTJ5TWxDMFI3bU1nZ2x4UTZfNEFFcF8zS0xYV1ZnQTNGUlppVnF0NlNmQ0lGU0tXU2J6c3l0ZmJGeEdHMUw1UWFVdFZna0UtUE5LeFRxMlk5c01rTWpVS0FvUW1EU2VmOGVoekZNUlcyajdBMDdCc29BZjRSUzFZalpYTUE?oc=5"
-    },
-    {
-     "source": "MediaKompeten",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YREtKbHVDZ3VQWW9ueUFvOHdMeS03Q3NKeGhyQnUwX01sMFFtOV94eTcxNHR4Ql95X2Q0UGpzc3Q0NGNJWGtMSTBpc3RNbkxhZHY0ZW1DOUFfUHFtbzQyaEJJRTh6UjczcE9ocnA3dEJvZm9vQTZrbkZR?oc=5"
-    }
-   ],
-   "hot": 8,
-   "id": "5c78ff73e2",
-   "src": "https://ambon.tribunnews.com/travel/109987/jadwal-krl-jogja-ke-solo-berlaku-29-desember-2026-hingga-3-januari-2027-harga-rp-8000",
-   "img": "",
-   "desc": "",
-   "tries": 1
+   "also": [],
+   "hot": 1,
+   "id": "f18195cef1"
   },
   {
-   "title": "Harga dan Jadwal Keberangkatan KRL Solo Jogja 29 Desember 2026, Cek Stasiun Keberangkatan",
-   "source": "Liputan6.com",
-   "domain": "liputan6.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmNpZEJueUtMeHQ2ZXY5NzcwbHB6OEJJRTFDRVlyWWROXzV2UVRmU284ZHdOaFVxVFlCV18xNThtRVNScGxsTHVxakFjelpoZnJQdDhyQlNKVUJ4S0dfQmwyUEJSdFJ5SXFVXy1ZNGxGM2ZtaUE2ZHRMWXU3VWtWVTRmOEIwTUZEVUtyaE44Tnk2eVViRzU1VkRvVWF0ZnhW?oc=5",
-   "published": "2026-12-28T16:57:08Z",
-   "cat": "Lalu Lintas",
+   "title": "Atap Los Daging Pasar Wedi Klaten Rusak Parah, Perbaikan Diusulkan 2027",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1lKS0dDNERUZ0lFRkg1SVBKamlXNDlpd1gyV0VFTHpJWkFhdHRnNHNBMFd4YUVhVEtLa05jcENkb3M3X1ZBR2E4dXdOV0pWSzFsMFVVSzhOazdiZ1NPNmg0c0JiNE96RDYxN0RNRlM0N2p0bmZFdm1kTW9RVEdQWnVDWlFpeGxrRVczRzlRUmZWVlMyVGRNM09wbTZpajhfVzB0Q1lR0gGrAUFVX3lxTE0zS0gtaEJOV1ZOLWw5N1NTeHpndUZvTV93N2NHOWlYZVU2VGNoWFJVSUstbkpiSXoxRjlGa0c1QlRucjl4OTlCTTM1d3FxMVIwRFhsYmRhY1FWT3J2Z3BFcUVab3REdHRDZGtHOEFhQzZCMUhDeWVFem05ZVBkVzJTYXlSVk1CLWVJRGhrU3FLa1RVUV80YjJqZHA5bUltR25BXzVwRlNFLUxaWQ?oc=5",
+   "published": "2026-12-28T18:10:00Z",
+   "cat": "Ekonomi",
    "kec": "",
    "places": [],
    "topics": [],
+   "scope": "raya",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "231ec8200f"
+  },
+  {
+   "title": "Balekambang dan Ngliyep Catat 14.336 Pengunjung dalam Empat Hari Nataru - Indonesians.id",
+   "source": "Indonesians.id",
+   "domain": "indonesians.id",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLVZHZW54bmZ5cHhXNjdJbXdpRkFURE0wOXV1eEg3cXJhZ3MwOUdXRXFsdEdOaEJoN1piSnZNSnhtbEY0VGhUbGxMTFVscVVDb09jdUw4Tm5wQy1PN0NKQ1VvR21ZZ0RGNjVmSW9qMzZPSzBreXB3V1E0Z2pkdVBzUk5Bb2NoX3I1ellmQjlXV3JPcW9JWUNXdm10MFRweDFLTURLVEVSYVlLem5BeDVCTnFDMFpIclF1WlpVQVpR0gHDAUFVX3lxTE8tSGE2MlpsWjZNeDJaNFJhYXN3UVUxSkF2R1NwaVdlcVVXUnotQWkyZldOelhXNkN0ZVlaTkhFWUNEZTV3ZFBMclQxWlRTbjB6dDR0S3Jjc3MwNlJyT0ZwaVJCZy1nZWZDQWdmZzJCUjI0RElFd1pKTGVsVW9La1NVTHFIY0txQnVvcDVIMEwtXzZ0Q0NVSlE2d29BQXRSV1pmOGNuQWlxeUJtLTJ0b2pxcThpVlV6LXVsbTdhc3pZcEhBTQ?oc=5",
+   "published": "2026-12-28T17:10:39Z",
+   "cat": "Lalu Lintas",
+   "kec": "Jebres",
+   "places": [
+    "Taman Balekambang"
+   ],
+   "topics": [
+    "Nataru"
+   ],
    "scope": "kota",
    "strict": false,
-   "also": [
-    {
-     "source": "Tribunsolo.com",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVVJIUGVnS09QT19WdzU4REp2YThjanR4ZVAycTJLSUNkRFRTeHRzR3dQcm9CbE5LNS1PdXF0bW5xOTM4SGNiTEFRYWhfWUtkakNmM3c4UllCU2dTNHhiM2xPaGpsTXJQYmRKdHl6aV85Z1R0RHJVVFNlQm84MjQxMzBlUk96bVRJTXo5X3ZBYXdvXy1pbkhSdGJfRHRpMHRxUHN0UzlLdnBNaVV0TmNEZXJHUTl3WUZRYXdMMHRDUHpyVG56LVVDRHJDanRfSjJxQVE?oc=5"
-    },
-    {
-     "source": "MetroTVNews.com",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRGswajhHTFozQ3M3bFlfcmpFa0lreFlUanRRZGlJS1JZZG92MnFIbl8yRmpGUWlLSG52OHUxOWxHVy1tUEVzc0pfWWpETVZNdlBhcXMzVFpyVTFxcWNmWDhkeldHb05RMGpCVEVwSmpPQUtaTS1GaXBWTUpDUHVJdC1yTmd1WnBKSnQxMmxKTQ?oc=5"
-    },
-    {
-     "source": "MediaKompeten",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yWWZzV3cxRmRQQ29objZFbEpVMTJlN1ZBY1pHMGxTdlhiSWJKcF9yRG9KMmFfell0SU5ta3czaHVNOXhMTDVoN0lMNEFhN2Y3MDNILTNTYTV3ekNNdFIzT2NGM2hLTmlIYWhiYWttX0pXM191Q2prQk1n?oc=5"
-    },
-    {
-     "source": "Kelumajang",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUZldkJSbHhiNUwwT0FWTDF6TUp6OVVUTFI0T0ZuVHNzUEFieWd3WHdRUmdybENHNS05bHVHM3RpYkJZXzVTYU5hZG9DVFdBbDRkZWNWeEhiMXE4cFFkdzROeHNrQWhKVGE5aXB4ZDlFcXl4dkxzeGR5THE2aklOQVJVQ2d5R3hRdXp6TF9BU0JqQ0FfNXQ2bkZvRGtfaWpHNVFDSXpNUUVHT1pHTWFZYlRHcC1GRkFuZTJtYjNpdGlGaC1CNTZqUtIBzgFBVV95cUxQVFl5RVJFZlRmeVZDUHFXN09HTmNiMnhOd09xM1VRR1lfMDRLaXgyVktxV1hybVVuQktTdzNCdkhxT3JWWnppZHZWLWhoLWloLUk1SE5QcWhncFFuOWhfRTREZGFodGhvNXBURE9Dc2FrS1VncVdvZ1p0TUF5WGlROGdRcHVGTC1YOEhEWUJGaW80M2hMTkt2LWlvX1hGZmVyR3gxOU9ubEhBaEc4UzFEblhwbW50ektFNVpWMk1nRVZTNmhZSWlsSzJNdkJIQQ?oc=5"
-    },
-    {
-     "source": "Radar Solo",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UOERDdGZUMmc2UG5qeXllNGIyQUxrcURDYmozNjIxcVFVdHlHYVpSa1lCV1lRNWtwTFgyaHFkSGN4X1Z5N0lkOEZQenk0clM4dW9McFo4YmRYMm9abi00ejM2VHotcE9EMUgta21IYUtBVUU0ZmVoTUZOUmY?oc=5"
-    },
-    {
-     "source": "Radar Solo",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGdkTHgwQklQMVdOdDAwRWExZ1RnMFk5aTZvLTcxX1ZXcWxKcURRT0lVOXVveXdhMS05THo4TEEtcWcyblppWkFaeWdpYVpaUzhNamVSdHg0d3hMM0l5TGJVSlhxUFV1UV93dEhySVRpNVlLOVJJZ3M3d2hQZDF2OHVHSlp1eEJYQUg5NEwyMTR3UlNkek9NZ3RJb3Ryb2drVkJFSVUxY1lCY1o5a21BczVXTHE1N3FyMDJ1cU9XNkJlT0N1eUQyak5XeXlKZ251MVV1MdIB2gFBVV95cUxQdkd1Z1daSFFWZGdUUVFnQ1ZKeUtmOHVCWDhiNk50YjFjM09UVUlzYm9ZMGswV0xrS043amo4bmRjRFJ6QnVQMXQzaG5pdUx4ZXFjbjktMHBhMm4xX2VpbTI0LWFLRkRValMzSDU5RHZJVUotNDR5VlZFVnZ5aGYtM1QzZ1VhYkw2RGxOZnhYVzBSVUYyclh0TFdHUFdTTW92cDN4aGxLYjRpTS01ank3R2RxMmREdzh0YjVyMHN1OENJWURLVkRDRWVKOEEzQ1ROa1ZSclpKc2lnQQ?oc=5"
-    }
+   "also": [],
+   "hot": 1,
+   "id": "5b7399abfd"
+  },
+  {
+   "title": "Perupa Abadikan Bangunan Bersejarah Keprabon Solo dalam Pameran Sini Seni",
+   "source": "Espos.id",
+   "domain": "solopos.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQa2VOaDlhUTRHbmVBU2s0Z1JoaUxXU2ppZnFpdUluM3RsenN4THhPZlBVbG0zOUJVeEdiUFlQSGhmejF6Y3RjeFl1ZHlVczd5Ykh4RFM0MWhJQkxhbWRUVkQtbXhDWmZIWUdtZDg3VVBiOXhiM2dONV90LW1vbkVEUEFscS1sdGZUcFMwT2szeDlGOVN2NnhrN1lpTXQyUXE1S01iZHpmY0xRUdIBrwFBVV95cUxQRUN0UlZkdTVDUDQyTlJYelZseTlHYjJhU2dicjJka2R4NW9nU0VQMFdIdFdWQUNQNzFEcGNONHdLbkJETmZSUWpvNVdQVXNOb0dpamZSVzZrNG9wQlZtMjBLcUJQdzRTazlIWURRREVsSVVldEVqWGpmWUs4ZzZiQm1MQnpfMDBOaXJCRjd1bTNIMTdkWnc2Q2lEZC1mNFRTTUQ5MWZkZmd0TXZEWjJR?oc=5",
+   "published": "2026-12-28T17:10:00Z",
+   "cat": "Budaya & Wisata",
+   "kec": "Banjarsari",
+   "places": [],
+   "topics": [
+    "Event & Festival"
    ],
-   "hot": 7,
-   "id": "71fd445cbc",
-   "src": "https://www.liputan6.com/hot/read/8360965/harga-dan-jadwal-keberangkatan-krl-solo-jogja-29-desember",
-   "img": "data/img/71fd445cbc.jpg",
-   "desc": "Cek harga dan jadwal KRL Solo Jogja 29 Desember 2026. Simak tarif Rp8.000, 14 pilihan keberangkatan dari Palur, dan jadwal setiap stasiun.",
-   "img0": "https://cdn1-production-images-kly.akamaized.net/c8Z5-Wo55-Tp6epB4X-j8peRwAA=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9367532/original/076720000_1791353020-SnapInsta-Ai_2499253408504246426_279948745.jpg"
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "07010b5aaa"
   },
   {
    "title": "Pembangunan 35 Paket Jalan Sragen Rampung, Drainase Sukodono Jadi PR",
@@ -106,29 +1050,7 @@
    "strict": true,
    "also": [],
    "hot": 1,
-   "id": "879df30051",
-   "src": "https://solopos.espos.id/pembangunan-35-paket-jalan-sragen-rampung-drainase-sukodono-jadi-pr-2278879",
-   "tries": 1
-  },
-  {
-   "title": "Bukan Tempat Wisata, Rumah Jokowi di Solo Dikunjungi 1.600 Orang Sehari.",
-   "source": "rmol jateng",
-   "domain": "rmoljawatengah.id",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY0RmZkQ5cUxxd1VNS0doalZOZFRrX0wzM1AwUzJNQ0RuREE0eUt1bDFBb3I4WVdCWVotMUF0V0JBcXVDOVBFeC12c3ViTk9LWFIzY2FZU3dKQWJxVks5VVRCRjlfNGhmRzB4bV9SWmNySFc2YkhTbHNmSTBPYV9wRXBKaFRDU2phTG82a2tzXzA1WDVtYUh2aTcxZlpqMHBW?oc=5",
-   "published": "2026-12-28T16:47:33Z",
-   "cat": "Budaya & Wisata",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "457907e8f3",
-   "src": "https://www.rmoljawatengah.id/bukan-tempat-wisata-rumah-jokowi-di-solo-dikunjungi-1600-orang-sehari",
-   "img": "data/img/457907e8f3.jpg",
-   "desc": "",
-   "img0": "https://cms.rmoljawatengah.id/uploads/images/2026/12/image_750x500_6b31dc73497a7.jpg"
+   "id": "879df30051"
   },
   {
    "title": "Jadwal Imsakiyah Kota Surakarta Selasa 29 Desember 2026: Dilengkapi Waktu Salat Fardhu & Niat Puasa",
@@ -143,12 +1065,8 @@
    "scope": "kota",
    "strict": false,
    "also": [],
-   "hot": 2,
-   "id": "e15aba495a",
-   "src": "https://wow.tribunnews.com/news/423128/jadwal-imsakiyah-kota-surakarta-selasa-29-desember-2026-dilengkapi-waktu-salat-fardhu-niat-puasa",
-   "img": "",
-   "desc": "",
-   "tries": 1
+   "hot": 1,
+   "id": "e15aba495a"
   },
   {
    "title": "Bagian Kesra Setda Surakarta Dampingi Mahasiswa Magang UNISRI dalam Penilaian Kader Posyandu",
@@ -164,11 +1082,7 @@
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "14076492ea",
-   "src": "https://www.fokusjateng.com/2026/12/28/bagian-kesra-setda-surakarta-dampingi-mahasiswa-magang-unisri-dalam-penilaian-kader-posyandu/",
-   "img": "",
-   "desc": "",
-   "tries": 1
+   "id": "14076492ea"
   },
   {
    "title": "6.500 Eks JI Kumpul di Solo, Pangdam Diponegoro: NKRI Rumah Bersama yang Harus Dijaga",
@@ -184,11 +1098,34 @@
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "ce76e289f7",
-   "src": "https://www.rmoljawatengah.id/6500-eks-ji-kumpul-di-solo-pangdam-diponegoro-nkri-rumah-bersama-yang-harus-dijaga",
-   "img": "data/img/ce76e289f7.jpg",
-   "desc": "",
-   "img0": "https://cms.rmoljawatengah.id/uploads/images/2026/12/image_750x500_6b30c416ec9e7.jpg"
+   "id": "ce76e289f7"
+  },
+  {
+   "title": "Kijang Super Terbakar di Andong Boyolali, Pengemudi Luka Bakar",
+   "source": "Suara Pantura",
+   "domain": "suarapantura.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHNYSUdRRDJSU05GeU83Q3I0RnE1Q0JzbUVxMkJKYWRmS2xjajdrbGhJaFNGOG1SQ1dHaEV0Y1M4WngyVklqQjJSTGZrLTZPd0tFRDUwNmw5eE9HanBLaVNGWmp3T2VJTktGVlJGOWhSQUxWRjVuUTdLLXZNd0o4SXRlYS11MmUybnRhZHZvZTk3Q2xoQ2lZREJ2bGo3eXhOZGV5Wm12QUZqczg?oc=5",
+   "published": "2026-12-28T16:23:43Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Kebakaran"
+   ],
+   "scope": "raya",
+   "strict": false,
+   "also": [
+    {
+     "source": "Espos.id",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdElzc0l0QnkyOEg1SGdRQWRwSlgzekxJTVk1UVJ5MFRLM3pQbkVvNHdndk9aNVdjNnZNNFNVZDhUZWhCbG1zVS01aFVsN0RwZFBNZnd1SFFoVlRTai1CZEJ5NzU5Y1hJQmZTd1R0cFh3Vm9qdG5DcHp0VlAybUxQUDR6ZzlyQ2E4a2FUdnJycWZ1XzNEWUxleFYyeWpNaXBEX0NFcGZ1SdIBrAFBVV95cUxQY0htMjZ4RWVPdmxlVXFFZWFjOUxITHhSaXhzZ0xCTG5qQWExQzhOUjdfd2hROVY1amY4dWZINnRQRG1CVFJJdW11QkVld2hOY2dfSng5SUMwRWQ4bW5TbzFBMUpiRDVwbG5EZ1FnUmVyV1Vqa0doZUdFUmt3ajVRcmo1dXI3YkQtMFpFRnhfUWNwYUlpUmpuVE0wcTVaRElqUmtsYUppRk16Z3NJ?oc=5"
+    },
+    {
+     "source": "RRI.co.id",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRU5WUmhPWXpvZjBnREFSVkkwLXRiRlE1UHlXV1pOOHFPWE5WVENBYzZTOG5OQ1FUMDZacHF6ZFM0Ty1zTDRLbnAtVmNjVDdiMmJTdXptcHlhZHNxUHAwM291UjdTZVlFRTBMWV9tS0pQTE93dTNsaVBtTjlJckJJRmJoVExycUxLWl8wUzcyRThzMWJqVUJucVhLZWllQW94cV9kcDUzWXQzdDY1QlJpRnFCUmc2QzZpZm9pczFZVQ?oc=5"
+    }
+   ],
+   "hot": 3,
+   "id": "f26f360be2"
   },
   {
    "title": "UNS Selidiki Video Percakapan Berbau Seksual yang Viral, Satgas PPK Turun Tangan",
@@ -208,11 +1145,7 @@
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "d2359a98de",
-   "src": "https://mediaindonesia.com/nusantara/972183/uns-selidiki-video-percakapan-berbau-seksual-yang-viral-satgas-ppk-turun-tangan",
-   "img": "data/img/d2359a98de.jpg",
-   "desc": "UNS menegaskan mengecam keras segala bentuk ucapan dan tindakan yang melecehkan merendahkan danatau menjadikan anak dan perempuan sebagai objek seksual",
-   "img0": "https://asset.mediaindonesia.com/news/2026/12/28/1798474033_82bbc13779e1779df9ad.jpg"
+   "id": "d2359a98de"
   },
   {
    "title": "UNS Terima 4 Laporan Kasus Fantasi Seksual Mahasiswa",
@@ -228,13 +1161,13 @@
    "topics": [],
    "scope": "kota",
    "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "813e1ceed3",
    "src": "https://www.liputan6.com/regional/read/8361389/uns-terima-4-laporan-kasus-fantasi-seksual-mahasiswa",
    "img": "data/img/813e1ceed3.jpg",
    "desc": "Kasus ini dalam penanganan Majelis Kode Etik Mahasiswa UNS.",
-   "img0": "https://cdn1-production-images-kly.akamaized.net/XTES31nu-uFfa8Las3wFXglXFDY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9428034/original/028242300_1798462485-Potongan_video_mahasiswa_UNS_terkait_fantasi_seksual_ke_anak_kecil.jpg"
+   "img0": "https://cdn1-production-images-kly.akamaized.net/XTES31nu-uFfa8Las3wFXglXFDY=/1200x675/smart/filters:quality(75):strip_icc():format(jpeg)/kly-media-production/medias/9428034/original/028242300_1798462485-Potongan_video_mahasiswa_UNS_terkait_fantasi_seksual_ke_anak_kecil.jpg",
+   "also": [],
+   "hot": 1,
+   "id": "813e1ceed3"
   },
   {
    "title": "Keluhan Peserta JKN Tak Boleh Diabaikan, BPJS Kesehatan Surakarta Perkuat Peran Petugas PIPP",
@@ -272,11 +1205,11 @@
    ],
    "scope": "kota",
    "strict": false,
+   "src": "https://newestindonesia.co.id/berita/nasional/kasus-percakapan-mesum-mahasiswa-uns-viral-kpai-ingatkan-risiko-grooming-digital/",
+   "tries": 2,
    "also": [],
    "hot": 1,
-   "id": "bcb5ee5dd4",
-   "src": "https://newestindonesia.co.id/berita/nasional/kasus-percakapan-mesum-mahasiswa-uns-viral-kpai-ingatkan-risiko-grooming-digital/",
-   "tries": 1
+   "id": "bcb5ee5dd4"
   },
   {
    "title": "Okupansi Hotel Boyolali Capai 90% saat Nataru, Banyak Tamu Pesan Mendadak",
@@ -294,53 +1227,43 @@
    "strict": true,
    "also": [],
    "hot": 1,
-   "id": "7eede6f56c",
-   "src": "https://solopos.espos.id/okupansi-hotel-boyolali-capai-90-saat-nataru-banyak-tamu-pesan-mendadak-2278875",
-   "tries": 1
+   "id": "7eede6f56c"
   },
   {
-   "title": "Kejuaraan Catur Junior Surakarta Jadi Ajang Cetak Atlet Muda, Bidik Porprov 2030",
-   "source": "rmol jateng",
-   "domain": "rmoljawatengah.id",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV3ktZi1QZ3ZSdEpsRTF5UGt6U09uYU9FY0hTUDFhdWFCcVFXdlJqaERLZUkyZ0ppbk95ZE16dE1aUWt4STJKbi1LdFREM1lyMk9RaEJLU21OQ3B0bGNBYkZzU1hsSGhLN2VZZzVRNXpKWG9TaU9kRVBjWXN6bnVsUUJTRkk1OWhYUkNHdk85cXdlY2NFam9oLTBkWGhsZWlPNGNzV2tMLURDZ1pOaEE?oc=5",
-   "published": "2026-12-28T15:41:30Z",
-   "cat": "Olahraga",
-   "kec": "",
-   "places": [],
+   "title": "Tanggapan Kampus Terkait Video Percakapan Bernuansa Seksual yang Dilakukan Mahasiswa UNS - Suara Karya",
+   "source": "Suara Karya",
+   "domain": "suarakarya.id",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY25HenZ6aVFTZzNiSDJtSVhHOWJfc2NGMjQ0OW9VUWJ6TmtPekF2UF82M2p6WldFUkhlZHFJaHgxUUExZFM4VXBCaGtGYVlPNUE5N05kTFR3T3oyODgwM2w1RXZHWGJUSnA1ZllCYVBPZ3VCT3NDUERLWnJRSk9oQkZZanpTaTdHdXBRMDl3cUxMWnpNVEh2ZTZrZk9qS2Itb1lwR1NEVG1RbVZZTlg3LUpKa2o2a1ByV1hVNVV6VXVuU0dVblh5WnY3c3N0d1Va0gHWAUFVX3lxTE9XakI5Z2NHMnJoWnhabFBmdnB6ZVRlbnl2X3F6ZjNXVVBlcG1wQkx0WjU3ZHpoVE5YOUVjcl8wcmM3MW44NlVFaVdaXzE3SEtvbVpfOGdhTlZpQk51dXh1b0JRZTlXMjZzRHZNZUpRLU8zcFJicHhTbzNfQ2V4cEJTWnlKS2pGazRxV2ZibzZDekFLNEZVWloyYlVfUXlxbkczdjdETFpmMmZ4UTBUT2lNblctWlFSTmlkLXBDTHh4eU5ycmI3Y1lzdGJ2ejZsRkc3Qk45NXc?oc=5",
+   "published": "2026-12-28T15:38:20Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
    "topics": [],
    "scope": "kota",
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "760a742177",
-   "src": "https://www.rmoljawatengah.id/kejuaraan-catur-junior-surakarta-jadi-ajang-cetak-atlet-muda-bidik-porprov-2030",
-   "img": "data/img/760a742177.jpg",
-   "desc": "",
-   "img0": "https://cms.rmoljawatengah.id/uploads/images/2026/12/image_750x500_6b322e39455d0.jpg"
+   "id": "14b7db23e9"
   },
   {
-   "title": "Pemkot Siapkan Dukungan Anggaran untuk Keraton Kasunanan Surakarta Hadiningrat",
-   "source": "infojateng.id",
-   "domain": "infojateng.id",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRTJUcV9pNm83MWdRQlRNbU56b1hFd01zT2dvdUxpSDAyUloyQ3ZManc3N1paajRGN2drR0h0VGRsZTFqRWtTUHZ2aEROMnlxMUgtMWZ4Rzh3UUEza2M2RXpaWDdRbmRKczRZVjFESERyVDlFNjB3QWdiakRjYUhhQkR4dXhjNXFxdUU0VkdvNUNLMVIteVU2d3ZnR3RIN3FuR2E0SnJPdHFOVWgtaVR2X3hR?oc=5",
-   "published": "2026-12-28T15:27:38Z",
-   "cat": "Pemkot & Politik",
-   "kec": "Pasar Kliwon",
+   "title": "Foto Kunjungan Balekambang dan Ngliyep Melonjak, Polisi Perketat Pengamanan Pantai Malang Selatan",
+   "source": "VIVA Jatim",
+   "domain": "jatim.viva.co.id",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUc5ellKWko1dS1BdWlnX2c1OUUtZHR6aHhoMERXeklZSUZPMnBXZzNMWW44VUwySjhUdDRvUlZnamtoZDBYWi04d2xCUDhScWVjZ3QwTFVFMG11bVFFMmlvUFpSd1J3Y2FOdGZ6SElGVVhySTdfdDcwbzlkZFhGbkVpand3YkhVb2wzaTN6VGtSek9FaWRNOGg1dVBXR0QzVFFSVm95N1h1NkI4MmpkeFZXTzctV0p2WVVfc0d6Wk5iYW5UQmc?oc=5",
+   "published": "2026-12-28T15:32:16Z",
+   "cat": "Kriminal",
+   "kec": "Jebres",
    "places": [
-    "Keraton Surakarta"
+    "Taman Balekambang"
    ],
-   "topics": [
-    "Keraton & Adat"
-   ],
+   "topics": [],
    "scope": "kota",
    "strict": false,
    "also": [],
-   "hot": 1,
-   "id": "70a92605d1",
-   "src": "https://infojateng.id/read/94583/pemkot-siapkan-dukungan-anggaran-untuk-keraton-kasunanan-surakarta-hadiningrat/",
-   "img": "data/img/70a92605d1.jpg",
-   "desc": "Surakarta, infojateng.id – Pemerintah Kota (Pemkot) Surakarta mulai menyiapkan dukungan anggaran untuk menunjang pengelolaan Keraton Kasunanan Surakarta Ha",
-   "img0": "https://s3.nevaobjects.id/ijat-assets/ij-media/2026/12/solo_11zon-300x170.jpg"
+   "hot": 2,
+   "id": "77d1740013"
   },
   {
    "title": "HIPMI PT UNS Gugurkan Jabatan Ketua yang Bercanda Kekerasan Seks Anak",
@@ -358,9 +1281,7 @@
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "e0ddc68fc8",
-   "src": "https://www.detik.com/jateng/berita/d-8817594/hipmi-pt-uns-gugurkan-jabatan-ketua-yang-bercanda-kekerasan-seks-anak",
-   "tries": 1
+   "id": "e0ddc68fc8"
   },
   {
    "title": "Viral! Mahasiswa UNS Bercanda Mesum soal Anak, Begini Respons KPAI",
@@ -429,27 +1350,24 @@
    "id": "4d9eca4827"
   },
   {
-   "title": "Mobil Kijang Terbakar Usai Mogok di Andong Boyolali, Sopir Luka Bakar 45%",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdElzc0l0QnkyOEg1SGdRQWRwSlgzekxJTVk1UVJ5MFRLM3pQbkVvNHdndk9aNVdjNnZNNFNVZDhUZWhCbG1zVS01aFVsN0RwZFBNZnd1SFFoVlRTai1CZEJ5NzU5Y1hJQmZTd1R0cFh3Vm9qdG5DcHp0VlAybUxQUDR6ZzlyQ2E4a2FUdnJycWZ1XzNEWUxleFYyeWpNaXBEX0NFcGZ1SdIBrAFBVV95cUxQY0htMjZ4RWVPdmxlVXFFZWFjOUxITHhSaXhzZ0xCTG5qQWExQzhOUjdfd2hROVY1amY4dWZINnRQRG1CVFJJdW11QkVld2hOY2dfSng5SUMwRWQ4bW5TbzFBMUpiRDVwbG5EZ1FnUmVyV1Vqa0doZUdFUmt3ajVRcmo1dXI3YkQtMFpFRnhfUWNwYUlpUmpuVE0wcTVaRElqUmtsYUppRk16Z3NJ?oc=5",
-   "published": "2026-12-28T15:14:07Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
+   "title": "Viral Video Ucapan Mesum untuk Anak Kecil yang Dilakukan Mahasiswa UNS - Suara Karya",
+   "source": "Suara Karya",
+   "domain": "suarakarya.id",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSTNkTkNTMktHNE52S1pobWVMcjFON1BsLTRYclVBdFBKREZRS3lRelBjUW9GczZSbGFFcHgzTEJ6eG04RWw2dkQzUzBINzJZZGtjWnhrRkpEMWJFV1BwSmRCdEU2bUNKbFZIWlUwRzB3Ri14N2ltTWxXQ2ZMOW45Y3F2WEhfeFNoYktfQ3dXMVRKcTdKeGVqN09xRXhBdjY1LTFORDdxQVZqYUg0U2dwZExVblBkTm5l0gG-AUFVX3lxTE9sMTJScHRwT0k5TmNjNi15eGhoUGJZSnAtN0hISkVrbG9iYlI2SWVIUWlYWkh3QndGLUN4MGxYVE0wMVNRMUFBX3pfT3pZbUprOGVKaEpDTTkyQnFfZXFXeWdQUld6TGVaNzhCYXZQaDlGb2pmbnpkZlRxOWhjNmI2SHRNVkNpVi0zd1pQd2pVcGhEZ3lOMHVGQlJkY0ljYkNuTlZBVTY0LWU2bnZ3QWdyXzBFc3haNWN3bk9odEE?oc=5",
+   "published": "2026-12-28T15:07:18Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
    "topics": [
-    "Kebakaran"
+    "Viral"
    ],
-   "scope": "raya",
-   "strict": true,
-   "also": [
-    {
-     "source": "RRI.co.id",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRU5WUmhPWXpvZjBnREFSVkkwLXRiRlE1UHlXV1pOOHFPWE5WVENBYzZTOG5OQ1FUMDZacHF6ZFM0Ty1zTDRLbnAtVmNjVDdiMmJTdXptcHlhZHNxUHAwM291UjdTZVlFRTBMWV9tS0pQTE93dTNsaVBtTjlJckJJRmJoVExycUxLWl8wUzcyRThzMWJqVUJucVhLZWllQW94cV9kcDUzWXQzdDY1QlJpRnFCUmc2QzZpZm9pczFZVQ?oc=5"
-    }
-   ],
-   "hot": 2,
-   "id": "e785c5105f"
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "7bddda2f2d"
   },
   {
    "title": "Viral Dugaan Asusila Verbal Mahasiswa UNS Solo, Satgas PPK Terima Empat Laporan dalam Tiga Jam",
@@ -510,7 +1428,7 @@
    "id": "a45c585e83"
   },
   {
-   "title": "KORLANTAS POLRI TURUN LANGSUNG KE SRAGEN! Pos Terpadu Exit Tol Pungkruk Dicek, Ini Pesan Tegas untuk Personel Operasi Lilin 2026 – Fokus Jateng",
+   "title": "KORLANTAS POLRI TURUN LANGSUNG KE SRAGEN! Pos Terpadu Exit Tol Pungkruk Dicek, Ini Pesan Tegas untuk Personel Operasi Lilin 2026",
    "source": "Fokus Jateng",
    "domain": "fokusjateng.com",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOOHU5S196cjJaa09zUXJlVDNocER4d21qa3V5emZxQklpRFA3eXRHcVhHU0NEUWhvSEpYdWJORHhuWEJlMWpsXzRQZWJ6RHdWYVlfcHJzb28xUWFwSWxDbEV0QURiVXEwVFZ5Nzc4NnFKTTlWZ085Zk9Ka2dxc3c0akxoYzVjYXRZcC1pZDNrQU1XZ1daZjN0NzFsLVV2TmFuUl9Qbk85c2g1a0EtOVdFa2M1UnFDZVpNdjN4NDE2Z2VyY1dtdHdXMVhMVUR1WHdJVThpZjdGbThudlVaU3plZmtCN1hDQVdlVVQ3Z3FpajUxZjBHZWs1TVh3?oc=5",
@@ -523,27 +1441,7 @@
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "834ac64a56"
-  },
-  {
-   "title": "Kasdam XXII/TB Pimpin Sidang Wanjak Perwira, Tekankan Objektivitas dan Profesionalisme Karier Prajurit",
-   "source": "Kabarjoglo",
-   "domain": "kabarjoglo.com",
-   "url": "https://kabarjoglo.com/2026/12/28/kasdam-xxii-tb-pimpin-sidang-wanjak-perwira-tekankan-objektivitas-dan-profesionalisme-karier-prajurit/",
-   "published": "2026-12-28T14:54:52Z",
-   "img": "data/img/1d65b2d273.jpg",
-   "desc": "PALANGKA RAYA – Kodam XXII/Tambun Bungai menggelar Sidang Dewan Jabatan dan Kepangkatan (Wanjak) Perwira Triwulan IV Tahun Anggaran 2026 serta Sidang Kenaikan Pangkat Perwira periode 1 April 2026. Kegiatan tersebut dipimpin Kasdam XXII/TB Brigjen TNI Sugiyono, mewakili Pangdam XXII/TB Mayjen TNI Zainul Arifin, S.A.P., M.Sc., di Ruang Yudha Makodam XXII/TB, Senin (28/12/2026)....",
-   "src": "https://kabarjoglo.com/2026/12/28/kasdam-xxii-tb-pimpin-sidang-wanjak-perwira-tekankan-objektivitas-dan-profesionalisme-karier-prajurit/",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "1d65b2d273",
-   "img0": "https://kabarjoglo.com/wp-content/uploads/2026/12/IMG-20261228-WA0022.jpg"
+   "id": "9e70c25c84"
   },
   {
    "title": "Mahasiswa UNS Viral Bercanda Kekerasan Seks Anak, KPAI Minta Aparat Selidiki",
@@ -585,6 +1483,24 @@
    "id": "9b1265b23f"
   },
   {
+   "title": "Petugas Gagalkan Penyelundupan Sabu dalam Cilok ke LP Sragen",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXy1PeWp0dklCZUliZmt1di1YLXpHOFlVeHpIdWtwZE5YaEtYVGpndDZpbVJkWWxkUkNxRXRXUC0wazRuUElUbnlobjJMbnlyNWdqRzNlVG5hWk9tOTh6cnFLaWxiSktCNGExVGIwSmJ1bk9RSFJEZnFsTnpZaUZ2cXFVd0JDTXE1T2I4MDhFU0FjcWR6OWhIbDZEZ01NY0ZGeElTLVRzLV8zbHZNUThmY2JaZVJ5QQ?oc=5",
+   "published": "2026-12-28T14:52:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Narkoba"
+   ],
+   "scope": "raya",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "4e7134fa61"
+  },
+  {
    "title": "Berita Sd-muhammadiyah-pk-solo Terkini Hari Ini",
    "source": "Pikiran Rakyat Solo Raya",
    "domain": "prsoloraya.pikiran-rakyat.com",
@@ -616,15 +1532,11 @@
    "strict": false,
    "also": [
     {
-     "source": "Radar Solo",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZU5JVGtrVDQ4bnNHYTJyMU9SQVhlLV9jY1hlVnc2RjdlOFFhVDFLdEllWEJhS1dLLUt6Q3NPeXNXUkF0eVY4LVNZdFYtZ01GZF9rRk1pTGVyYXB4bVVlb281WlRJdThycVBUcEMwcmlZcG13djZISkZTcVFYV1JwSkRlV2Q3YURDcnczQ0pvZ25OWDhaSjVqSUJKSklXOWpReVU4ZmhtZng1TTc0UEs3Y3poVWx4Z1RFc29lblF6cl95NWZXRG84OWE4MEthby1sYmlqX184cmpoTXN3SV9ZVNIB5gFBVV95cUxOZ0dNYktGcWdvd0tuSXdjazZCMjhfNXo4WEphWG9ldklSMVpnelhsazZNSk0wSDE4SGdzNVBHTUEwUm81U05sbjhRQWZQaF96eGs1d0V1NlZVVEExYWVDSmNJU29yUGp4dTNUMG4tSUwxM09RN1B5ajduZUs0eWVKVjNUX3Q0ZFhEb3VsMV9La3dmSC1mV0Nob1Znb1JGbE92WFdrbENoeG1XRFlRd0I1TExZZlRRb3VrLXFSSWFJemxxd0c5N01GOW5QandSLVNjbndrcEhEMXVMN01UOGhEeUVhazIwUQ?oc=5"
-    },
-    {
      "source": "Espos.id",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0hmaXdMX05CYWJjWXlub1JVdGFlRGM0UW8teEsxMFRlZnFiV0JJNTdrZXlMQXlDX011dnMwYlJTbWdBZERHNmdKNXQxa2tWMFE3X0lzQVBQWUsyYWZtaWc2X3ltNnZtcDBZNkwtM1diUFVFM05aalVjRm1meFpNSm5RdHBlUlV0QW9KaU9kUWw5QXhfYTF1cjdvNGQtM2REMmdkRkpfcG5MR3Q4d3fSAbMBQVVfeXFMTTMxLTNEVDczeUlpUFlrUG9FZFVQWHBPTXh4MVludzZmT2lNLWh4UDlhT3pCQkVvT182R25iQVZCT21abGhDcVpTLVpiZGJqWDVTdFlwV2pCYVFKeXNFUllibERoZlg5SzNFOFV1MTI4ZUxuYVYyVjVxTG44RUtQRjYyOUk4MGJvSFh3NHpsMk52OEZvN1FBNEFmMnJTd1F3WDltVGtMNmIzZUY2Rmp2ZGlKWlE?oc=5"
     }
    ],
-   "hot": 3,
+   "hot": 2,
    "id": "d6c06958c3"
   },
   {
@@ -665,22 +1577,6 @@
    "also": [],
    "hot": 1,
    "id": "ee4125b2f0"
-  },
-  {
-   "title": "Studi Tiru ke SD Muhammadiyah PK Solo, Tim Asal Metro Lampung Pelajari Budaya Mutu dan Kesejahteraan Guru",
-   "source": "Pikiran Rakyat Solo Raya",
-   "domain": "prsoloraya.pikiran-rakyat.com",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRkk1Zm4zLVdjbzl4RHNEUXhjVEFVcGVxSTFLRUItWTAydnkyZDdadmZTcnJ4eHM3dkwzWDVmMk1TREYxaml6U2NMT0tvaVdwLWJwcUJEMUhuV3MwUjdvTnAtTG1UTkpZUTlZeFhRRS1nUm8xb2dCbm4wcnR5RlY3SmFjRlJ5UTJFdkxieGQ5eGlRM1BXOUNxUW9iNWpGRkJXVG9ONDJXRUpBU29JM3o5Mkl1cDBMbDdnN2xtR0VWbFlRUENTMW1BblIwaldxMzM5MVlqS0piM3FOeTExdFBIRV9wbU1udjFPTzlSYk5mTU40T0Q0c21GRG5PN1U?oc=5",
-   "published": "2026-12-28T14:33:27Z",
-   "cat": "Budaya & Wisata",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "20f32a6bec"
   },
   {
    "title": "40 Perantau Boyolali Terdampak Kerusuhan Wamena Terima Bantuan Sosial",
@@ -737,13 +1633,8 @@
    "topics": [],
    "scope": "kota",
    "strict": false,
-   "also": [
-    {
-     "source": "Merdeka",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjRDem13a3BxQW9TYUYxRFp6Y1Y2alNlRDl4N0ZtSl9NX2xyemtsWjM1MTdPVVZNVklnSDJGRldyNkVIMmFOVml4X3hPTE84RWo2ZWFHdUVCcHlHWFluTGxaWVZNXzZsTTVPaXlyU2JZU2lEakE1dXpob3pONEFwcDZCY05tckxIbGJpRTU0RUZ4d2tmMlVaSUtoNVRqLTRKM2sw?oc=5"
-    }
-   ],
-   "hot": 2,
+   "also": [],
+   "hot": 1,
    "id": "370e44d63e"
   },
   {
@@ -767,37 +1658,27 @@
    "img0": "https://jatengdaily.com/wp-content/uploads/2026/12/img_1798467840549.jpg"
   },
   {
-   "title": "Wabup Blora Usulkan Pemanfaatan Air Bengawan Solo untuk Atasi Kekeringan di Randublatung dan Jati",
-   "source": "Tribunjateng.com",
-   "domain": "jateng.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWVCZU1QZ1FYNThMRm1JUWlvNXJmQWNpT2hieXBZSE1TZHRNeVBKUkNfc2FzRUYweTQxS0hCdURQWG51NEZZOTVVNzFsODcwZ2doSnMzaUYwWU4tbGpjTHZsRW5qeHlndVRmaEpWbWZBQXQ2WVRMUEZ3TVVSUXktN1VrdVhDVUZXeVhfT0F1bHlUOHRqX3ZhcnMyZEE0RUsyYXNGZEdIdmtqbW44NEpkN3Y0NnI0X1pHYnBwQVJndmt2QW91MnVYeHUxaW5iRmFZdmNRWlgwNDgydmczVXU0SFBDU1FzUHM?oc=5",
-   "published": "2026-12-28T14:21:35Z",
-   "cat": "Umum",
+   "title": "50 Kades Wonogiri Resmi Dilantik Bupati Setyo Sukarno",
+   "source": "Suara Pantura",
+   "domain": "suarapantura.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdzRKU2tJTkxwVUFiU2FGeGxHemZ1NVVqZENuSEhUWmIxcFFnTUJXc09ZUUxHREdSOUhmbG02bzNxNHo0NmZRc0trUTF5WHd4NGE2ZVdzR2Z6YUFBWFFEWEE2c0hTLW45LW9hM29qQkNuVXd1Ym80VG5VelRtQkI5VzlZa3pYb0ZJMDVHUGcxazgzWWVRX2owUUlVdlhOdkFW?oc=5",
+   "published": "2026-12-28T14:23:47Z",
+   "cat": "Pemkot & Politik",
    "kec": "",
-   "places": [
-    "Bengawan Solo"
-   ],
+   "places": [],
    "topics": [],
-   "scope": "kota",
+   "scope": "raya",
    "strict": false,
-   "also": [
-    {
-     "source": "Lingkar TV",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GaU1lYW50elNxUzJWdEUzY2pYUldqeHVFWUFzd2owa19ZT3hXSm9sM3ljLW9VZnI4bHpSYURrMThlN0Z4Z2s0ZVRtT0RqUU9KSktWb09pS0gtZHY1RWFYcXpuV1dXUTBaVUZ6NnBsSGthZGpSdHhaRXMySjY?oc=5"
-    }
-   ],
-   "hot": 2,
-   "id": "7c6ec4b17b"
+   "also": [],
+   "hot": 1,
+   "id": "50fbe79fee"
   },
   {
    "title": "HARRIS Hotel Solo Hadirkan Nuansa Natal Tropis, Lebih dari 130 Tamu Nikmati Tropical Noel Christmas Dinner",
    "source": "Kabarjoglo",
    "domain": "kabarjoglo.com",
-   "url": "https://kabarjoglo.com/2026/12/28/harris-hotel-solo-hadirkan-nuansa-natal-tropis-lebih-dari-130-tamu-nikmati-tropical-noel-christmas-dinner/",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXdhZUZJREhrQmhrUjZmdFFHaUZWTnlZWlRLZmo4VmdfSHhTdTBtaFMtdUI1NFBIZVBuZG5RSEVqZFFhTHpZSW9BZEFuOXQzSDFqOGVxWEs1X3FKZHgzemF1MFFLY0JBTzVUM1ZRekJiUDUwa1VRUF9IYWVoNmFaNUNoc2lGaHhRZnV6OEdfVkItRHZQM0FGcEhIT053WmlvSzNOc3JWdmJSX2RSbFhKcGozU2ExMm16Y3dQYlpBVnpSdmdCLUtybzRZVXpBT2dBNU9KV01DZw?oc=5",
    "published": "2026-12-28T14:21:01Z",
-   "img": "data/img/3c66b78141.jpg",
-   "desc": "SURAKARTA – HARRIS Hotel Solo menghadirkan suasana perayaan Natal dengan konsep berbeda melalui acara Tropical Noel Christmas Dinner pada 24 Desember 2026. Mengusung nuansa tropis, kegiatan tersebut menjadi ajang kebersamaan sekaligus berbagi kasih bersama anak-anak Panti Asuhan Anak Mandiri. Antusiasme masyarakat terhadap acara ini terbilang tinggi. Lebih dari 130 tamu, baik...",
-   "src": "https://kabarjoglo.com/2026/12/28/harris-hotel-solo-hadirkan-nuansa-natal-tropis-lebih-dari-130-tamu-nikmati-tropical-noel-christmas-dinner/",
    "cat": "Ekonomi",
    "kec": "",
    "places": [],
@@ -808,8 +1689,7 @@
    "strict": true,
    "also": [],
    "hot": 1,
-   "id": "3c66b78141",
-   "img0": "https://kabarjoglo.com/wp-content/uploads/2026/12/IMG-20261224-WA0021.jpg"
+   "id": "3c66b78141"
   },
   {
    "title": "Mahasiswa FH UNS Terancam DO usai Candaan Seksual soal Anak Viral, Ini Aturan dan Sanksinya",
@@ -1023,26 +1903,6 @@
    "id": "8ddcd42f3a"
   },
   {
-   "title": "Sosok Mahasiswa FH UNS yang Viral Bercanda Mesum soal Anak Kecil, Ternyata Ketua HIPMI Terpilih",
-   "source": "Tribun Video",
-   "domain": "video.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ3gtUmlWWUpXRUR0bHg2RGNycjJyQTVRY0lCcVFjalpYSGpURGJmY1lCR1p6SmJWUVN0X3VpbjUxemI3c1hnOVUtaElSYV9Uem9Ub0lreHBfckUyY3lnWnVIN3BsOGlmOGZrUTM0NjUzaHhTanhTMjZ1Q3RjQWNUX2dxY2hFT0tlYmJydzBxam9YRkNwenYxSTlLT0ZCNnBvU2VrWE1NNDZ4amV0bjVuelg4TmJUR3RDdm8zS3Z5b3dieWJfblk0TWoyZkV2V2JP?oc=5",
-   "published": "2026-12-28T13:56:58Z",
-   "cat": "Pendidikan",
-   "kec": "Jebres",
-   "places": [
-    "UNS"
-   ],
-   "topics": [
-    "Viral"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "01cce02199"
-  },
-  {
    "title": "Malam Tahun Baru 2027 Diprediksi Padat, Polresta Solo Siapkan Tim Urai dan Penutupan Jalan Slamet Riyadi",
    "source": "Mettanews.id",
    "domain": "mettanews.id",
@@ -1146,24 +2006,22 @@
    "id": "fac2900a6e"
   },
   {
-   "title": "Viral Video Percakapan Bernuansa Seksual Diduga Libatkan Mahasiswa, UNS Tangani Laporan",
-   "source": "Kompas.com",
-   "domain": "regional.kompas.com",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSWVjLUk3c2E2Um12WHdKR3RSczc5bndUZGZndU1PdGpJUmt5UzhRTXlUM1NYT0hSVDE5QXM3M2dVMk9fVGNMd3UwOFRuc253S1RfU1hEbS13eFhoX2xTdGNBZGFDaUtWYk96Rjk2LUNFVjUxeTR1N0FTc1NTRUR1MlZTY016S3FrdEhNNTRDTG10R3NMNDVfNG45MUtCM0NNRFhGeG00VnpoRFpLTlN6aW5FU0dwd3I0SHV0UExBLV8wdEUwUGNBaWVCWFBJMFItVmVVYjE4RXNHNmtKOHR4SA?oc=5",
-   "published": "2026-12-28T13:44:00Z",
+   "title": "KETERANGAN PERS TENTANG SIKAP DAN LANGKAH UNS DALAM PENANGANAN BEREDARNYA VIDEO PERCAKAPAN BERNUANSA SEKSUAL YANG DIKAITKAN DENGAN MAHASISWA UNS",
+   "source": "Universitas Sebelas Maret",
+   "domain": "uns.ac.id",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMGtnbTVuSTEyM09PYzEtcngyTHNpVElURE5oSzljdGdlR0ZIU200WlpqaVE2cGM2WjJzUV9iUllMWUZ2Rk1FdTFERUtrM2NZRFJOUmZlc3EzOEF0S2hpZkFUUDUyWXp6aUVuQUIzSkNseUxoV3RWamhQeGJwcUY3NW5pSU5UYkRpcVBaTkR3SUMwMVFfMnFVdWJtMm9qamtRTl8tb1JJVHRXS3N3M29RWVpOUU5JUDE1UUJEemVodGhNakt2OTViaEhyTlZPYzkxbFZqLXNzelNrNk4xV05GMEVjcTM1c3FPdVpwTzZwNHBrRGh5SVA1cw?oc=5",
+   "published": "2026-12-28T13:42:54Z",
    "cat": "Pendidikan",
    "kec": "Jebres",
    "places": [
     "UNS"
    ],
-   "topics": [
-    "Viral"
-   ],
+   "topics": [],
    "scope": "kota",
    "strict": false,
    "also": [],
-   "hot": 2,
-   "id": "f7ddcaa8d5"
+   "hot": 1,
+   "id": "1259f07ad0"
   },
   {
    "title": "UNS Tangani Mahasiswa dalam Video Pernyataan Seksual tentang Anak",
@@ -1198,7 +2056,7 @@
    "scope": "kota",
    "strict": true,
    "also": [],
-   "hot": 1,
+   "hot": 2,
    "id": "896369ee48"
   },
   {
@@ -1220,6 +2078,31 @@
    "also": [],
    "hot": 1,
    "id": "85a873adb4"
+  },
+  {
+   "title": "Viral Pria Diduga Mahasiswa FH UNS Tuai Kecaman, Ucapan soal Anak Ini Bikin Publik Geram - Strategi.id",
+   "source": "Strategi.id",
+   "domain": "strategi.id",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcEpIUEk1SkhNczhNWlRSbUdhd0hjMlpSR1Y1UWd6WE1GNTdCOE1ualFmMWZKdHlyZFVXRURRUlRxOHRrZy1SWkxMcjRWYjhoM3lLcUhQZURpcER0TDcxU25zbURNQjF5YUF3YV9EMXFzUVVmLUI5TXNySDRQbXUyOGxNS3I1X0ZTaFV2U2JDOFJWOHBQanZBNDdZTmpYdTFZck1PZ0xkQjdYTHlYNVkwN2YxZks4dG5GbTJha1NwMVlHUU9aRjBiWjFScjRIQdIB0wFBVV95cUxNSl9qNEJSakFRb1NnSkdTcGd0MGFncElON2VzcDEyQTh2bHRjdXo1c3lMMElMal9HQ3N6SUNxNlB3SGxHMmZsWE92UXAzWWJIRFJBN2VfV1hsWm5oZFRPZWVlbkROWnVzTjFSX0Jia1VXVjB4SmtWeUp4OVBqUVNoaEthemRmY3c1RUxWbEFEcTNSaDhjemd4WWJmR1ZaS3kxdUYxTXl6VDFLaF9VdUhHMHlQYXg2ZWxmZktBN240eS1oMGI1a3Z1TnBTT24wbFVVWklZ?oc=5",
+   "published": "2026-12-28T13:30:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "Arah Pantura",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGZETTFHU3BMMVdLZ2VpeE9KWS1FZ0NKX3pMZVQ3U3h0NjZleWpEX19WbTVuZk1QWTlZVEh3VktIaHhCcGozRms0cmFyQzI4ci03eEhJX3MwWUFJaUxVVG1pNUVpNVZUZE9BSjllNUM5Z3RnaWVfa1JRd0drUEhQTjJNcjRyYXY4emI3U1NDd0lTcnpkWkpVZFA5ak5PYndIUnhJYQ?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "7c6e8454d9"
   },
   {
    "title": "Tim Hibah Jarpak UNS Ajak Desa Banjarharjo Peduli Keluarga dan Lingkungan",
@@ -1258,6 +2141,24 @@
    "id": "c5c31d1b39"
   },
   {
+   "title": "Perajin Terompet di Solo Produksi 7.000 Buah Sambut Tahun Baru 2027",
+   "source": "Espos.id",
+   "domain": "foto.espos.id",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3pZYVFjZVFFVmduaEY5NzczNlhMQWM3TVVJaFprSjNWWTFDamY5MjBLNHlBa1Z5OUM0V0d6ZUFVVnBMd1o1X2hmc25FdTdKcGhTQWQwRWlnOVBvb3YwZ1BJRHpIb19ZZzhZQ0VpdENOa1QyVjhVc093dEE1SXpVbGN4UG9yQVI0WUNwWndfeHpGYmtpSUpFSWgwOG3SAaIBQVVfeXFMT3pxVVVzQVlBV2VfWHRUQ3JpbXp3TGxjdUNWcG5FWUlyWWVUZjZRVlNicVk0SUpwS3BnUXVaaU04cTRMVzFoOE9QMHpDSXV3bFN6TTBrUXlPdTFGTG9sTXVZd0ZkQWRMRVAwaVZtWmtIbmx4cE5nOVB6ZGV1ZDJiSTR4T3kzLWIteGhKczhBVkVXc0h2c2hudmdCRUNrNnpXZmVR?oc=5",
+   "published": "2026-12-28T13:14:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [
+    "Nataru"
+   ],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "2f0ea5db22"
+  },
+  {
    "title": "Jawa Tengah Pimpin Klasemen Sementara Kejurnas Para Balap Sepeda 2026 - Suara Merdeka Solo",
    "source": "Suara Merdeka Solo",
    "domain": "solo.suaramerdeka.com",
@@ -1288,43 +2189,6 @@
    "also": [],
    "hot": 1,
    "id": "486ef874e7"
-  },
-  {
-   "title": "Mendagri Tunjuk Tedjowulan Jadi Penanggung Jawab Keraton Solo",
-   "source": "Tirto.id",
-   "domain": "tirto.id",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnBLcVRXMlRmLXFCUWdwZzFuY19xU0p0Z2ttdWJQRkdkZnQ0b2cyaEpDMjZ4ZGlWY3o4dmpkWmdTLVlrc0xQcWJZZ0NlMmVEclFnRV9PVjFQWGpLMXlwMlI2Tnhad1hOcHQtOXFOZzFKS2JlRDNiZXh2S1I4R3NWc0VUNEVSZThMaVQw?oc=5",
-   "published": "2026-12-28T13:00:00Z",
-   "cat": "Budaya & Wisata",
-   "kec": "Pasar Kliwon",
-   "places": [
-    "Keraton Surakarta"
-   ],
-   "topics": [
-    "Keraton & Adat"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [
-    {
-     "source": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTBGMENNMDBxUVM2SHhpRkROZS1vQWxaMERXU0M2Wkh0QmoxWVdJek5KZHNtVWVONEIxa044WHYwVWZTUEJKOVZSVTREa0tVbGU4akdyYUJiU01tVXdoMk5jUjZoQXBibklQZXBmTGNQWU00M0tXZG9LVEsxMmRpMUdCLWZpanQ0NnphT1lrYXBfVmdHM2lnV25qVGZMN2lzNXpObE1RelBmRzdRcGJjVjhLajVWQXVXSU5vLUowREV6cDJYeUFj?oc=5"
-    },
-    {
-     "source": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeC14UGhuQk1SVy1iaU9nSzRrVnVYQmkybkMyZmRxUjVfRU5TdnZxVkYxd0wtbXJyUXE0bXozVmRJWThOSEhxejIzZzF5TFA2ak80VVRCbjJjZ2dTRmp2X19PaDNaUnQwckdGTHNHSFN1VjJkbE1Rd3EyN3ZBZ0g3eUQyNWhoOGpLWnVLM0EzR2hkbWtuLVpoaVRWQmRwUm9RRGRtLS1WWWFrMWxmczRPeEJyZ0ppM0tublhRZHhndXJuSjhUcnc?oc=5"
-    },
-    {
-     "source": "MediaKompeten",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PYjlGMWduVmNSQnNKWE5pWUoybUNyX1M1b1NpSzdxeDcwOGFlbEhRcmp0Q3FQQ3pXVTlHU2NCVnZqZ0l2MXBkMGtMWnBSMUZNU2liT0hyYUhNMkJDR2VpMVhYNTlseUxVeUxVNkRfTk1fdUttQUczWnBwWQ?oc=5"
-    },
-    {
-     "source": "detikcom",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHZGRExreTFFSEo0MHFYRmJ1bU1rMXdYRW1aOGcwMWMxbTdVeFJIbWRIcS1oaEplYXVEU09CcHIxOWtoYm5KVTdyX1VURzY3VmlsZjRLbDktTFlMalVkbUt1aGxNVkxkRm1vVHBUYXJVZHB4RnJCRUxkekpnVHZqempVZGdsb1I0dkNiRmoyV1ZYQ092MHdGWUwtWERRSWxwMVVaU1oyRTN4UWPSAbABQVVfeXFMT0t6ZWZNay1Tc1QwWnQ1RGo5N3l3RlFyQjFqZEh6Mm56Q0JQWlpnWGNBdERHYW96TkpiNWQ4SkIyQW1TeWd6bkJzeThvdWREbXh3STc2RFpFa01QZThqSmVZWGRnV29GajA5VnNpZUZKV2pabXJoTkU3WjZxa3Fhb19MRVkyTm1aWS1oaEVNcTQ2UHlvNFpmMks3c1dBcFNqcjRmdzdCeXVyVThvWTh2dnA?oc=5"
-    }
-   ],
-   "hot": 4,
-   "id": "9e5e75a23b"
   },
   {
    "title": "Jaga Kualitas Produksi, Perhutani KPH Surakarta Tinjau TPG Gunung Bromo Saat Libur Nataru",
@@ -1359,6 +2223,45 @@
    "also": [],
    "hot": 1,
    "id": "d91e0a519f"
+  },
+  {
+   "title": "Sekda Surakarta Dorong Solo Technopark Perkuat Tata Kelola, Usaha, dan Inovasi",
+   "source": "https://spektroom.co.id/",
+   "domain": "spektroom.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzF1RDBUa0hBbXhmU1p4RE91ZmhtRC0xb3VHbzZhTjJRMVo2YW1vX2t3YWJGY3FwVmVhWFRSUVZ0cU1hcUdMMW5JaEFuTklyZTNHYWZVX3JzdGx2Nng2dnlDUnpHTk9DbWdxaVlkVTFmMnVqUG5TajVIcUtGdXgtcjJKLUdEOHZvLVdpbHZ6WVlmNVFNbGRRR2tjRkR5RHNmVko4?oc=5",
+   "published": "2026-12-28T12:54:27Z",
+   "cat": "Pemkot & Politik",
+   "kec": "",
+   "places": [
+    "Solo Technopark"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [
+    {
+     "source": "RRI.co.id",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmk0YzJiTGVpTkRuRzBnUGJtU1F4cFMtWm50LTRTczg2cU16dHIwQzF3ZncyR0dZQTFKdDJlS2E2MEpKYUZGVXZCdEkzT2xtLWxXQXR6UUZ4eWpWbUh2QmlTUGdqd2lUUE5WRFJzZFV3ekcyUThoNTBBMTBVblliSHVRdkdVWmdKVTh2bk9CQTRwYmFMWE9Od1RpR3BZU0FoRlBTU0JFY2F5RGhfd2c?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "f5438177fc"
+  },
+  {
+   "title": "RAT Kopkar MAMONA 2026 Yayasan Kanisius Cabang Surakarta, Kembangkan Gerak Sentrifugal Bidang Usaha",
+   "source": "katolikana",
+   "domain": "katolikana.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeHpQdVNwZFgyMGpJRXFiQUFHSmN2N01YTUZpeWtjekZEZXlNanZmZk9ISmM5YV9tUFBDV3N4blNWM1hUaWZaZTZ4anhhV0pFbzFfQXRGQk5aSFNaVk1QZ3hlaE1FTnA4emNraUlJUXZPcWhQTGlZaEh0MXBQNExLNmYtY1VSZUFMQlRNcEo2ZGZUWUNNc0tKWFcxeU5GVmlzdEYxeHVTdjJRUVFDWDNIWTBvOWRLZEhpYkxlYUFXZE41VnB1eWdOaFJhenJmdTNjNHVN?oc=5",
+   "published": "2026-12-28T12:51:49Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "3a10d4fcbf"
   },
   {
    "title": "Kampus Mulai Turun Tangan, Mahasiswa FH UNS Solo Terduga Pelaku Tindakan Asusila Terancam Sanksi",
@@ -1436,15 +2339,11 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDBRakhUSjl3ZVJxYnpTRktDVkZuU05rdG5Vc0J0bGxhY1hlTWVMWDRoaVJxbS1QdjN5YktRNThpR09tZXd2V2hNWlN1eUVwMkMyX1hlVVFrbGRnMTZPNjNBU1ZFX013QjJDNGF5TmhBbWxYU0ZOdUhCZWxRaTR6ZjNOUHVtc1Qya2VlQXdXSmlxWXc2bHNkcUk2QWdkTjNyZ196UWJ1Y3U5SE10cmJsY25PREF0YlpNVFI40gHAAUFVX3lxTFByMkJHM2tGbENJYWd6SXg4YWRYdk1mQ2FZMXpPS2Q5WC1zalhwbXdBck0xQXJHS1JMQzEyVWxKeGhjaDNER3QxX2hWbDhBRHZzaWFIWHJVMEFYRXdWbkM2NDd4U29rQWlycVhSMzI4VHdWenJOUHJrRUwyYkl1ZGY5T3cyRGJJZzAzYVVhMWNTS1NLc3dablY0eUVabmFmZjlEQmVNRUdNc2dMa1c2amt5czVHTURBYXktZTlHX0U0eA?oc=5"
     },
     {
-     "source": "Arah Pantura",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGZETTFHU3BMMVdLZ2VpeE9KWS1FZ0NKX3pMZVQ3U3h0NjZleWpEX19WbTVuZk1QWTlZVEh3VktIaHhCcGozRms0cmFyQzI4ci03eEhJX3MwWUFJaUxVVG1pNUVpNVZUZE9BSjllNUM5Z3RnaWVfa1JRd0drUEhQTjJNcjRyYXY4emI3U1NDd0lTcnpkWkpVZFA5ak5PYndIUnhJYQ?oc=5"
-    },
-    {
      "source": "Tribunjakarta.com",
      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVlBkNllDbWpoU0JidUo4QnEteTItNWVzYjNfMDR3WVI3ZWpwU1F2RG1hTHR1RWhVR0VJYWVUWVpzeEFIT216ZkotXzhHYllfRkxva0hjV2NwcUNYN01reVRnQ3QzWURkajdoR1hkLXppcVV2RmF4SzAydWFUQWxsRGhTdDVhRUFTQkFtcmp4NnFFNERyOVN4WXpLTDg2RjNSaFdfS3YyVFNCR05lQ29PVEZ6UmpnX3lFV0RsbEpTNjdEOE5vMDhIM2xwTUdKUQ?oc=5"
     }
    ],
-   "hot": 4,
+   "hot": 3,
    "id": "dd64db4fde"
   },
   {
@@ -1485,13 +2384,9 @@
     {
      "source": "Arah Pantura",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ25qRUVDM1lfakpndjBnMFZrRVdfX1VvV0lvdWZ0aldGcVVKR0E3MTc0c3JZV1ExN0FzaFpKd1ZqRUxfNWl5NThCMGNSRmMxd1JkbnFxSTl5RE9tZjl5dXRwQTh5R1h2QlYxcUtxZVBpUzNJM0VQNVpPcHlsRGJNcWZFbXhiLUU2aW5xZWNNb3BXN2tjcHZsaDBR?oc=5"
-    },
-    {
-     "source": "Radar Solo",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcFJKNVhPNk1rWnBzV29yWl9XdkROVTAtYlB2NFhsQ3J2TWNRT1ZiN251azI5d1VBUmtBcTdQZmc2TW1hTENWTnFaVGo1LUVUVUh3TUJ5T19RNzktMUpYUW02cllFWEhDUDVjaUktN2pJVkNoeURCb2NyM0JDZHhoNTZWUTdUeW5TVVBjSEZobzB6eUtDYXZvLW44YUFnUk5uVTJSSUFPYTFINGJ4a05vNXY1WDVqaWtzYUMyS040MXFHcEZmMmpvWjIzSmdQUEs4ci1aYXlrT3lWTGJO0gHiAUFVX3lxTE9mSmRrRzNEd0U3ODdpalpwdF9TZkdnWmFiU3VGLU1WSEhMMkwyQW9UT0JTeTlHcmZtUUJzSG5HZUNaRlpSaUIySTVXYW5jSkY3NlBkQl9DaHBYTDNMTjhFNV9QbjA4eEF5T1lGa0dtMHBLMTA4d2kyVVBXdWJuU2UxX3gzVjNWOWRnaTVNbGpXVjRRSEhrUVB6SkhQeXdmd3RENklobFptQ0RhZjBNS1Z1UUVZTlZoaFlYbmRkVmVFZEdPaTJhVGo2c0xsX1YzcEFNcFkyWmZyRWo5UnloWlBmNlE?oc=5"
     }
    ],
-   "hot": 3,
+   "hot": 2,
    "id": "7597176575"
   },
   {
@@ -1529,6 +2424,27 @@
    "also": [],
    "hot": 1,
    "id": "bf8513a035"
+  },
+  {
+   "title": "126 Kades Sukoharjo Kejar Penetapan APBDes 2027",
+   "source": "Suara Pantura",
+   "domain": "suarapantura.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdjZzSDNSdS1nWGNnRW83bXFEd2lodFJPNVZPanJuVlN0bWZXc0FYOW5xZ2hZY3o2UXdRSzNla0RNNDBlTjNQYklFdl9GZFpyaHludEZYMzdEYzJmdm5CWXgzal9BaExTRlZwc294OEd0LVRWX19tQ09UQjB2c1diZlpSY2p1cXNadmRQc3ZPU1VhRjMwZW9aRQ?oc=5",
+   "published": "2026-12-28T12:23:10Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": false,
+   "also": [
+    {
+     "source": "Espos.id",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXF3N1VjV1RYbHJXZWVZczlBaVFEczAtVzBJd3Y2Ukc4Uk5UTWNNelNlbnJYRm9NYjBtTVBIUG02M1R1enBUMjlRdzIwNUY1VF95Z05TWmdXLXUzaGt3TUFZbkhVR0hQNUhjOUZVRVlWRFY3WFdtcHI4bk91ZUZITVg1TFdkY0ZjWkdsLUxTMEVSdWxsRmUzUWx0TdIBoAFBVV95cUxNcnN0SFdNYVZHcHo1MzRjM1dXTU9tN1Z6NEtqVFRYajMzMGI2ZzktT0lJb0dKQWpYZHVuQ1FvTGxYakdmWTd1UXBlakoxcFhOYjNCbmh4R2VSUEhTQTY2MVlZYV96WmFjYlBHR2VRWERmbnNVWmdyYUNwSHVLeWNGWHBkWG91REk3NG9Kek92S0p2TzRucGpnV1pyakxUd3NC?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "44cca205e5"
   },
   {
    "title": "Parasit Darah Ancam Ternak di Boyolali, Peternak Punya Waktu hingga Tiga Hari untuk Selamatkan Sapi",
@@ -1582,6 +2498,42 @@
    "also": [],
    "hot": 1,
    "id": "6c2af740e6"
+  },
+  {
+   "title": "Foto : Mendagri Tunjuk Panembahan Tedjowulan Jadi Penanggung Jawab dan Pelaksana Keraton Solo",
+   "source": "Kompas.com",
+   "domain": "regional.kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeTBGMENNMDBxUVM2SHhpRkROZS1vQWxaMERXU0M2Wkh0QmoxWVdJek5KZHNtVWVONEIxa044WHYwVWZTUEJKOVZSVTREa0tVbGU4akdyYUJiU01tVXdoMk5jUjZoQXBibklQZXBmTGNQWU00M0tXZG9LVEsxMmRpMUdCLWZpanQ0NnphT1lrYXBfVmdHM2lnV25qVGZMN2lzNXpObE1RelBmRzdRcGJjVjhLajVWQXVXSU5vLUowREV6cDJYeUFj?oc=5",
+   "published": "2026-12-28T12:05:24Z",
+   "cat": "Budaya & Wisata",
+   "kec": "Pasar Kliwon",
+   "places": [
+    "Keraton Surakarta"
+   ],
+   "topics": [
+    "Keraton & Adat"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 2,
+   "id": "6a4a7888d5"
+  },
+  {
+   "title": "56 Faskes Mitra BPJS Kesehatan Cabang Surakarta Di-recredentialing, Ini Hasilnya…",
+   "source": "Lokawarta.com",
+   "domain": "lokawarta.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTHRlQ0hqQTFtNFlvekxUbEJZNnFvNEYxbGtQdDJUdS1RNEtOS0JYU1ZzWUJvVWVGdGJLMDJrUzcwSURNYWdYVjNEX0F0akVhdUNGOG5TSE03WFBPSjJxZEJUdW5lV3lRRmxFMHMtMXBOUW1tMEliN0JzVGRvQjlFbDEtLVViblNVNUR6M3hqSlBoM2JFQ0k4REFSWTlzR181Rl9mWQ?oc=5",
+   "published": "2026-12-28T12:04:47Z",
+   "cat": "Kesehatan",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "3e03132828"
   },
   {
    "title": "BPJS Kesehatan Surakarta Evaluasi 449 Faskes Mitra, Ini Hasil Penilaian Mutu Layanan JKN 2026",
@@ -1681,7 +2633,7 @@
    "title": "Bermula dari Kampung Kauman, Muhammadiyah Kini Melanglang Buana",
    "source": "Suara Muhammadiyah",
    "domain": "suaramuhammadiyah.id",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFI5dUlPdjZSS0JuT3FnYjhwUEg3LWJkWGVUWXZyLTNRQUhNMkh4QU1FSlVzcTlEXzhEX01BMkZrTjYySEswNWw1MGd3VWl6SjRZdnRRaWRoc292bm1lS1g1M1o5RmVlTjY4eTFIajdqVXpTOFlWNmI2OWR1THVNUG44QTF0M2xzWFBKZEdWUFI3SVkzc2hsdXdMbDd4OEgwWFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcXdoQk5FTkxpMG91NGFsVWVPUGtiV3N3NGkxVV8wbndOS25iUTZIOVhOY3ZzZ283RWxSZlFqMS1EV0VXRGE1LTFCZk9ROUU2RUlrMXotbHVieTFfTTA3REkwc0lJZTF1dzBzX0FIUVBWeEZlVlRGUGY4WGV6X2RQN0k1WEwtX1dEVWZoRXRsVWloU3RHMGRnb3dQaUE?oc=5",
    "published": "2026-12-28T11:55:15Z",
    "cat": "Umum",
    "kec": "Pasar Kliwon",
@@ -1710,7 +2662,7 @@
    "scope": "raya",
    "strict": false,
    "also": [],
-   "hot": 1,
+   "hot": 2,
    "id": "f157358d7c"
   },
   {
@@ -1766,26 +2718,6 @@
    "id": "610c4929be"
   },
   {
-   "title": "Ini Penjelasan Pihak UNS Solo usai Video Percakapan Mahasiswanya Bernuansa Seksual Viral",
-   "source": "Tribunnewsbogor.com",
-   "domain": "bogor.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcy1nU1VUSk9jM0hTQzgzT2xKRWJuc0kyVXJUSEM5S3lPc2d2blFieTZXMnM3T3JyYXZsTjRhTnM4MkdpZ3lGcGhqcEhUczNZcERoVTFFaFYyQ0RSNnhhWEo5TldjNFhoSURHaHJVYm9aaXRVRkwwNnpPMW9jTWdaRFlWRGFfMXljRHIxVDV6QkZKWWxYdlRvRWwyUUhSNWRvU01sVFBBUFVXZ0lUWU8ybVoxVVNjS05fZk8zbE1kN09zOGZEcFNPbDIySzVjQQ?oc=5",
-   "published": "2026-12-28T11:32:47Z",
-   "cat": "Pendidikan",
-   "kec": "Jebres",
-   "places": [
-    "UNS"
-   ],
-   "topics": [
-    "Viral"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "a41d2bcbfa"
-  },
-  {
    "title": "Tedjowulan Ditunjuk Kelola Kawasan Keraton Kasunanan Surakarta",
    "source": "RRI.co.id",
    "domain": "rri.co.id",
@@ -1819,13 +2751,8 @@
    ],
    "scope": "kota",
    "strict": false,
-   "also": [
-    {
-     "source": "detikcom",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNelh3SGctV3VoZDlaYlhPOFhGeHkwVGlMLWxoWFBOMkpPRjlOTGFzbUZmLU5sX1pwbVlMSEM0X09iOTRpRW5TR1ZKdkxEYkNTRmhZMmJxclNUc1pndmhsamltUHVLbXFfbGhBSXA5bWFfWUo4b0EzNFBFclI4aU9TcGhTdWNTdFNVV2hERU15bk1KSmFVVEt0cE5UWDFZWEJHbTFvTHM2TUFZV00yajhHMlFmbWtqYk56QV9F0gHAAUFVX3lxTE5hYWJUbmR1b0QtT05QbzZnTjV0RGJuS2RkbGpWR0d3V01qRFAtNU1zUjlWVVhtNEpkSWlwQWNBUWkxYTFMeWR6d1FhVjRtMUpWVjlhOWFpbjBhQ0t3QlBuRHNvMzhxcUJtekJlU0E3VmJIZzRNOVFwZU1iaWpxRjBrR0ZqOVgwUTBHN0lXRXk2Y09aS055MGJhOHN1bEVLTTZQMDRPakE4ZElsZW1RTnJPdWFnRjg2RVhnZnBMU3ZPbQ?oc=5"
-    }
-   ],
-   "hot": 2,
+   "also": [],
+   "hot": 1,
    "id": "13b9427533"
   },
   {
@@ -1864,24 +2791,6 @@
    "id": "734bc9f9b5"
   },
   {
-   "title": "Sekda Surakarta Tekankan Inovasi dan Tata Kelola Solo Technopark",
-   "source": "RRI.co.id",
-   "domain": "rri.co.id",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdmk0YzJiTGVpTkRuRzBnUGJtU1F4cFMtWm50LTRTczg2cU16dHIwQzF3ZncyR0dZQTFKdDJlS2E2MEpKYUZGVXZCdEkzT2xtLWxXQXR6UUZ4eWpWbUh2QmlTUGdqd2lUUE5WRFJzZFV3ekcyUThoNTBBMTBVblliSHVRdkdVWmdKVTh2bk9CQTRwYmFMWE9Od1RpR3BZU0FoRlBTU0JFY2F5RGhfd2c?oc=5",
-   "published": "2026-12-28T11:21:00Z",
-   "cat": "Pemkot & Politik",
-   "kec": "",
-   "places": [
-    "Solo Technopark"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "492464b890"
-  },
-  {
    "title": "Dokkes Polresta Surakarta Periksa Kesehatan Personel Operasi Lilin",
    "source": "RRI.co.id",
    "domain": "rri.co.id",
@@ -1895,8 +2804,13 @@
    "topics": [],
    "scope": "kota",
    "strict": false,
-   "also": [],
-   "hot": 1,
+   "also": [
+    {
+     "source": "Hariankota.com",
+     "url": "https://hariankota.com/dokkes-polresta-surakarta-periksa-kesehatan-personel-operasi-lilin-candi-2026/"
+    }
+   ],
+   "hot": 2,
    "id": "bf0704bf1e"
   },
   {
@@ -2618,33 +3532,6 @@
    "id": "00a888f79d"
   },
   {
-   "title": "Jadwal KRL Jogja-Solo Selama Libur Natal, 25-27 Desember 2026: Ada 4 Tambahan Perjalanan",
-   "source": "Tribunnews.com",
-   "domain": "tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlJHZGstRHk2WGJXZ2xnNC04b3FiYlBGdU41OXpsWWJHS0FUT09LNXBZekpQRmRYbUVLQVhHZXhWVkRwUzllenRvV0prYUxvaldVTUN3VEllUkJmLXN4WVU3TzZwZWN4QUVlRVJLckUwM3NEVWJiMU1teHZ4X2hfeUtIb1BNUHR1QXpWeWJHU1NyOGVPNW04bERjNzgzWVFTV1l3LThIRUt3WjN0RGRqMnBUdlFjTzZZSnMyTnN1b05YWmpxb18yeEJ3?oc=5",
-   "published": "2026-12-28T09:39:01Z",
-   "cat": "Budaya & Wisata",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [
-    {
-     "source": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mUGpZQTJQc1lQWXhWS2JSdW9sLWduSTZKOWhYWUQ3MlhxaWVHNVRhVENIay1TcWxyVW9oMFlpUFJheENQV05pcVZPd0VVTVhNdmFXNzhVdm0wRVFYYXBkRERIaWFtX1hoSS1rTWhGNjJWX2x3anc?oc=5"
-    },
-    {
-     "source": "BeritaJejaring.co.id",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtREh2NGFkWUNMS09qalU5Z0I3ZkhjZnZYakVrRWZpbjNQckgxREZBeGpTTXhkMVVkXzV1NTlsM3BIWDItTERSWndjWnU4SFFIOVZhalhhVUJNY05QWkpJOWJPY2tpZElIeGZNY1N1U1VkRVByUHc?oc=5"
-    }
-   ],
-   "hot": 2,
-   "id": "b7d4171ae2"
-  },
-  {
    "title": "Tahun Baru 2027 di Boyolali Tanpa Kembang Api, Ada Car Free Night hingga Hiburan di Pusat Kota",
    "source": "Tribunsolo.com",
    "domain": "solo.tribunnews.com",
@@ -2727,7 +3614,7 @@
    "scope": "kota",
    "strict": false,
    "also": [],
-   "hot": 2,
+   "hot": 1,
    "id": "95434f7e5a"
   },
   {
@@ -2810,13 +3697,9 @@
     {
      "source": "Radar Solo",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdkxyNlRkcEdlbGNaaS03ODMwcTlEVlhIc09nMU9WaWR2Y3hxZGg0aHFUc0xQTkxrT2VJVl9PWEhMYXA3cWZZWEwtUldjTXBuS3R0SVRybzdjQXVzWWZIc0l1SWZxU0lqcjZnUmdFME5rakpQRmlNUG16eE5PeUdYZnNiVmFWRzZIejNwNjFZUlFabXB2aWItclo3b3Q1eDBENnlJODJ2QTBQM1RSSWM0WW1LY3U1VUl5TTY1Sm01Um93WDR4a0ZaNnFDbmhDX2dxWUYw0gHYAUFVX3lxTFAwODZSMDcxX3I1VWpMWlN0ZWRGZEU5SWZEc2N0aDE3R0VXMEl0WC1TZW1XQ2NKLXJFRUhTWnRXSlY0MjllSmxSeXBQRmFEY3NueUozWFJyVDVjNlBDYU1OajNyWkFLRzdFdDVWaV9ScFpkN2M2bXhHUW9QemZYYkYwUXRHVXgwQTRwdWlVQUVxRmNPS1IxQlZ4c0h1RC1sWGtULTFEQzEzWEdZWkhjM0JkS0h6ZWxjcFYtYkpzMkRkYmVCWGJKTHdGNDFhYzJFY0xUMkd3SzNVZw?oc=5"
-    },
-    {
-     "source": "Suara Merdeka Solo",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1NlemhZdlgydlo5bTdxWGVhSUZOdjdyQllKdXM3ZC16N1diVXhWamctZVE2ODFoNVphZ0dDZG15NnRVV1RvN2pMU0pfeXdIcnJwM1JVQUV6LW1LOFFHR0NSUGdtTmcyU2QtY3l0VnVCZW5VM091ZExDeGJZWnAyclhrMFdpV0FZeng3eDFKeTk1dWs1S01fUUhrbWNRQTJDTzJmUEdVbEx3cDQ3b3R2ZDd30gG3AUFVX3lxTE9FdHZoUng5NTVkS1FUVmpmQ016Uy10UEktUGk0emlUd1pSZWI1N1Z4SWZZQ1dDUldJaW5sZV9HTkZFNVNZRjEybFF5dm1hYkFPcTBwZW5FWG9DM0ZwME1ucW1YUlVrWG5JXzBzeU4yYVpmZWZma1BETUtaVmNGVTlLQjVod1ViNmpMcDVsQUFvWW5Xc3lCTGtHdWxiQ1R4d05EbndUT2hzRFotLVZUVDRKeEtnYTBtYw?oc=5"
     }
    ],
-   "hot": 4,
+   "hot": 3,
    "id": "b13f80e242"
   },
   {
@@ -3024,6 +3907,26 @@
    "id": "e13f2d0e57"
   },
   {
+   "title": "Viral Video Percakapan Bernada Seksual Diduga Dilakukan Libatkan Mahasiswa UNS, Kampus Investigasi",
+   "source": "Kompas.com",
+   "domain": "regional.kompas.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa0hDN3VOMnBDQ3ZuQ203MWNNQXZ3QThvcjh3MzZQMzhQVUh3M0ZNbHoySDRUTks2ZHBUaHROWHNvZXpsUC1yc0JRak9IVEprYXJaMERFTXgzSkxuOGlHWGktNzJ6NV9mY3VpNl9zNDdvZzBfVjBROHQ5RUdSaXpUUTZEUGRSc0tJWGs1MmVrWVBEdGE0QkR3TFZEV3NOMkJjTkxWVlhhako2N2RVNml2QnVXYktaZ1pyQ3N5ZG9LelFRdno2QTZz?oc=5",
+   "published": "2026-12-28T08:23:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "ae263ba073"
+  },
+  {
    "title": "Soal Pengelolaan Dana Pemerintah di Keraton Solo, LDA dan Tedjowulan Berselisih Pendapat",
    "source": "Tribunsolo.com",
    "domain": "solo.tribunnews.com",
@@ -3203,24 +4106,6 @@
    "id": "9567250099"
   },
   {
-   "title": "Mahasiswa UMS raih gold medal dan grand prize I2ASPO 2026 melalui inovasi pangan berbasis AI dan blockchain",
-   "source": "ANTARA News Jateng",
-   "domain": "jateng.antaranews.com",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRkFiblFBSTV3VFg0elEwOEQ3N3MtaXVCRXpsa3V2VDhNaE9NaS1NS0NkRmNfZzBvZ2FFM0xkY2QxajY4NlNZSU16T2ZwdW9hZklyZDRVZ3dUZGRRdVNEUEpjVXJlVHpKMWdCcUNMMFhPWTNHckh1UUFhaGdMeE50SGhla1pXZ3E4d1ZiWHp1VVd2ZXQ5c1k1YXJVV2VXbndJTktSUzBvcVJQdWFYdk1TQ1ZjZU9mWlNVc2RCSk5UaFpaSWNaQTlSdXRrMlNqNW9XbjJRcDdHU2xIdGtkOVA3SW93MkFRQQ?oc=5",
-   "published": "2026-12-28T07:32:26Z",
-   "cat": "Pendidikan",
-   "kec": "",
-   "places": [
-    "UMS"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "1a69715b0d"
-  },
-  {
    "title": "Perhutani KPH Surakarta Pantau Wisata Buper dan Pendakian Perdana Segoro Gunung saat Libur Nataru",
    "source": "Perhutani",
    "domain": "perhutani.co.id",
@@ -3389,6 +4274,26 @@
    "id": "9463c449e5"
   },
   {
+   "title": "Sebut Tertarik dengan Anak, Video Diduga Mahasiswa FH UNS Ini Viral dan Tuai Kecaman! - Suara Merdeka Pekalongan",
+   "source": "Suara Merdeka Pekalongan",
+   "domain": "pekalongan.suaramerdeka.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUtzSEhSdjhZMlZ6NHpoUFpFWGpJVHk0VEw5MTdXTjJ0QUJJeVktNjlXTUhvazVfYnhoTUEzVmhUOFBsQVVwTmpNaUl5Y2Z4NnhqcHlGSFBUZ3Y3NUJFVUVnVF91ZmhRRUNXRGVERUxldndfUkZxMll1Sld0VUpFOVV0OEwwb3ZUMldnMnBKYlpNNlVRWlVLb3VjR2tqWk10OTRCZ3N1N0NXa0Utb2QtRnhBeFI3SXgtWXNhcEdhM1JKUjFOWWVYUlZMVXBGZTJ5alN0dVNXd1DSAd4BQVVfeXFMT0NteUFfbUtGVXRFNDlQckZfdmlObnJoZFlucXNXR2VZcmVoei01OUlDc0w3X3gxcVBQWlNwZWRqNG5iLVN6Yjl4NzVUbjRvWmxvd0ZwQUNReU9UYnh6LW1jRFJPM1Vqb0Myd0pFY000TGJRa1pJeS1Vc0lJRnFOT3dzS1ozMzA5RW5zSHdEZE5kN2c1VnJlWmZsTjZOQlpzQmxqZERhVEtHcHNXM0dLVWo0WTY2MHVKT01XUUl6R0t6MnpvX252Zm16ajctVWIxVVFnLW5tVGEzMUgwcWFn?oc=5",
+   "published": "2026-12-28T06:58:42Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [
+    "Viral"
+   ],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "89ae98a0dd"
+  },
+  {
    "title": "Pegawai KPK Gadungan Asal Solo Tipu Empat ASN Madiun Puluhan Juta",
    "source": "murianews.com",
    "domain": "jateng.murianews.com",
@@ -3455,6 +4360,22 @@
    "id": "64e853343f"
   },
   {
+   "title": "Wonogiri Raih Peringkat Tiga TKA SD Jateng",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcUhLRnRobnFodEdqMFo3Mnd0bDZjQW1kbE5QMHUzZjlxUEtiMDVkQlJ5NEoweEljcjhwaUw2cklyVUQ3dEtYQlN1TDQxam9pampGNXl4b0lLbkNMQVYtVXQ1aGc1ejM2M1dyUXJkWXd5emgzQzZqN3R4SnJzZ2NuUzNZOVRjUXM2c3A3UWt5djg?oc=5",
+   "published": "2026-12-28T06:45:00Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "5b8c8a4925"
+  },
+  {
    "title": "Relawan Klaten Siaga Hadapi Potensi Banjir dan Longsor saat Musim Hujan",
    "source": "RRI.co.id",
    "domain": "rri.co.id",
@@ -3496,6 +4417,22 @@
    "id": "0a80841144"
   },
   {
+   "title": "Polisi Tangkap Pria Wonogiri Penyebar Video Asusila",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0oxdGVMU0szMzNHaGx1OHpRbk9QV3J1bUxCRTNNdXBMNHlDaDdUdGZxTEJkWnJtdTE4TmRGM0YtQVNvWUo4MEJUb19Xa1ZMRjIydnA4ck5VaVdFVVZfVzlfdERfQmhpRV95enNCSkpBUEd4YjdkZnpxRktBUXJQTmZkLW5QSDRUZEMxcjRYeTlMVlBlRnV5N3ZsUEY1Y19vVm9fTkdPb0Fzdw?oc=5",
+   "published": "2026-12-28T06:40:00Z",
+   "cat": "Kriminal",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "18ccdfbedc"
+  },
+  {
    "title": "Ada Car Free Night di Kartasura Sukoharjo saat Malam Tahun Baru 2027, Solo Baru Grogol Bisa Diakses",
    "source": "Tribunsolo.com",
    "domain": "solo.tribunnews.com",
@@ -3532,8 +4469,13 @@
    ],
    "scope": "kota",
    "strict": false,
-   "also": [],
-   "hot": 1,
+   "also": [
+    {
+     "source": "Ingatlah.com",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPal9uenRSMURhVmxlVklfbEhtN0JGRGpDazBlZENRY044MVQwbkl3UUhlLVplaWFKZWo3amwwUTNOM2QwOUl3YkNFZWhQaFZUbURLYUVuSERsLUszWG85TjhxZkVpQTFCMVhUSUNLdFZMZHFfXzJfM3VrX2ZSNTRTOHYtdzJZT1JaVHZMOW9WdEI0eVVfX0NmZ2NJaGdJZjRhSWc?oc=5"
+    }
+   ],
+   "hot": 2,
    "id": "6c75da6ef1"
   },
   {
@@ -3580,14 +4522,27 @@
    "topics": [],
    "scope": "raya",
    "strict": true,
-   "also": [
-    {
-     "source": "Tribunsolo.com",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVUkyalBjVWRXVHlWd2gxZDQzU3ZxellNWGJNNFlfZ3hRaENQNlE3Y1hKQV9zcktyTlh4dUdJajRzOEtKOWYyY2ZTZFBIZDFYdTJJMzFnbnkycF9YTjc1d3RIUFFicGhOMzBFRlk5N0s1eEM0SGlSdXhvZmRJWHJHOUROQVNfbURkZGtFWDdDNVZGV3FaTnRnRThSZ3Ffb19MTWlFWEhpUTJ2c2VqV2oyZjhqUThuTk1uTHQ0VW40dV8xMjhLdjZR?oc=5"
-    }
-   ],
-   "hot": 2,
+   "also": [],
+   "hot": 1,
    "id": "9b02b0726a"
+  },
+  {
+   "title": "Kereta Bandara Solo ke Balapan, jadwal dan jeda KA BIAS",
+   "source": "deeparrival.com",
+   "domain": "deeparrival.com",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB5dUZ2emlCUTFMdUM4VF9EUzZCRVhTb1UwdjRZOUt0MnRfN0UzcTFtV1NxSklkV0NnZjFXcUJ5aGE1UFUtTGhva2tGb05TUEF0MHBXWHl3eTJMVGJQYzlST05ObGJ4QQ?oc=5",
+   "published": "2026-12-28T06:12:40Z",
+   "cat": "Lalu Lintas",
+   "kec": "",
+   "places": [
+    "Bandara Adi Soemarmo"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "6eac5867a6"
   },
   {
    "title": "Sosok Gelandang Rp1,30 M yang Dilepas Semen Padang ke Persis Solo Imbas Perampingan Skuad",
@@ -3672,7 +4627,7 @@
    "scope": "raya",
    "strict": true,
    "src": "https://solopos.espos.id/pasar-karanggede-boyolali-diserahterimakan-h-1-deadline-kontraktor-bebas-denda-2278703",
-   "tries": 2,
+   "tries": 3,
    "also": [],
    "hot": 2,
    "id": "5727e7482c"
@@ -3770,6 +4725,22 @@
    "also": [],
    "hot": 1,
    "id": "b82a7d546a"
+  },
+  {
+   "title": "Jadwal KRL Solo ke Jogja berlaku 29 Des 2026-3 Jan 2027, Tarif Rp 8.000",
+   "source": "Tribunambon.com",
+   "domain": "ambon.tribunnews.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYTl5YWxFN09BenZMcEFGemlYS2NIWDNxN1JRWEFXQ2NpTWxyVTJETFU2bXlVU1FuengydTdoYVA1VnBmeEtoVkNkTGNoSUFPb1FpTjRRc3lPUXJCS3NYeDZYUXFyVi1iYlZfby1kbUd1VkF3TVpMMHh1Z1g0MGk0dVRPT2Zwb25zRURtRUhwRkxlOTFvd2hBMTNqQzdzYVZOaXVXTlpFSGpMcGcyU0ZubDRR?oc=5",
+   "published": "2026-12-28T05:06:57Z",
+   "cat": "Umum",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "58f221ecbd"
   },
   {
    "title": "Gelar Seni ke-14 UNS, Pepadhanging Jagad Satukan Wayang Orang dan Sandosa",
@@ -3885,7 +4856,7 @@
    "src": "https://solo.tribunnews.com/tag/zamel-reza",
    "img": "",
    "desc": "",
-   "tries": 2,
+   "tries": 3,
    "also": [],
    "hot": 1,
    "id": "61291208df"
@@ -3905,6 +4876,27 @@
    "also": [],
    "hot": 1,
    "id": "5f767a8432"
+  },
+  {
+   "title": "Petani Turus Klaten Gelar Sedekah Bumi, Syukuri Panen Padi",
+   "source": "Suara Pantura",
+   "domain": "suarapantura.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmlPbl8zb25DaHo4NzdranVtWmszRXFzMU16TzhCMTVmYkxkSVpRTGltbUtCbWh0cWhOdjNUd0VIRUwxaHlBTmdibWYwX2w5ZlI0bndfTlhiVFNRTEdBeWJFVGZzTFNJV29tZnJCZnNjOFBnOEd4ZGdHVHNRNDU5MXg3dzJFdjFzS2FqRV9BaUk5WW9GdzNnY1MzenN0Z0NHWnp6S2J3?oc=5",
+   "published": "2026-12-28T04:23:41Z",
+   "cat": "Budaya & Wisata",
+   "kec": "Laweyan",
+   "places": [],
+   "topics": [],
+   "scope": "raya",
+   "strict": false,
+   "also": [
+    {
+     "source": "Espos.id",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDl5dmladWNYRll1TzN5SVd3aWhmbHJfSjM4dy1RVmdMSjBndExwMUNUSGtYeGs5NENyVUpVLWp3RHcxVjFOakFIejQ1OG1nbzBjMU5DZndFZkt4cThia01qYW1rSDNJSmhWZkEybXpoUnVhZW8wb0lwWGMwNkVoUDk1ZGV0d3I3R2xRTzhkUHI3bkZCenJaN0p1UGw1V2fSAaQBQVVfeXFMUHJmbnlfQTRUbnZFbWpPM3J2bm1RdG5xejlBOUZ2blA5ZlFjZGZCRmZqSlBJNk94ckZnM2lSRkx2UTdJanotVzFQY252V1ZsbU9XWGR4akNpYnVHVVdHSWU1NkFlSUkxSktpcVNmTGY1X2M0dkpzdEY2S1pqaXZBY3VKYkM4M2Y1UVh0S2RsdTlVZWRaT1BrNU5vTkx5blZ4NzJoNjY?oc=5"
+    }
+   ],
+   "hot": 2,
+   "id": "5f9698611d"
   },
   {
    "title": "Persis Solo Butuh Tambahan Amunisi, David Maulana Jadi Rekrutan Pertama?",
@@ -3939,6 +4931,24 @@
    "also": [],
    "hot": 1,
    "id": "ff12e2cf68"
+  },
+  {
+   "title": "RSUD Dr Moewardi Kembangkan Kedokteran Nuklir, Layanan Bisa Diakses Peserta BPJS",
+   "source": "PPID Jateng",
+   "domain": "ppid.jatengprov.go.id",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcjdaUFVWUHI0NFVkYU9QUXdGZjlKNEY2X2g1Ql82WUVpb0hfQ3IzUmVmdG1KQy1zSjZ6SmFnRXFUUUxxSXZuMGVSRnZtREFXYkp2NU81Z2ZtTFpfLWZHcm41T3NOZkZUSUVfTFhiN0UtNExxU0ZWN2k0NFBNMDZqYnIzVFYyd0pSUGlMNV84TVVjNjNjNUtMeGtqZW0yalp6M0JTeGctbEIxVXFKWE5Z?oc=5",
+   "published": "2026-12-28T04:12:05Z",
+   "cat": "Kesehatan",
+   "kec": "Jebres",
+   "places": [
+    "RS Moewardi"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "c123abc5f2"
   },
   {
    "title": "Pemerintah Buka Suara soal SK MUI untuk LDII, Ingatkan Bahaya Main Hakim Sendiri!",
@@ -4071,22 +5081,6 @@
    "id": "2737ace0c9"
   },
   {
-   "title": "Usai Dilantik, 126 Kades Sukoharjo Maraton Tetapkan APBDes 2027",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXF3N1VjV1RYbHJXZWVZczlBaVFEczAtVzBJd3Y2Ukc4Uk5UTWNNelNlbnJYRm9NYjBtTVBIUG02M1R1enBUMjlRdzIwNUY1VF95Z05TWmdXLXUzaGt3TUFZbkhVR0hQNUhjOUZVRVlWRFY3WFdtcHI4bk91ZUZITVg1TFdkY0ZjWkdsLUxTMEVSdWxsRmUzUWx0TdIBoAFBVV95cUxNcnN0SFdNYVZHcHo1MzRjM1dXTU9tN1Z6NEtqVFRYajMzMGI2ZzktT0lJb0dKQWpYZHVuQ1FvTGxYakdmWTd1UXBlakoxcFhOYjNCbmh4R2VSUEhTQTY2MVlZYV96WmFjYlBHR2VRWERmbnNVWmdyYUNwSHVLeWNGWHBkWG91REk3NG9Kek92S0p2TzRucGpnV1pyakxUd3NC?oc=5",
-   "published": "2026-12-28T03:33:00Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "914bc40213"
-  },
-  {
    "title": "Dibeberkan Dishub, Ini Lokasi Parkir di Solo yang Masih Menerapkan Tarif Progresif",
    "source": "Gridoto",
    "domain": "gridoto.com",
@@ -4164,24 +5158,6 @@
    "id": "88768f780d"
   },
   {
-   "title": "Korkom IMM UMS gelar AKSARA PPK Ormawa 2026, siapkan Tim Pengusul Program 2027",
-   "source": "ANTARA News Jateng",
-   "domain": "jateng.antaranews.com",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWxBY2o0dHJJSTFoaC1nQ0RWODhubnNySWQ4TFF3UFU0NGlNRHUyUjZYM1lQcndSSExNWmlKdXNmVFdkYUVTbGtXMURVckZPZGkydDRLUUF5U2dYSjF3Mm9uWU1nMzNDNXZYcDdiWXBxN2poU2pGbVNRSFQ3Wlk4MWthRHgzeWdJcHJNWGI3RV9ZMjQtbjJXZGU2WDNJUUI3UGItX3E1UmZ6Sm1GWlhROTJfZEFWbXVqU1dlUVBB?oc=5",
-   "published": "2026-12-28T03:11:30Z",
-   "cat": "Pendidikan",
-   "kec": "",
-   "places": [
-    "UMS"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "fb453f8758"
-  },
-  {
    "title": "KPK Gadungan Ditangkap Petugas KPK Asli di Solo",
    "source": "detikcom",
    "domain": "detik.com",
@@ -4243,7 +5219,7 @@
    "strict": true,
    "also": [
     {
-     "source": "JOGLOSEMAR NEWS",
+     "source": "Laman 2 » JOGLOSEMAR NEWS",
      "url": "https://joglosemarnews.com/2026/12/dua-nasabah-bdk-karanganyar-bawa-pulang-honda-brio-tahun-depan-hadiah-mobil-bertambah/"
     }
    ],
@@ -4393,43 +5369,6 @@
    "id": "113a29d8fb"
   },
   {
-   "title": "Jadwal KRL Jogja-Solo Hari Ini, Senin 28 Desember 2026",
-   "source": "Tribunjogja.com",
-   "domain": "jogja.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObTRYZGE4VnZIWjY5NVRMOTFZdGF1Q0FHTVZsSGFtV29jdGRQRXlOSzlxSU9BNVhJcEdPUVliNFZQc0lTc0pJTlkzWUhJbndnX0cxa0RnUkxGa25OUlYxdEZyTGk5aUNyZjN1R0tOSXdpWE45YUJPcmdJMDhMcTFDMlNMZjVBTWJEb0JxcHRvRTRPZUExbWhRQ2czSks3a1U?oc=5",
-   "published": "2026-12-28T02:08:17Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [
-    {
-     "source": "KabarJogja.ID",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeGxpMXhVYVJYZV9qMjZmbXJETTlGMTcyU2poOUs4RXlyY284LVpuMkN1cm4xY2dHeTdTcUZlOFloSmFpNGo1LTJFSmRIMkdzUGlHQlFoYTllSXRBUHRRSnVYQ0lGaFhzN0U0bmRoVlR3a2k4VXFaV1ZPRVNnb0VGdEx3TWo?oc=5"
-    },
-    {
-     "source": "KabarJogja.ID",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZWxzdHc5T0pJLXlySXZQTVlIUDlfbTlTMDQ0VHVNOEg2dkNSN1lqdVlmQ3RnT2dVaVIwV0RZVzlvTjNXeEZxZExLc1ZiVE1wUmU3dGFWckZGbkdYamdKUDU5ZXQwLWZsV1RWazFJVHZKVHlLRnlXU01GamhtMV9vODhMUFY?oc=5"
-    },
-    {
-     "source": "Kompas.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUxPaXMxRTNLbWFTemJaaTFQRUJtdmtCdjhGaTA2MHFIbjVtWGtjR3U2ZExSb2M0dVFqTXlseDlUNFlnNkk0Nld1NjJNTzhsejd4bkIwc0Rub0VfRUxyZHVZeU5UUS1BRzNnc18wS0pFanFhcERpcVRrZ1VsRGcyTXM4elhXalNhcnFGQ01velhOUjg0QTVBRGFiVlBhR2ozbFVtZDZMdzc5ZVMyTGQ4YTdGU2VORWUy?oc=5"
-    },
-    {
-     "source": "KabarJogja.ID",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JRW9iMHI0d0dmNVJEYjgwYjhYTlp5U1BqN0xYUkR0eG9ZME1na1llYVJOLW1IcDFTVDAteFBqSlF4VjM0Q3BySkhnTkZ2Vkkybjc4VlJKdllIcVQySkVRSUVrb1FDYlpYanU3NUpvQ2VCaUFnVHVWaEVR?oc=5"
-    },
-    {
-     "source": "KabarJogja.ID",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSGJBVUVkUHdZbURwQ3BBMFg4akNoSHJXelpVTjF4eVlCNG5FSlRiaDQ1T2FhZGdiMXg5VUxXdEZRT3kxR2RHU0tuOXBKNkRoVnpmOGwwMjVyZC04VUprQV9iUm96enkxSEJ4aXdSUTR3X2FxVDVnSm1mdU9hTE1BZXRiQTM?oc=5"
-    }
-   ],
-   "hot": 3,
-   "id": "c7074fb8f5"
-  },
-  {
    "title": "Hadapi libur Nataru, Kementerian PU pastikan kesiapan tol Solo-Ngawi",
    "source": "berita prioritas",
    "domain": "beritaprioritas.com",
@@ -4443,13 +5382,8 @@
    ],
    "scope": "kota",
    "strict": false,
-   "also": [
-    {
-     "source": "ANTARA News Mataram",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWWVfV2xVWFU0bVJtM25TalkxYjBSRGQ4M3BYeGk2VFhIb2pYU0I3UnpfXzVmalJfenNpeWVBalhUaWdkclhXWkxQTC1zdVNJbWttbnZ2aTZ2bWpCYlJsYjZlQ2xQVVdCbEI5NGFZQkdleUVjX0RBTGZJeHl2Y0lkMmloYzJxWUZBaVhSVFpFRWVNV29NZkR1Q3BMeTdWZHdJQUlKdEZnNk92cld4cVNCZ2dGU1Q?oc=5"
-    }
-   ],
-   "hot": 2,
+   "also": [],
+   "hot": 1,
    "id": "24c66a8566"
   },
   {
@@ -4494,11 +5428,8 @@
    "title": "Kawal Natal Penuh Sukacita, Babinsa Manahan Jamin Ibadah 300 Jemaat Berjalan Aman",
    "source": "Kabarjoglo",
    "domain": "kabarjoglo.com",
-   "url": "https://kabarjoglo.com/2026/12/28/kawal-natal-penuh-sukacita-babinsa-manahan-jamin-ibadah-300-jemaat-berjalan-aman/",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTXo3eHphWEs2dzlkdE9WMEoyaHI3TEN5c3FTcUhOT0c2cFR2aVlfMUhvaW9FVk5CSmh0TTViMnVhOVhZczJIeHBfSnBBQ09VZFNQdWNpalRpMjQ2S2FyZG5tZHNtT29nVGpyREZ6a2Z3ME1GdW5Ub211cnBSYzNPQmZralRFMzVqTkJveHBKOXNKWjRiOWQwOGdwNDNWNUtLUmtiVGdtZUQ5NGNNclY0VDR3Z0pKdw?oc=5",
    "published": "2026-12-28T01:43:07Z",
-   "img": "data/img/b46c24c876.jpg",
-   "desc": "SURAKARTA | KABARJOGLO.COM – Babinsa Kelurahan Manahan Koramil 03/Serengan Kodim 0735/Surakarta Serma Saring dan Sertu Supriyadi bersama Bhabinkamtibmas Manahan Brigadir Erky Setiawan melaksanakan pengamanan Perayaan Natal Bersama Gereja Victory Indonesia “Elfata” Tirtoyoso, Kelurahan Manahan, bertempat di Mega Land Hotel Solo, Jl. Slamet Riyadi No. 351, Laweyan,Minggu...",
-   "src": "https://kabarjoglo.com/2026/12/28/kawal-natal-penuh-sukacita-babinsa-manahan-jamin-ibadah-300-jemaat-berjalan-aman/",
    "cat": "Budaya & Wisata",
    "kec": "Banjarsari",
    "places": [
@@ -4511,28 +5442,7 @@
    "strict": true,
    "also": [],
    "hot": 1,
-   "id": "b46c24c876",
-   "img0": "https://kabarjoglo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-08.30.55.jpeg"
-  },
-  {
-   "title": "Semangat Pagi di Gondorasan, Babinsa Baluwarti Motori Warga Resik-Resik Kampung",
-   "source": "Kabarjoglo",
-   "domain": "kabarjoglo.com",
-   "url": "https://kabarjoglo.com/2026/12/28/semangat-pagi-di-gondorasan-babinsa-baluwarti-motori-warga-resik-resik-kampung/",
-   "published": "2026-12-28T01:39:19Z",
-   "img": "data/img/ec5c642517.jpg",
-   "desc": "SURAKARTA | KABARJOGLO.COM – Babinsa Kelurahan Baluwarti Koramil 05/Pasar Kliwon Kodim 0735/Surakarta Serma Rofiq Priyono memberikan motivasi sekaligus mendampingi warga dalam kegiatan kerja bakti resik-resik kampung di Jl. Sidikoro No. 18, Gondorasan, Kelurahan Baluwarti, Kecamatan Pasar Kliwon, Kota Surakarta, Minggu (27/12/2026). Kegiatan kerja bakti ini dilaksanakan warga...",
-   "src": "https://kabarjoglo.com/2026/12/28/semangat-pagi-di-gondorasan-babinsa-baluwarti-motori-warga-resik-resik-kampung/",
-   "cat": "Umum",
-   "kec": "Pasar Kliwon",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "ec5c642517",
-   "img0": "https://kabarjoglo.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-28-at-08.30.45.jpeg"
+   "id": "b46c24c876"
   },
   {
    "title": "Wisata Estetik Solo: Berburu Kerajinan Handmade hingga Nonton Pertunjukan Seni di Solo Art Market",
@@ -4570,7 +5480,7 @@
    "title": "Wonogiri Raih 23 Penghargaan di 2026, Bupati Minta Layanan Terus Ditingkatkan",
    "source": "Espos.id",
    "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVc5RjBBYm9BT2tYSU5ibmNhQW9WRmxnZ1dmWVVZRTNEU19ZdUN5NXBCR0FzS1NJTjA4X2JqajcxWWF1cXZFT2lSMkQ3Rnp6d3BfdnA2clF6bVdBX2VrTWtJMmxEN0l1eXZ3Vm5qUkNPZERxYW5sMDFOWlBXLWdMLUE1RkRqeVQxZ1piSDVjYTQ2dWxEVmo5b1k5YXkzdkNFRDdRcWhoZVBEUlZRMmfSAbMBQVVfeXFMTTAxem15RGp5TE1GcVZKQTBCRmtXZFBiVnh2STdTVHI2Ql93R3FSQ2dwejhMRU9GdUppY1RzajN1MVpJR2I4RG1LQmhDUlA3ZzZ4RHd1YkNSLTVRQVcyZHJBQm5ja2Q1QWMzVl9CbjFBZWpGSXNBYnRLWTRueUx0VWtFdVIyS1Q2VmtDTDZnZW1ZOWtSVGpMcDYyTjMwV1JOOUEtdHhGLWV1S0VEc2ZIWjlwZkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMDF6bXlEanlMTUZxVkpBMEJGa1dkUGJWeHZJN1NUcjZCX3dHcVJDZ3B6OExFT0Z1SmljVHNqM3UxWklHYjhEbUtCaENSUDdnNnhEd3ViQ1ItNVFBVzJkckFCbmNrZDVBYzNWX0JuMUFlakZJc0FidEtZNG55THRVa0V1UjJLVDZWa0NMNmdlbVk5a1JUakxwNjJOMzBXUk45QS10eEYtZXVLRURzZkhaOXBmQdIBswFBVV95cUxNMDF6bXlEanlMTUZxVkpBMEJGa1dkUGJWeHZJN1NUcjZCX3dHcVJDZ3B6OExFT0Z1SmljVHNqM3UxWklHYjhEbUtCaENSUDdnNnhEd3ViQ1ItNVFBVzJkckFCbmNrZDVBYzNWX0JuMUFlakZJc0FidEtZNG55THRVa0V1UjJLVDZWa0NMNmdlbVk5a1JUakxwNjJOMzBXUk45QS10eEYtZXVLRURzZkhaOXBmQQ?oc=5",
    "published": "2026-12-28T01:20:00Z",
    "cat": "Pemkot & Politik",
    "kec": "",
@@ -4619,6 +5529,31 @@
    "img0": "https://joglosemarnews.com/images/2025/11/1511-ilustrasi-bencana-tanah-longsor.jpeg"
   },
   {
+   "title": "Jadwal KRL Solo-Jogja Hari Ini Senin 28 Desember 2026, Cek Jam Keberangkatan dari Stasiun Palur",
+   "source": "Tribunsolo.com",
+   "domain": "solo.tribunnews.com",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVVJIUGVnS09QT19WdzU4REp2YThjanR4ZVAycTJLSUNkRFRTeHRzR3dQcm9CbE5LNS1PdXF0bW5xOTM4SGNiTEFRYWhfWUtkakNmM3c4UllCU2dTNHhiM2xPaGpsTXJQYmRKdHl6aV85Z1R0RHJVVFNlQm84MjQxMzBlUk96bVRJTXo5X3ZBYXdvXy1pbkhSdGJfRHRpMHRxUHN0UzlLdnBNaVV0TmNEZXJHUTl3WUZRYXdMMHRDUHpyVG56LVVDRHJDanRfSjJxQVE?oc=5",
+   "published": "2026-12-28T00:50:00Z",
+   "cat": "Lalu Lintas",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [
+    {
+     "source": "Kelumajang",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUZldkJSbHhiNUwwT0FWTDF6TUp6OVVUTFI0T0ZuVHNzUEFieWd3WHdRUmdybENHNS05bHVHM3RpYkJZXzVTYU5hZG9DVFdBbDRkZWNWeEhiMXE4cFFkdzROeHNrQWhKVGE5aXB4ZDlFcXl4dkxzeGR5THE2aklOQVJVQ2d5R3hRdXp6TF9BU0JqQ0FfNXQ2bkZvRGtfaWpHNVFDSXpNUUVHT1pHTWFZYlRHcC1GRkFuZTJtYjNpdGlGaC1CNTZqUtIBzgFBVV95cUxQVFl5RVJFZlRmeVZDUHFXN09HTmNiMnhOd09xM1VRR1lfMDRLaXgyVktxV1hybVVuQktTdzNCdkhxT3JWWnppZHZWLWhoLWloLUk1SE5QcWhncFFuOWhfRTREZGFodGhvNXBURE9Dc2FrS1VncVdvZ1p0TUF5WGlROGdRcHVGTC1YOEhEWUJGaW80M2hMTkt2LWlvX1hGZmVyR3gxOU9ubEhBaEc4UzFEblhwbW50ektFNVpWMk1nRVZTNmhZSWlsSzJNdkJIQQ?oc=5"
+    },
+    {
+     "source": "Radar Solo",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRGdkTHgwQklQMVdOdDAwRWExZ1RnMFk5aTZvLTcxX1ZXcWxKcURRT0lVOXVveXdhMS05THo4TEEtcWcyblppWkFaeWdpYVpaUzhNamVSdHg0d3hMM0l5TGJVSlhxUFV1UV93dEhySVRpNVlLOVJJZ3M3d2hQZDF2OHVHSlp1eEJYQUg5NEwyMTR3UlNkek9NZ3RJb3Ryb2drVkJFSVUxY1lCY1o5a21BczVXTHE1N3FyMDJ1cU9XNkJlT0N1eUQyak5XeXlKZ251MVV1MdIB2gFBVV95cUxQdkd1Z1daSFFWZGdUUVFnQ1ZKeUtmOHVCWDhiNk50YjFjM09UVUlzYm9ZMGswV0xrS043amo4bmRjRFJ6QnVQMXQzaG5pdUx4ZXFjbjktMHBhMm4xX2VpbTI0LWFLRkRValMzSDU5RHZJVUotNDR5VlZFVnZ5aGYtM1QzZ1VhYkw2RGxOZnhYVzBSVUYyclh0TFdHUFdTTW92cDN4aGxLYjRpTS01ank3R2RxMmREdzh0YjVyMHN1OENJWURLVkRDRWVKOEEzQ1ROa1ZSclpKc2lnQQ?oc=5"
+    }
+   ],
+   "hot": 3,
+   "id": "37e6fb2401"
+  },
+  {
    "title": "Motor Mahasiswa di Sleman Ditarik Paksa, Polisi Ungkap Dugaan Pemerasan",
    "source": "Hariankota.com",
    "domain": "hariankota.com",
@@ -4655,25 +5590,6 @@
    "also": [],
    "hot": 1,
    "id": "01b167ad5f"
-  },
-  {
-   "title": "Agenda Solo Hari Ini Senin 28 Desember 2026, Ada Jazz Triwindu hingga Wayang Orang Sriwedari",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVlg1WXdXejlJQ2t4cWNzMVF4SmhiYW9kNHNXVXd6bW5hZFg1bUUybjZXb044SW4zYjhvRnVfRTVWTl9OSWJRTm8tR3FaRGNfSG9YT0c0TC1JU3VNWXdXS2xKaGg3OU1LdG5wRkxQU3FQWjhYRDJfdXVJQXR1aUdqcy0ySGl6VWN6M2lRWTIxNlpORkE4bmZoel9iMmhwNDA3b0lzNTJJaldoRzg2QllORkc5LWl5UXRvSkgxck5RX25KZVdaaG91OEx3UQ?oc=5",
-   "published": "2026-12-27T23:56:31Z",
-   "cat": "Budaya & Wisata",
-   "kec": "Laweyan",
-   "places": [
-    "Stadion Sriwedari",
-    "Pasar Triwindu"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "07b3796077"
   },
   {
    "title": "Berita Video - Polres Sragen Siagakan 345 Personel dan 5 Pos Tol Amankan Nataru",
@@ -4907,7 +5823,7 @@
    "scope": "kota",
    "strict": true,
    "also": [],
-   "hot": 1,
+   "hot": 2,
    "id": "9e3e7cd9af",
    "img0": "https://joglosemarnews.com/images/2026/12/2712-Solo-Societeit.jpg"
   },
@@ -4967,27 +5883,6 @@
    "id": "0e1172a3ce"
   },
   {
-   "title": "KRL Solo Jogja Layani 13 Perjalanan 28 Desember 2026",
-   "source": "MediaKompeten",
-   "domain": "mediakompeten.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Iek5uTU8tQndOcUFkWjBhN29jWTE4ZTRXZGlsMERRUnQyTG9EUUhrSVdUd0pzVGMwMFM4bThaUTQ3d0t1Wkt5cXpYdjB2UXhMV1ZYTXdIOVNOUGRMOTFhWWVZREFZRXZLZ0lkNlVQUm15X3BGM2VXeFZR?oc=5",
-   "published": "2026-12-27T21:22:00Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [
-    {
-     "source": "Limapagi",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOTZRRWd4TFlnRGlkNnJVZktISEsyeE9KdFhxZWFJeXFLbTlyOWEzMUtvSWJ1elFEdWFlLVNKZm1PdnVwai03RkZCQkpScVZXbnRzM1R4QmZRS0R6aE8waWNIZUZHOERoY2ZpQ25DSFZ6YVFEWGMzWm8yRWFKd1MwX2xCR2JjOHFoZHBz?oc=5"
-    }
-   ],
-   "hot": 3,
-   "id": "66343eb255"
-  },
-  {
    "title": "Perjalanan Aman Bebas Kemacetan, Simak Jadwal KRL Solo-Yogyakarta Hari Ini",
    "source": "Espos.id",
    "domain": "ekonomi.espos.id",
@@ -5009,7 +5904,7 @@
    "title": "Didesak Diperiksa Kasus Makar, Rumah Jokowi Justru Diserbu Warga di Solo",
    "source": "Rmol.id",
    "domain": "rmol.id",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzFVSmRVZHZ1RlMzVmZ1VlMwMmZqMm5yQVZBblNJbWR5NWFsa0pfYzBMSnZDLU53djhuTGxzMzA0ME9jX2RaZWpoZVBiVF82d0RHVXhyLVdHWkRGYkotak83dFg0cTNCQU9KTW1yazBVVHpTcExJbmRRcnl3MTJmbTZiMXdIVkZRMzR3TmkxalBPQWFsQjBnWXl6aThQZXNQVUlZa3dPdEFQdWItRmMzcTlRQ2ZIM01taEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjlGRUpCeXdsREtNVG9KbzRiUWtRV09HMWZ4djVLOHBxZzViaUxOVTdxQ29rNXN1Y1FscF9fVTNIdGZ1bWltbVZtdTJYb3ZMdWxlNlFXQ2FzaDlBZmFTVFR1S0VUbnNZczNBUDRfXzNxc3VMcEl6Q2JlWGRWU0xhMWZfUzhxb2FQcXZENEZwcUEwcjVXZWVZa1dMOW9CRlVsQ0FRaFRHQTRhbXJLOFU4eA?oc=5",
    "published": "2026-12-27T20:11:00Z",
    "cat": "Umum",
    "kec": "",
@@ -5022,24 +5917,8 @@
    "id": "57f329fe12"
   },
   {
-   "title": "Berita Ekonomi Surakarta: Pasar, Bisnis & Keuangan Surakarta",
-   "source": "RRI.co.id",
-   "domain": "rri.co.id",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJMnc1TFNrTFN4MWVoSU5SN2l6dE9PSkJTX1NiVVVBVUZkWGU1aV9TdHRmNGpnUWUyM0YxaWFWeFVZTUozTF9HclUxUWtGNEVyLTZpSFVyNWM3eEE?oc=5",
-   "published": "2026-12-27T20:08:02Z",
-   "cat": "Ekonomi",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "850c2bbd41"
-  },
-  {
    "title": "Truk Box Terobos Marka Jalan Picu Kecelakaan Beruntun Lima Kendaraan di Panjatan! Tiga Orang Terluka",
-   "source": "JOGLOSEMAR NEWS",
+   "source": "Laman 2 » JOGLOSEMAR NEWS",
    "domain": "joglosemarnews.com",
    "url": "https://joglosemarnews.com/2026/12/truk-box-terobos-marka-jalan-picu-kecelakaan-beruntun-lima-kendaraan-di-panjatan-tiga-orang-terluka/",
    "published": "2026-12-27T20:00:48Z",
@@ -5058,6 +5937,22 @@
    "hot": 1,
    "id": "26fc2d7ccf",
    "img0": "https://joglosemarnews.com/images/2018/10/ilustrasijs-kecelakaan-3.jpg"
+  },
+  {
+   "title": "Berita Ekonomi Surakarta: Pasar, Bisnis & Keuangan Surakarta",
+   "source": "RRI.co.id",
+   "domain": "rri.co.id",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4dW52UlN6Z2gzeHRLMm1IRkNiNHlyb1A0cXk5Q0lILWlvUExOMFB6VUpYQ0hlZVRZLTQ4UHMxS2FhRVd6ZGNJZy03TEtnVVFTb3o5UnlmTEliVUE?oc=5",
+   "published": "2026-12-27T19:41:40Z",
+   "cat": "Ekonomi",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "850c2bbd41"
   },
   {
    "title": "Sertifikat Dipinjam Kerabat, Tanah Warisan 8.192 m² Petani Lansia di Purwosari Diduga Diserobot hingga Beralih Nama",
@@ -5217,7 +6112,7 @@
   },
   {
    "title": "Tak Lazim! Pria Ini Jadikan Narkoba sebagai Bisnis Keluarga dengan Libatkan Seluruh Anggota Keluarga",
-   "source": "JOGLOSEMAR NEWS",
+   "source": "Laman 2 » JOGLOSEMAR NEWS",
    "domain": "joglosemarnews.com",
    "url": "https://joglosemarnews.com/2026/12/tak-lazim-pria-ini-jadikan-narkoba-sebagai-bisnis-keluarga-dengan-libatkan-seluruh-anggota-keluarga/",
    "published": "2026-12-27T16:00:19Z",
@@ -5268,22 +6163,6 @@
    "also": [],
    "hot": 1,
    "id": "0cee12ac55"
-  },
-  {
-   "title": "Sedekah Bumi di Polanharjo Klaten, Petani Syukuri Hasil Panen Padi",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdDl5dmladWNYRll1TzN5SVd3aWhmbHJfSjM4dy1RVmdMSjBndExwMUNUSGtYeGs5NENyVUpVLWp3RHcxVjFOakFIejQ1OG1nbzBjMU5DZndFZkt4cThia01qYW1rSDNJSmhWZkEybXpoUnVhZW8wb0lwWGMwNkVoUDk1ZGV0d3I3R2xRTzhkUHI3bkZCenJaN0p1UGw1V2fSAaQBQVVfeXFMUHJmbnlfQTRUbnZFbWpPM3J2bm1RdG5xejlBOUZ2blA5ZlFjZGZCRmZqSlBJNk94ckZnM2lSRkx2UTdJanotVzFQY252V1ZsbU9XWGR4akNpYnVHVVdHSWU1NkFlSUkxSktpcVNmTGY1X2M0dkpzdEY2S1pqaXZBY3VKYkM4M2Y1UVh0S2RsdTlVZWRaT1BrNU5vTkx5blZ4NzJoNjY?oc=5",
-   "published": "2026-12-27T15:27:00Z",
-   "cat": "Budaya & Wisata",
-   "kec": "Laweyan",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "97935a83de"
   },
   {
    "title": "Eks JI Tegaskan Kembali ke NKRI dalam Dialog di UMS Solo",
@@ -5543,7 +6422,7 @@
    "id": "266f246cd2"
   },
   {
-   "title": "Mendampingi Umat, Menanamkan Kemandirian Pangan: Muhammadiyah Karanganyar dan UMS Latih Warga Kebakkramat Beternak Ayam Sirkular – Fokus Jateng",
+   "title": "Mendampingi Umat, Menanamkan Kemandirian Pangan: Muhammadiyah Karanganyar dan UMS Latih Warga Kebakkramat Beternak Ayam Sirkular",
    "source": "Fokus Jateng",
    "domain": "fokusjateng.com",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPMnBMa1dzZEZhcEZPa21GUm9xdkNyMElTVTRsVFc4bnBQdG5tcnRVQmp3LWJjcExfczd6Qm9VQlpwWkhfbXlTbUlmRXRlZ1B6Mm9USjVSbC1GWnpHcHlHZkYxZGoxNGxVYXY0YXBrWUk4blowWVFHbnA5ZmNUaTZ2VF9YWU16bGxERVpjOHJmT244RXBNdDJCWkhabjR5QjRaT1J3eWhrMTh4VmpNbm9XM2JISnQ5VHRJTFlYZGFCYmQwY0t0RmFkZk52YjZFcUlkb3IyU2hsQlA5WGhKcTlwRXpNVW5BQnpnQWQ5T2FBb0V2akFNUFZGMlV3?oc=5",
@@ -5558,7 +6437,7 @@
    "strict": false,
    "also": [],
    "hot": 1,
-   "id": "27d3a0a953"
+   "id": "21cc97830f"
   },
   {
    "title": "Rumah Kosong Rawan Dibobol saat Libur Nataru, Polresta Solo Imbau Warga Lakukan Ini",
@@ -5711,24 +6590,6 @@
    ],
    "hot": 2,
    "id": "a7145593c6"
-  },
-  {
-   "title": "Guru Besar UNS Sahid Teguh Widodo Meninggal Dunia",
-   "source": "MediaKompeten",
-   "domain": "mediakompeten.co.id",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rUTRteEN3NDBfYnRfdTFnX2drWVc2cGZQWlk3c3dnMnBGb0xMUG1MVlJodkRtdTRTRTFhZl9KZzEyY04wTDZ1S1d1UnRUVGJtbHdFWHFZRThoSkRXTXFXclBYeEVGR1hMamlHOEo5Qklvel9B?oc=5",
-   "published": "2026-12-27T12:40:59Z",
-   "cat": "Kriminal",
-   "kec": "Jebres",
-   "places": [
-    "UNS"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "192f4b4edc"
   },
   {
    "title": "Neraka Lumpur Hantam Off-Road SBT 4 Karanganyar, Banyak Peserta Gagal dan Kendaraan Rusak",
@@ -5907,7 +6768,7 @@
    "title": "Stasiun Solo Balapan Dipadati Penumpang, Ada Perantau hingga Wisatawan",
    "source": "Espos.id",
    "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFJSNkFtMS1LNEZxQ0JINnBJQzRSMjNJLWJlajNhMzEtNVVRMlZQclNYeDNYbXJFTmllaTJLaFczMFJ2Z3hBTHJyeEhnbFJjVnNfM0dYaHBsUXdGdzNsRy02QmowQU1iN2ItRnpweFFJUnVRVkNYM1RxcW05cTRJUUt0a0JUZ0doZlBRWUpCb2VWMDBxWHFWakNoclh1U1M0OU5xQdIBqgFBVV95cUxQMTBWMENxT3F2REVfWUZuVHZNWkg3NTlFQzFqdU94MnV1WEVBdkRaR3pHUWNTQlF6QlY1QzEtak9NcF85bElsS2FkeWxpbkNLcjBzLWdpRWI3eEZDQXhmU2toc1hVUXpCa21keWFOMUlCU0JEVkJ3MDhrbklSZzUtLTR3blR3SUxaemR5dzRVcnNCZ0I3M3A1Mm5zU0VoQkVxR3Y0NE1IN3JlZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTBWMENxT3F2REVfWUZuVHZNWkg3NTlFQzFqdU94MnV1WEVBdkRaR3pHUWNTQlF6QlY1QzEtak9NcF85bElsS2FkeWxpbkNLcjBzLWdpRWI3eEZDQXhmU2toc1hVUXpCa21keWFOMUlCU0JEVkJ3MDhrbklSZzUtLTR3blR3SUxaemR5dzRVcnNCZ0I3M3A1Mm5zU0VoQkVxR3Y0NE1IN3JlZ9IBqgFBVV95cUxQMTBWMENxT3F2REVfWUZuVHZNWkg3NTlFQzFqdU94MnV1WEVBdkRaR3pHUWNTQlF6QlY1QzEtak9NcF85bElsS2FkeWxpbkNLcjBzLWdpRWI3eEZDQXhmU2toc1hVUXpCa21keWFOMUlCU0JEVkJ3MDhrbklSZzUtLTR3blR3SUxaemR5dzRVcnNCZ0I3M3A1Mm5zU0VoQkVxR3Y0NE1IN3JlZw?oc=5",
    "published": "2026-12-27T12:02:00Z",
    "cat": "Lalu Lintas",
    "kec": "Banjarsari",
@@ -5920,6 +6781,40 @@
    "also": [],
    "hot": 1,
    "id": "dcc4de560e"
+  },
+  {
+   "title": "Tag# rute bus sekolah solo",
+   "source": "Radar Solo",
+   "domain": "radarsolo.jawapos.com",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91NlQ2V0NQQXNROXZVVGpIWnRYWWNLSEdKTzRUNlNIbTY1alVVZFJyTzhVbGlodnVxS3Nta3R5OGNtRW9LRUlRanpkRUlxMTBjeG9WRGxGSE9jSW5rLUZaYzlfakkzZw?oc=5",
+   "published": "2026-12-27T11:59:02Z",
+   "cat": "Lalu Lintas",
+   "kec": "",
+   "places": [],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "311d4f94f2"
+  },
+  {
+   "title": "Tag# gapura taman balekambang",
+   "source": "Radar Solo",
+   "domain": "radarsolo.jawapos.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLXlKLVdhVnk2TVoxZE5MTlZFYkJaQUhCSkhHc000WlRpWUZwWGFjUTBUVzIxNmkxY0FLcUlrcFdzRXNxUDg4dVlSQnUtVW1VOXdLVE1IMmx4Yl90QjFlZ1JRbUhLeHA1U1E?oc=5",
+   "published": "2026-12-27T11:59:00Z",
+   "cat": "Umum",
+   "kec": "Jebres",
+   "places": [
+    "Taman Balekambang"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": true,
+   "also": [],
+   "hot": 1,
+   "id": "36cf3ab3b1"
   },
   {
    "title": "Patroli di Tawangmangu Karanganyar, Wakapolda Jateng Tegaskan Wisatawan Wajib Aman",
@@ -6907,6 +7802,24 @@
    "id": "72b81f1e5d"
   },
   {
+   "title": "UNS Tindak Lanjuti Kasus Mahasiswa Diduga Lakukan Pelecehan Seksual, Pihak Kampus Siapkan Sanksi",
+   "source": "Jawa Pos",
+   "domain": "jawapos.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNM25mSmNtNFJRdGpCa3lGXzVVTWlWeFc4V2c2VmJIT1lpcHFRLV9VanE2em0wdTVHRFcwaUVYeFZxQ3NIM2NzdXg2akhIZ1pubkZDSGFBVGN0NkRSYXpTemJxbWZYUG56Z3l3em9HUVdQaWp5eUxnUG1oVWdGYk9FclFKWFpteFNkYlJ2cmFGSDU4dUpWRGlPNy1rQ0s5XzctYmVxUGE3amZvbERSWGdqNzlUUFNPbDRBQWdpSFQ1X1AzTWdNZ3ZuYVRrMVd6bmUwSU9GMkNnQUFtWnNi?oc=5",
+   "published": "2026-12-27T08:00:00Z",
+   "cat": "Pendidikan",
+   "kec": "Jebres",
+   "places": [
+    "UNS"
+   ],
+   "topics": [],
+   "scope": "kota",
+   "strict": false,
+   "also": [],
+   "hot": 1,
+   "id": "b2e75d2013"
+  },
+  {
    "title": "Kapolda Jateng Kunjungi Ponpes Al Mukmin Ngruki Sukoharjo",
    "source": "RRI.co.id",
    "domain": "rri.co.id",
@@ -6936,13 +7849,8 @@
    "topics": [],
    "scope": "kota",
    "strict": false,
-   "also": [
-    {
-     "source": "PWM Jateng",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNczVJM2VJc1pBaHBLZzBEN1d1amRpNFdlcFJ3Z3ZFTkNxRk9QbjcyejNTVDJKV3lvQVpiM2lWMmZkVEkzci1CSG84ekVFUk9lcmp5TTBQdHJmWFQ4SXpQakJWNllSTGdrVjhTWTFuSE40cWhSbGxpN0dJWGEtMW5hVUphaFhtb3hHUnh3Y2Q2Y1REdG83T3VHdlBYd0lPMXJLS2VORGg3UDRTT2NvaU9pMVZ2QUt1eTZEc2c?oc=5"
-    }
-   ],
-   "hot": 2,
+   "also": [],
+   "hot": 1,
    "id": "4ab49ec118"
   },
   {
@@ -7518,906 +8426,6 @@
    "also": [],
    "hot": 1,
    "id": "25ac1e0a20"
-  },
-  {
-   "title": "Parkir di Solo Ada yang Tarifnya Progresif, Ada yang Flat, Ini Perbedaan Aturan On dan Off Street",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRFh0VmJ5SEJjMUFSaXNwZFQ2V2ZpWWc5SWE0WWlOTlBkaWk3Sng0SUU4ajdXMUpvTVlKWWI4QzFmbFhlamlOaVVMMWtZdzRCQXJFV0hLc05qVFotU21xYVhidF9rVzhGRnh6UHVZSEhWUUVES2h3TmdnenBTNzZYd2xxaEhpb1pVQmRBdVF6dDlKTWZPUHEwNG9wUnN2OExMN0ZZbWpadllkcHE1Z1lwSjk1MlJ6V2tZNUF1Zk1Wblh2TkVyeVlPbGstWFFzVGs2?oc=5",
-   "published": "2026-12-27T05:12:00Z",
-   "cat": "Lalu Lintas",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Macet & Parkir"
-   ],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "a8dd99b5be"
-  },
-  {
-   "title": "Bursa Transfer Liga 2: Persis Solo Resmi Pinjam Jebolan Liga Kroasia dari Semen Padang",
-   "source": "Radar Solo",
-   "domain": "radarsolo.jawapos.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX0Zzazh6M2R6TjdDa0l4R3YtMmZEN3VxN3pRTTRNR2ZSV3liMGIyeXdIZzZOYTh2UDNjMjE4cG1WRjdGeUJPYWFmSlFmRmllempOSHhMNGlkMDRFejFBZmNPSlF3U1pKN2FzdWw3NEpsWXFZVUZ6QkJWeEhVVGJtS2Izbi1RZWlDLWZGVEhtWEc0T01OSzJ2MUVQR2ptSDFMQXl5enhBb1U3S0tORzZGeWF1UkF6WFlSbERCRGxjbFF4SE85amZDck9jSlhKZzhiMkZR0gHYAUFVX3lxTE9MNXFCMG9XUGxYLXRpSjhWb2FmcmlGcEVkbm1NeFhGS1luRnk0SUxMQURPSlV4a3UzV3FsMUVtOHppbW1uQVZpaWJtVzZncFhhUmZlZUZMYzVta0lpX3pOTnJURXQ3WEJPRWtVa0JuWlBBNGdUQmdHdm9ZZ0o4NWt3REFsT3lIeG41a1k1ZzVreVlFVHlqLWhLckNvbHdFMm5CaFNBS0I3eF85dHhwQUxmV0pRMGFlUXo4TFlLb2FNVXQ1MmcxS0RNeVBBdHQ0ek9UODVqNEQ4VA?oc=5",
-   "published": "2026-12-27T05:09:32Z",
-   "cat": "Olahraga",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Persis Solo"
-   ],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "aced30d5a7"
-  },
-  {
-   "title": "Libur Nataru, Guru Besar UNS Dorong Kolaborasi untuk Perkuat Keselamatan Wisata",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2ptQWpBYzBMNk5NV0V2enNiT3RqWFM1UjJMNi1EY05KVTBmd2dYMDBrOERPbk0xUlZ2MzlrRU1UMEhYTjQ5b0IteldVM1RpdXdwaFcxdVhrR2YwYXpsTnloakNuQ2NyLTktV3FQRzZlTlhKNzA0SE80Uzc3Q2gyXy1xS0FYM3hHVW94QUt1UWJBRS1vMmVVcjRqNmFhVEQ2a0sxNUhHbUdudG9lT21PetIBtgFBVV95cUxOVm9TaHNVeGxnaVBfdDVqdnFVUUdNX0tSQjZjRkJnUHZKVjNrak1rek0wVHdOczZ6aXctN25EOE0zOHdoQnFiRmdZUDdqMnVLYno1aHdFY3V3QlA2RmNMOXdsTGtiQXBjejlqUF9WQ3p1X2RNVTJuanN2cUpNLWZ0VmIxNUN4b05HNmhjbmlHekF3ZFRUbnNNdE5MSzg3WVpVSGJaQ0FtZGc5cGJ5VDhsZHlrbVJZZw?oc=5",
-   "published": "2026-12-27T04:55:00Z",
-   "cat": "Lalu Lintas",
-   "kec": "Jebres",
-   "places": [
-    "UNS"
-   ],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "4e43f514d3"
-  },
-  {
-   "title": "Membludak! Rumah Jokowi di Solo Diserbu Ribuan Pengunjung saat Libur Nataru, Antrean Mengular",
-   "source": "Tribunnews.com",
-   "domain": "newsmaker.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZThoamdGSHp3dF9QYlBMVjN2MXkwRFZnX2RzMlRvZS1rLWpIZ3c5a3dYdFZrYVl0VXpWMV9PTkhTeHotc0pBV2FqTkZSS3VsOW1VR21ld2p6aWtMZmd2bzNOaS03ZEVxSXM2dWJxX01xTXl1ZWFWc1JseElHMUdxVXRaUkwxb2x1SkRDelBwTm51Y2dYd0gtUDlqcWdYdVRReV9LazJMN2ZzeVZ6VEhzRE1lNjZieFU1elJJWW5wNzdiT3ZiNWxrZkhvd3BnZGsyZ3hN?oc=5",
-   "published": "2026-12-27T04:39:55Z",
-   "cat": "Lalu Lintas",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "324e560d14"
-  },
-  {
-   "title": "Belum Punya Website Terpadu, Kades Kudu Sukoharjo Ingin Warga Bisa Akses Informasi Anggaran Desa",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdHE5emRtQVc2LUhobGJ3NTNjd1RfWDNrRWIyRkdfdWNyaXRWa3RCR3pZRVRSak9ybktlZlMwV3J3NENKck83TzdaaFdmVUYwNDB1VjRaYjY2UGFJamw5VmVwZElxYlAtRm5QZHdlMUp5bzA1d0hzdVpEc1N2WnlZRUlxNTlpeFp6VmF1aG1VR3lUWG50czVlNUx2QVZ6TmlHNVBSSnlNMGNQZWpvakJCVGN0bE00ZjcxejBPWFNTa3c0bkJSNUt6RThDaGJFZUdjWTBFWENsRQ?oc=5",
-   "published": "2026-12-27T04:27:43Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "82717d11d5"
-  },
-  {
-   "title": "Data Desil Warga Desa Kudu Sukoharjo Dinilai Belum Sesuai Kondisi Lapangan, Posko Aduan Disiapkan",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOXzhIRm5jTFludURXNVB1eVRQYTMyT3daQi0zQ2RFU2syU3k1T1hrRk5OV0dGeHBKSUttM0FRTE4tWjBRa3BsRnVTSUNLRW1RdHlaV0lkRkJERy1GTGVXSk1PRTk0LW1MOEp0ekdKd1dINXRiMGZjZ21EN3JaSlotRjVnSVRtTUNPTzBGOTE1aGNuNlNuLUZRYmtzYVZVaUZwbktqS211NmduMEZfellrWG9BbWJWWXlId3k4RjlmMGk3MlNmOGEwcWNwbkpuNFlSQmNSNHJhX2s?oc=5",
-   "published": "2026-12-27T04:23:00Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "d57736c54b"
-  },
-  {
-   "title": "Pilkades Sukoharjo Rampung, Suyadi Ditunjuk Jadi Plt Camat Kartasura",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWFFuVjZ0Um0tQk1YTHZZRnNFNzRUNXJ3YWZDMGc4T3pzTHMwQVhZZXlYTUJWQWh0dU8zLUFYa3lQWUZMVXVUdXpuTXdxOEw3NG43aU9DWjVuQlZHU1RKbFdJSE96Z2daaENXWGllYmxvVENJeGJVeHVFX1Q4dFNZV251QVdLVWRkQ1lyR2lfcnMydVBrVTk4SU9MdEJKdWkwT2fSAacBQVVfeXFMUHBpakRIWHJYVE1ET2w4d3BGUnVlWHVHWm5YSFU4cmZfNGdUUHVkeHh1bmdGR0dxRWpSaHNDSUJJR0lEazdVWWtkYzEyeGVTTkJYd01YMjU0cVVidHBWeWVEUUh3bGdONVRNeXpPVXJjbTlGMGdad0hFTG1IbVdxNzNRRXBhSDltdWtWSE5GeXdBWHhSSG8wUHE1N2hQMTdUU0lob2RrbE0?oc=5",
-   "published": "2026-12-27T04:19:48Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "7d7e8b0a39"
-  },
-  {
-   "title": "Rumah Jokowi di Solo Diserbu 1.600 Pengunjung per Hari saat Libur Nataru 2027, Stok Suvenir Menipis",
-   "source": "Bangkapos.com",
-   "domain": "bangka.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZVJ5azVwMVpxRDFyNFh5T1BFRExRWkh1bGRKRllFc1p4MTBTOE1DajlRbmtQYm45cy1oQzVqY2ZOZmRyT3V6Y0hub1hHQmw1YmtWaElBWFFuTnZTRWlpaEJiLTZJRnVaeG9pU2ppdzVZcFlVeC12VlBhQnhHYWU1QU5YU2UyNEhmQ25xdmQwM3RMMWt6aUQ2Qi1IOFdWT3ZBQmRJenBlX2hQZkpzMGdMbnRVZ0g2SUlERFprWVQzM1V3M1BOYklBeEZpNmxzTWk3bVRTYXpXSQ?oc=5",
-   "published": "2026-12-27T04:13:54Z",
-   "cat": "Lalu Lintas",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "6805d7a521"
-  },
-  {
-   "title": "Berbagi Kejutan Akhir Tahun, Undian Bank Daerah Karanganyar Dahsyat Tahap III Serahkan Dua Mobil ke Warga Matesih dan Tasikmadu",
-   "source": "Fokus Jateng",
-   "domain": "fokusjateng.com",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNd0VEak5YWXRpbzMtZEZZdjFURjdFenRXdU40MFBOR0VlbWR0OUFsN05lVWV1LW94dEVlcFpWc0FzNGk4UmRHejJVd0o0cXpXRlg1cFRzVGItd0JNV2JoTnhMenY2WGM1T2VJWFRCM09EYjVFbmQ4S1ZiS1NxNUNMRElOZjh6d3hIWmxnMExscUp2YU93bGVDd1RIdF9obXRFcENhZl9VX0JJaHA4Y2MyRWFmRWdGMlNXbXYyTlR4TmRCZ25VdnUyN2pEN2ItdURwUjBqa0EtTU5WWHVwQ01mTDlSZlJWQ2theTB2THpTUi13QzNBeFJ1dGF3?oc=5",
-   "published": "2026-12-27T04:11:46Z",
-   "cat": "Ekonomi",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "1e756cabe6"
-  },
-  {
-   "title": "Kunjungi Wisata Baru di Klaten, Telaga Cinta Manjungan Tawarkan Promo Bermain Kano Mulai Rp10 Ribu",
-   "source": "Radar Solo",
-   "domain": "radarsolo.jawapos.com",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObjRtLXdfWVFjbVI3dXZ5Z2xtTnpuNzUyOTNfWDJScGN5SjN5eEJCVDdJaXhSc3NJTDFPYU1hZkRGNXFaX010bmUtbE9sX2RvV0VuWUs1UEsxNjhLTmlVV2lYQU9HNXV3Qm5hZ29sSXF4TjBjbHdNampCSVhYZjd3eFFiUWt6Z3F1VDFGc2Y5UlpCX0N2Z0V6OGNQRGx3VHNtMXpkTUo0QzhxVzBjc19rQWxyS0ZWU1IzRzhrQ1BueHVhcVpmSEZuN0lnNGxNYldraXppN0J1c1p5Zk1rWUHSAeMBQVVfeXFMTmFJYl9zV1NJWjRPaEQ4bDM4VjZNYjJZTXlPVEZNVFc4VVpubU9fUi1Vb05Pc3hsdEtJN0RFOEFOa0JBRFJ4cVRISW5YdGpxWmlNeWp2VGlhRVVZdk5OU1N1eTJEcXNWemNKa3dMaUl0ZjFjNjk4bi1FTDN0LTVmZ1hxcjNRV2dkUEJBRmQ2Ylg2V3c5eDNzcnYxWXJLVE1ya0kwUnRVckE5SGlWYnRVVUttRzlNaW5iUFZBbnJEekZncHpIYTdsWFZNNHM4LVh1N241Q0RFdGwxTXlaNWdGUXRVY2M?oc=5",
-   "published": "2026-12-27T03:47:37Z",
-   "cat": "Budaya & Wisata",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "5a2677b6e2"
-  },
-  {
-   "title": "Update Kasus Pohon Natal Terbakar di Gladak Solo, Polisi Ungkap Penyebab Korsleting Listrik",
-   "source": "Tribun Video",
-   "domain": "video.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNzBNZERYZXhMUzBSSTMxb045VmhYazNtR2ktTWhlb0d5alE1a2VVMjlzZWFJVjFVbjdRSTZFQVRndmFOdWNnWWpnZmRmY1F1Zk5QV3FVSVkxRW5OejMtc3E3RzhKNmJoTENPRkRlUkc5VWdTY2J2dm1mNERXR0ltTDZFQkJhUEI1Vm1ieUJGaHgyczBuZzItWnFHUHlNRERSY3l6d0ZOVjJSbVI1cVk2VVVCeDR1Skl0ZVl0WEk4MXl1SGVnREFvWTU2WQ?oc=5",
-   "published": "2026-12-27T03:46:00Z",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Kebakaran",
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "cfb120c928"
-  },
-  {
-   "title": "Jangan Lewatkan Agenda Solo Akhir Tahun, Year’s End Solo Art Market 25–31 Desember 2026",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPXy1PajY5M3MtSFQxZ0Q4VVg2dC1seXN6RTNYSkhpdjE2WWZkUHdQbTBtMVhmcFZaeGhJZjVuRW85NndSRVFpRDdrYndBbk4wOWJ5TF9PYVBWZE12aFpLRnBOZlBEeE5WNTRoUHUtWmV4Q3A2TUpUNnhTdDBvOVFSc2ZpaWNvS2ZfbG1uZnVSZGs3WlpEUXFlLU0wVmttYUw0cmhGM1kxMTRxbHNGaXRiSUxkYVdGdWNNb0lac05TRTczNDZH?oc=5",
-   "published": "2026-12-27T03:44:38Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "a7ebd0fc8b"
-  },
-  {
-   "title": "Liburan Nataru ke Klaten? Ini Rekomendasi Kuliner dan Wisata dari Plt Bupati Linda",
-   "source": "Radar Solo",
-   "domain": "radarsolo.jawapos.com",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZVRxQkI4UjF1TUtLTDNKVDd1MU1DWl9QMTBJSERMUFQ0eWhDb09pMjR6SmpseUZFNU9OdVRmcXZ6elRZbFRZUTJ2Qzhfc0lSS1ZwS01WaW55Z2RaSDRBMm00NVBjc3hNMGFrU3ZVMEY4bVVuaEl5eWZ2b085VUFwdXRDQzc3LUprLTNaVGhBelpzM2U0ekgteXJyY05PNW1HLS12WjN0Wk9haHhjTW9fME1XemlmaDA2ZDdrRUJpb3E2ZGxHRWhuS9IBzgFBVV95cUxQSVVuVmo2dGZxVTc2NnFRaDZDTkdNMG93bGZsTURPdkR0NGRzcnRVSTZCazFqUFBaUGNNTmlMVHlINTZJU1ZDczZnTGNlUUtEU185RTFZT25CWFpZVTBnWHRHZkM2ZmpseXRFamtVbzdJUUtEM3dDYjhVb1BkY1dIVkRSUU50bXhZc3dPYmppMVNuM2p1eS1pUi1XOE1yRWp3Z1JBbEplWmtYU09pNGNkQ1pXYmF4TzBnekRtUUN1V1pBbmFJTS1ZV1U2LS1Wdw?oc=5",
-   "published": "2026-12-27T03:40:14Z",
-   "cat": "Lalu Lintas",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "0eccedca0f"
-  },
-  {
-   "title": "Lupa Matikan Kompor saat Bersihkan Kandang, Dapur Warga Sragen Terbakar",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSjZjdW9JSTdMZExjSG5yTkxJc3lMSTRKNGdXcU1ZY0cwZ2JkX3k2a2ZUNWN1Qnhkbk96S3dwOU5NZmJHS1hsNHdPaGg5SmtUTE1GQ0ZBbURZLWV3MG05TUJNYjZNaHZIbzgxNW5JbWFuOEJRVUpSYi1TQUtJdVNKdnA3MkFzcC14MGJ3alZmcGRSQV9mbEJ3ZU55em9CV2p1UmNyWlV5QTNZaDjSAasBQVVfeXFMUEo2Y3VvSUk3TGRMY0huck5MSXN5TEk0SjRnV3FNWWNHMGdiZF95NmtmVDVjdUJ4ZG5Pekt3cDlOTWZiR0tYbDR3T2hoOUprVExNRkNGQW1EWS1ldzBtOU1CTWI2TWh2SG84MTVuSW1hbjhCUVVKUmItU0FLSXVTSnZwNzJBc3AteDBid2pWZnBkUkFfZmxCd2VOeXpvQldqdVJjclpVeUEzWWg4?oc=5",
-   "published": "2026-12-27T03:38:34Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Kebakaran"
-   ],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "190d251c04"
-  },
-  {
-   "title": "Guguran Capai 150 Kali Sehari, BPPTKG Minta Warga Lereng Merapi Klaten Tingkatkan Kesiapsiagaan",
-   "source": "Radar Solo",
-   "domain": "radarsolo.jawapos.com",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaVJqTjFBazdNS3hNSlRJei1hcnNpN0dMNHFLODdSc0pTdHdhbTA5REcyeGRqejA0RVdxd00zZnlaYnNXYjg0Ty1GNXhFVHVmam9nZ0dQakdaZ0Y1RTdqNVZZT3lJNjFnbjI1Nk9MYVVJcXF4TGZmYktDZ2dXUW9sTm85NG5Sd3pRTklaTENtR19XRk1QQUtvR2ZoZGxpcTVOa0xpTDZYc0RsLURGUURiNThFUnVfYnlLT1NrcmZ0aWtoNUNNU1JncjRCdENsVjJKVFJOMTUzenNkQdIB3wFBVV95cUxOa1psU3gteFlFRVBiMWlZdFFvc2RzS2lVR01wY2JYTnpING5VWTZuZkxyT3d0bW9rajllbTNJRU81ZFVjdmNfX2hsQkI0Y3F3Z2ZyektwMDdZcXdOeGY5NVd1Vmo5ano2ZnBpU242SzNDQ09Cd2x3M3FCRWtwU3ViTzBGbksxTW5DSFdqWGtRNHlPNG11d09FUXIzaFJ3bEtzLThZTmR4ZXdRMDBZdjcwUmRlbmdEendSNWY1SGVhUUV1U1Bzc3pRU01ZZ2hvV3VoM2cwS0VjWThkSnI1V1JF?oc=5",
-   "published": "2026-12-27T03:28:19Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "cf33f834ef"
-  },
-  {
-   "title": "Bukan Masuk Freezer, Es Potong Goreng di Karanganyar Harus Diguncang Es Batu dan Garam Kasar 1,5 Jam",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQnZiczY5M0ItZEdSb09YNWxSWERPMnFDbm80T3ZJWGpRT0RMWFFUcVR6R0xSN3laZUlEZkg0LS11OERESGtwd3ZJZjRBV1BHeXJZSkRXaEsyc3BKb0p0b2RWM2U4WGdQdVlydU5Uc0w2ZzJlVlVBdWJPZTJrOURfZHdlZElVS3FUWEpkS1ZBdDZBZS1VMXVldW5uQmZfU29GckxNZldCRHMxLU1jNEpMM1ppcFoyTVhHU2hlQy1OR2lnZExjWXJpQ3FJMlYxSTg0STRETTlkaw?oc=5",
-   "published": "2026-12-27T03:23:57Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "f8c1d8a5cf"
-  },
-  {
-   "title": "Usia Baru 27 Tahun, Kades Kudu Sukoharjo Ingin Anak Muda Lebih Dilibatkan dalam Pemerintahan Desa",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdHBLN0JBNkIxRmI2SHY5cDJrNkpxVWk4MGhaNlJySFpsN29vT041VHFjX05sRXdldE5wVF9HUk1LR2VzZ2RBeXVIa0E2STBNQXJZUVFvLUhDc1VUVHhnNXVsZkduWUlXWWY5R1l1RDlrc29FWEt4NGF4dnRsZEpnamNSTU5fVzV1YVI3b2dqYVNSQjlCeWU0MWZacnlfaDlqTnRMdWFid1FuQXZDekpTaGNaZmJxYmVJNV9yY3Z6b29EMDNQUkg3WHRHMmpJYk9oTzRmMm9XRG4?oc=5",
-   "published": "2026-12-27T03:16:00Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "afa8af09dd"
-  },
-  {
-   "title": "Alumni Ngruki Didorong Ikut Andil di Kancah Dunia - Suara Merdeka Solo",
-   "source": "Suara Merdeka Solo",
-   "domain": "solo.suaramerdeka.com",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbFM5Q0lvdjRoV3NqSjFLODc2Y2NNa1V2Z3FNbXdCeUhRUC1yOVZUT1NNQ2dLNW1peGJNSTB4cmt4am1uVG5IczBFSjE0c3hYMGZydGdncFlxVE1QQUp4QzlpZ1VzY09BbnVkUUNOeHhFLXRySGRLVHF0Rk1iNEZfSGRkOVRyVm1adDVpaGhqZzVJU2hja05rXzZuaHhPQjZkM2fSAacBQVVfeXFMTklKSzU3SXJrR2EzLTRPdjgtc2MzWEFoRUhEdWlnN3pzQXNWN213Vlc5MERidDBvRmRaODVmc09CanhWWDdKS25uRFFIeFJud3hMN2w2d0VkdXNHTXBvYUFHRlYzNTRHMTZhSzNiVzFIMWNEeXNIUkZlem1RQU9BYkY2aG5GdGk3U0VYZU10US1wTGhuZ254RGFEOEFOVUpzUTUzQWxHcXc?oc=5",
-   "published": "2026-12-27T03:12:35Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "55659fa7a2"
-  },
-  {
-   "title": "Tim Mahasiswa UMS Sabet Dua Penghargaan Bidang Penyakit Ginjal Diabetik - Suara Merdeka Solo",
-   "source": "Suara Merdeka Solo",
-   "domain": "solo.suaramerdeka.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNEFodVhfelE3Qm5YdVRrZ193M0NvZW9admotYjc3X2xyVnZENmo1MllULWY3Ykdra2JOY0UtTHBNNVpDQ2FxT2tpdXBuM3RmcGRuRDNjYldWYlFRZ0JaMmNHOENEelhFV3Jwb2dGWm5IdjFFaFgyMFhfMVMzTXYxSTFTVjNoeV9rWEJlOU85X0hSdEJjeVowdFlNTzY5WDFZZVFDeTBsQ3ZEdWI1akxBRVJfSnh3b09DU0doVmhQMNIBxAFBVV95cUxQck5RMm53aWZLaVAtNVFsa0tzQVlNclBBeGcxS2RCMEt3SGZENXJ5SU9pV3IwZC1JWkN1eE9kU1dwRnAwZ3hFcnRoMDljd1JaYVhuMV9mN3hPSTB2S2VZVjFlMV9udFZDLTBIenhKMkEzMUF4Zkg1YWo0emJ6VGtjYUg5d0laNmxJVU1iQm53ZXU5b0JIcHdySzFNaG5COWttT2hvUWNTLUhpdHZsaV9iOU9abnY3NGUzQjNnOGxVa2dVcHBT?oc=5",
-   "published": "2026-12-27T03:10:40Z",
-   "cat": "Pendidikan",
-   "kec": "",
-   "places": [
-    "UMS"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "f5fa8d5ddc"
-  },
-  {
-   "title": "KPK Gadungan Peras ASN Pemkot Madiun 10 Juta Perorang Ditangkap0 di Solo",
-   "source": "Indonesian Police News –",
-   "domain": "indonesianpolicenews.id",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ25MdkZfLXRpNmRzQ0dHcW5wS3VHQVdPekRzU0xlLVVSWkY3UEhLX01jd2IwTVNRWEU0LVRUQWQxU2JrQVo1ejVqeEw1TVBLZVYwWkotQldFNDFkLTdiZ21uYjl5QnJ1Nmh3eUNBM2Rac0xlakxDcXNiMmFWMDhHUlczM2lSNEFqNzd0MUczZjQ3bmRydnl2OEJlcmppQldieWUzakNzOVpSUmwzNEJrNnJsZGdRcHM?oc=5",
-   "published": "2026-12-27T03:00:33Z",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "8ed8c9d78c"
-  },
-  {
-   "title": "Tanpa Pasta Rasa dan Pengawet, Ini Keunikan Es Potong Goreng Ajwa di Alun-alun Karanganyar",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNczVraldrZVo5dUxPdURuOF9jSnB5Mnd0ZzBoTW1oSVp3YjNHRVdFNlJZazQxcUFndVd6UWNLR1d1Y1V4akdIODFETGZPSU9QUlFnbWREYjlHNU1LT2JpWmZTczhwRFJ5cjNoeXRRdmg3SGdvaTlRNTNvMDRDcTJIbDZGZWFYX2ZveWlQUUxjcUliZFdaTTRmaGhOY1pyS3RTanFwa3FXZTRKTnpSS1pLa1hFbWwyd3hsVTNfNE52Q2NETXpvOFo2Rlk0NA?oc=5",
-   "published": "2026-12-27T02:57:00Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "3a03f0e2ff"
-  },
-  {
-   "title": "Pembayaran Pekerjaan Ruang Bilas Manahan Belum Tuntas, Kontraktor dan Subkontraktor Beda Hitungan - Suara Merdeka",
-   "source": "Suara Merdeka",
-   "domain": "suaramerdeka.com",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTFcyeEE5aWlHRXBqZ1FvVThDSlpQZVVqUDVHZWRMS2pfalJ2aFlaWmZQSDJoaFU5aGNLTHd0ODJwczh1b0JlUUp1Rlh4bTRESUlHUWVCdVlPZWVDVDRSNGJlYUczZ1BwTlIyM3NqX3Z2MFNZTEhoMHpQckRJUnlFbU0yb18zUW5BWm9yS2xDWUw1R3J5ZWRzaC1STkJ0VUM2X1NOUjYzQ1pLalJ1cnQwVlRXVUdpZG9lSXBEZnEyZzFtXzVJOHR6NTViRlIxYnpJRWlHYkhNNTNnbnZnTmlKS0hn0gHnAUFVX3lxTE5JLTJ1REJQcVpxM1VXX3Z4clA3QVltYVpBTVpZTkNKSzBrWExiTDR6b3pkT1FXbjhhX0k0ZHl4TVhlWms5b2d0cDhLLVBWUzRhTmRSWktXQlJSQXhpc1I5dmhEZTdLRW9aaDMxYkY2LW1ENllBVEVIeVBPY0lrTGhoZlBsODRRUUJHaG5IX3BkSDI2TWtEampoSkZ6Skh3OU1DYkFtWkFucHhRblpoem4tTG81MmxyS1lTRUhhV1oyd0Y0aXR1OG5McEpTaENUbmQtR1NlMXVCaktHVm1WMi1HQUhPN3JMWQ?oc=5",
-   "published": "2026-12-27T02:55:00Z",
-   "cat": "Olahraga",
-   "kec": "Banjarsari",
-   "places": [
-    "Stadion Manahan"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "522b026630"
-  },
-  {
-   "title": "Kapolresta Surakarta Luruskan Kabar Kebakaran Pohon Natal yang Dikaitkan dengan Intoleransi - Suara Merdeka",
-   "source": "Suara Merdeka",
-   "domain": "suaramerdeka.com",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaExwLUF2cEEwdXhGQ2Z0aWQtbUduaWFoRm1NZ2RKVG5nRUsxY2VYMUlzMHlRem5vY3k5MnM5Yi1sOHlaWkFkeEFoNmF6VlhnbVBTRDI2eFdybE80RmdHTHZnYUQ0YXVmeGNScE54TlRvWFNaLU81Yl9xcG91TG9FSGdDZkNQdUdqTEY1Rk9YY0NxTVktSE1JSENIV3l0RWZnR25vYjl6Vng1TWhJSUtoQnY0SUh2LWlFQkp1d01OcFRhcGJ1UWY0ZFBWcDNZTEkycnVUYkN3aUlzWDDSAeABQVVfeXFMUEx1YnB3ZUZRY01ickxEa0JmcjVnejA5X3ZISm9HYV9RRUk0cHBZRmVOYlFjUER5SmxzRUR3THN1dmQ3TXhwaUotZ1NmWjcwa0E4V2t0OWxmSlZMN2dTbWxENkJxajlVQUtGb2NqWGM1OS1JWEpiYUVzM3BXS2hWM3BVZkozRE9NRDJLWHhwdVFWR21kb1BhLXBHQkRYYVZORS1FSm0xM0MxbjdRTzY2SnZXelQ1djV4UXhhcnVHN2ZBTDZYWHlQOFlEbXJBelNjMmF3cFUyYzZHYlpHSndpcnQ?oc=5",
-   "published": "2026-12-27T02:45:21Z",
-   "cat": "Bencana & Cuaca",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Kebakaran",
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "f5b3549ae0"
-  },
-  {
-   "title": "Dari Balik Jeruji, Perangi Narkoba Tak Berhenti! Polres Wonogiri Sisir Lapas",
-   "source": "Newspatroli.com",
-   "domain": "newspatroli.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWN3bmJHOGRuUktCMlNfMUlSR0VUOEtHYkpqQ0FrendXYzFvellVSzVBQ1NsYlQyaDJNZG00SnJKODF6Z1Nob1BFNklfLVlNcnhFWm43SmZnVHZxNV9kYmRHVjVfazRRVGQzNHN2ZExXRmNnNjU2bi1OZVJvZXlxNFBVUkM5Zk1TWGFCbHRqNk9mT09WMFhueXE4ZjYxZjhp?oc=5",
-   "published": "2026-12-27T02:33:28Z",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Narkoba"
-   ],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "6c0e31d330"
-  },
-  {
-   "title": "Cuaca Solo Hari Ini, Minggu, 27 Desember 2026: Berawan Pagi, Waspada Hujan Petir Sore hingga Malam",
-   "source": "Karanganyar News",
-   "domain": "karanganyarnews.pikiran-rakyat.com",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVVRnRkRrZXkxQjJFUkkwa0Jyc2tSSzRGZDNXemlFRkd2aFk2NDh2TmE3aTVkTTFHY28ybnNXOXhpTEtsU3dfWjBvZE56R3ZUbGRtX21GSGdickpaZF9zaHJ4VldUcjZTUE0yUVdiSGJYbEJmVFZ5R0VHcUxSYklVbGVsQVhEUVJhalNqN1FIWld2RFNILUNULXhQTktRMHBxV1MxbjF0XzhPeUwwY3dXaUtkUDdMN2hGNDVTNHpCLTBFZXF4US1vN3V4eWlpZ2o2aGE0c0RhRHkwZ1Vhb0xLMFB4VGc2MEN6TjBFTFdody1oS01j?oc=5",
-   "published": "2026-12-27T02:31:59Z",
-   "cat": "Bencana & Cuaca",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "b6bcbeee05"
-  },
-  {
-   "title": "Seluruh Kru Batik Air dan Super Air Jet di Bandara Adi Soemarmo Negatif Narkoba - Suara Merdeka",
-   "source": "Suara Merdeka",
-   "domain": "suaramerdeka.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPel9xRUVOaFVtRExFNFN1bUZacEloS0VOX2h6QUh0MzZnNHhOQ3RUeTFad1NMT1I0MVBPWHRXSzRrYlpRbUwyeTFnNC1xNjRCN242R0pOY2NVbFZVUWlJTHhwNG1yTk5JcnEwSmtWcVVjSU1rQm5EVkVHNlJCV0tueTFRTWd6eDh3dVN4RGRhbkx4VmxBVC1pODlnYjBGOXhhTlY1YkdqS2FUVHMtZTZZV0FjNzEtU0xtLTl3M0VCampONHU5dlczRzRIb9IB0AFBVV95cUxPbS1aYWlpWnFybjY3V09wS0c4bmV6U0NzXzJtRVZ3X1U5UHlaZ3FIRVNlTEMyNzI1SWVla3NhbnZCOXQyem5qd0tuYnVJWlRycnplN1R3WFR0NFE2aGk2T1FjazBoai1uZmN1dnJSSGRCSzU0UjdJWmJKSEJlanZwWDVNOG9GNGxEUHJ4OExERmtScWJnZUNZYmxDQ1hfdUhBYnlIZ3pkYUE5WmpVRWg1bTgwSTg0ZGNsLXFtZXJYdVFXS3ZCZ0dSVUJQSV85dUl4?oc=5",
-   "published": "2026-12-27T02:31:24Z",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [
-    "Bandara Adi Soemarmo"
-   ],
-   "topics": [
-    "Narkoba"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "f9fadd48ca"
-  },
-  {
-   "title": "Cara Merawat Shockbreaker Motor Agar Awet dan Nyaman",
-   "source": "WartaSolo.com",
-   "domain": "wartasolo.com",
-   "url": "https://www.wartasolo.com/88250/cara-merawat-shockbreaker-motor-awet-nyaman.html?utm_source=rss&utm_medium=rss&utm_campaign=cara-merawat-shockbreaker-motor-awet-nyaman",
-   "published": "2026-12-27T02:30:31Z",
-   "img": "data/img/2accebbe38.jpg",
-   "desc": "Merawat shockbreaker motor dengan pembersihan rutin, pengisian angin ban yang pas, dan ganti oli suspensi bikin berkendara tetap empuk dan stabil. The post Cara Merawat Shockbreaker Motor Agar Awet dan Nyaman appeared first on WartaSolo.com . ]]>",
-   "src": "https://www.wartasolo.com/88250/cara-merawat-shockbreaker-motor-awet-nyaman.html?utm_source=rss&utm_medium=rss&utm_campaign=cara-merawat-shockbreaker-motor-awet-nyaman",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "2accebbe38",
-   "img0": "https://www.wartasolo.com/wp-content/uploads/2026/12/cara-merawat-shockbreaker-motor-agar-awet-dan-nyaman.webp"
-  },
-  {
-   "title": "Kisah Antok, 12 Tahun Berjualan Es Potong Goreng di Karanganyar, Bisa Biayai Kuliah Anak",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORk5ETzlOUGExWWpwMVJxcmVmb1NVZ0NHbDBuRUprMmcwZWdJbVlmUF9BYnUxY0VucXhJT0dFZGFtS29RbGN1OC1qMUctYjNyOVFMLWVucDAyTXlOX0d4NmNUcERBYUtEN29mMUk5ZVpSZmRLUl8wY2NUZnhtNG55M2tiUGdxTWZpby1qVzlsdVNDN2F5b3JxTklJd3FlNmItTlhDeTVGMm1vY3N5ZjF4M2g5cWRhU3ZaZzFDZ3d5U3oyN3RYdmdv?oc=5",
-   "published": "2026-12-27T02:23:00Z",
-   "cat": "Pendidikan",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "17d95da34d"
-  },
-  {
-   "title": "Gelar Operasi Narkoba, Kru Pesawat di Bandara Adi Soemarmo Test Urine",
-   "source": "liputan4.com",
-   "domain": "liputan4.com",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRWgtY2xnX1ZwNmdSMkVhTHJISmFrejF5NlZIc0pmOTJVWUpRQlJBODh3S1ZMVmt5d1owX29hdGQ1TzhmXzVCcEZVTmVPakpXc2hzUFBtZUYwYTBsbFM4ZThRNGJNcWJnX1djZUEyQjdMM3lSeEJ6NkxYaE5ra1czVWZISHI4RUxhdFpPZ3dhcVRMSlh0?oc=5",
-   "published": "2026-12-27T02:22:43Z",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [
-    "Bandara Adi Soemarmo"
-   ],
-   "topics": [
-    "Narkoba"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "fab4df8b90"
-  },
-  {
-   "title": "Wisata Nataru di Solo, Ini 5 Tempat dengan Pengalaman Hujan Salju hingga Parade",
-   "source": "Espos.id",
-   "domain": "solopos.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcGRyTUxzSU1Oc1hMNFB5RDNNU01kNUgyek5teUFIT2I5X09oMWhvdDlPOVgtVUNXZjV6R3ZKVHpUR1I3S05DdWJua0NUNktWSW16UzZjUy1sV2VJdlpjVXdPRVRWR2k0M0RWbVpONnRHOFRhZW1GekdxXzMyVTFrc3ltV0xwTmhQWGh4SDNjMWRINHExeGV2X18xZ0ZjUDJHWVdUZWtNUXoyeUZVc3lnWkpMbVVBUdIBtgFBVV95cUxNcGRyTUxzSU1Oc1hMNFB5RDNNU01kNUgyek5teUFIT2I5X09oMWhvdDlPOVgtVUNXZjV6R3ZKVHpUR1I3S05DdWJua0NUNktWSW16UzZjUy1sV2VJdlpjVXdPRVRWR2k0M0RWbVpONnRHOFRhZW1GekdxXzMyVTFrc3ltV0xwTmhQWGh4SDNjMWRINHExeGV2X18xZ0ZjUDJHWVdUZWtNUXoyeUZVc3lnWkpMbVVBUQ?oc=5",
-   "published": "2026-12-27T02:14:00Z",
-   "cat": "Lalu Lintas",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "8fb7bbcc36"
-  },
-  {
-   "title": "Tag# Kapolres Karanganyar AKBP Jerrold Y.H. Kumontoy",
-   "source": "Radar Solo",
-   "domain": "radarsolo.jawapos.com",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMHJLTFMyMTJ6QmVHcTkyOHRXTGw0QXViRUdRNVBFcmdlVGZQRE5LU0N0cHgxTzY3REFqWmhhX0kzRVQ4alZiZEk4WnJXWUFKbzh0SGhYUkxKcy1UZElUd0poQkVDVUttVGRmdU4wV253ZlFQdkVSWUpaajROazBMWTlEaklpdw?oc=5",
-   "published": "2026-12-27T02:11:10Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "8162b5acda"
-  },
-  {
-   "title": "Berburu Kuliner Jadul Es Potong Goreng di Karanganyar, Ada 8 Rasa, dari Ketan Hitam hingga Durian",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeGZNdE1QRXhMbm5nQ1piZTRBN2dHaUR4Nm41NjViRnQ2OXAxalFjUmU3M3Q2aFpkQ3AzcnFDcmdmQWZUUU10alhLd1daUWFfYVhZX3lXWHFxUVJsWjRVZEpRM1pCMC1HWUJBR19oOGZmYXVRN0czT3czcUhWV2lKSlYzNE1GY3NHeE40R3ZiYUtHcEs4MzJzV2E2WjM0QU5MQmVZLU5lU1dFVkNEeGo5SlEzVGxJcGRmSUxPeWJLaThMcmdqUEZidlp2cXg0VmhxOEJJ?oc=5",
-   "published": "2026-12-27T02:10:00Z",
-   "cat": "Budaya & Wisata",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "958e4d8bf1"
-  },
-  {
-   "title": "Pos Polisi Rasa Mall, Ada Playground hingga Ruang Laktasi di Beteng Vastenburg",
-   "source": "Merdeka",
-   "domain": "merdeka.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbldzeVgtLXpTTHhQTEVsUkpPOWkxU2Q4RzJ5SHF2RFVnU0NmWS0tczU4UUZLV1dqRUFPVTJvZENnZXRnNkpPblN6S3loekRTMHpRLXZmekE3MFhVSnZHanNWenhjTGhHaEhCdERIb0xfRUlscEtCUHFDYWd4eFRrQVdHdFZIWWNzYzFPNG1QZEtCSFhfa3FRMFhLNF8xSGRlQXhGMkw4V1JicTBMWXNXUm5kcWpjMUtNcXZEOGQ3UjZxQQ?oc=5",
-   "published": "2026-12-27T02:04:54Z",
-   "cat": "Kriminal",
-   "kec": "Pasar Kliwon",
-   "places": [
-    "Benteng Vastenburg"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "b14f0bea4d"
-  },
-  {
-   "title": "Prakiraan Cuaca Sukoharjo Hari Ini Minggu 27 Desember 2026 : Diprediksi Berawan",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWDlYbmRKTERYc3RITXk1M1h4SVVmUHZIVDZCQjlSYUY2OFJHUXZtX2Z2NXdMVnpUM2Jndm5ubVVROVgwajN2YXZaMEUxeGpkYXBOTTJTaWh3Z0hRV3ZzX09GaXhsS2VzMXZ4VDhKM2xQU2loUzFTZksxQ0JLc2JJTU9PaDZsY2o1UVh2YncxdUhqR3Y1aW4yekVlX1YwNUNhWWFNOVZQdTdPbVJic0VMbV9WcjJQSHNnUFBxcE11MA?oc=5",
-   "published": "2026-12-27T01:47:00Z",
-   "cat": "Bencana & Cuaca",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 2,
-   "id": "b69d7bfb3c"
-  },
-  {
-   "title": "Polisi Terjunkan Ratusan Personel Gabungan Amankan Malam 1 Suro di Solo",
-   "source": "Tribratanews",
-   "domain": "tribratanews.polri.go.id",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHgwMXhaS05VYVY2ZUlxZF9QbzFPZG1CS21FVVFkM21aTjlyM1R5U0dWSmFpdWpKWHF6c183ZTFfMVRjTE1DWUJqLTFycjRCLWZrUFVoUlpPLVdJRFI3dXl3SkRnd2N4UEJDVnF4UEJ1eEl2eGdpX3pTbjlrR0tVM2xfcmcxRnNBV0cwb3dqRGtZbWgwMHZfdHR5SFRxd1hDSjV4QUluTjBMVjRkUjh2RVlR?oc=5",
-   "published": "2026-12-27T01:44:32Z",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Keraton & Adat"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "908cf69418"
-  },
-  {
-   "title": "Diamnya Sang Pemimpin: Sains Otak, Silent Assessment Phase, dan Manuver “Jago Kandang” Status Quo",
-   "source": "Laman 2 – Jatengdaily.com",
-   "domain": "jatengdaily.com",
-   "url": "https://jatengdaily.com/2026/diamnya-sang-pemimpin-sains-otak-silent-assessment-phase-dan-manuver-jago-kandang-status-quo/",
-   "published": "2026-12-27T01:36:28Z",
-   "img": "data/img/ddd9f82ff0.jpg",
-   "desc": "Oleh: Dr. dr. Agus Ujianto, M.Si.Med., Sp.B., FISQua Di banyak ruang rapat institusi besar, kita kerap menyaksikan adegan yang berulang: arahan strategis diperdebatkan tanpa ujung oleh barisan yang merasa paling tahu segalanya. Tensi memanas, hingga akhirnya sang pemimpin utama tiba-tiba menghentikan pembicaraan. Ia tidak membalas gebrakan meja. Sebaliknya, ia memilih menepi,...",
-   "src": "https://jatengdaily.com/2026/diamnya-sang-pemimpin-sains-otak-silent-assessment-phase-dan-manuver-jago-kandang-status-quo/",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "ddd9f82ff0",
-   "img0": "https://jatengdaily.com/wp-content/uploads/2026/08/Agus-ujianto.jpg"
-  },
-  {
-   "title": "Mabes Polri Serahkan Villa Mewah di Tebing Uluwatu ke Kejaksaan, Jadi Barbuk Investasi Ilegal NET89",
-   "source": "Koranjuri.com",
-   "domain": "koranjuri.com",
-   "url": "https://koranjuri.com/mabes-polri-serahkan-villa-mewah-di-tebing-uluwatu-ke-kejaksaan-jadi-barbuk-investasi-ilegal-net89/",
-   "published": "2026-12-27T01:35:46Z",
-   "img": "data/img/13ca329f84.jpg",
-   "desc": "KORANJURI.COM - Villa mewah di tepi tebing Uluwatu di Bali menjadi salah satu aset investasi fiktif dalam perkara Robot Trading NET89. Vila yang menghadap ke Sa",
-   "src": "https://koranjuri.com/mabes-polri-serahkan-villa-mewah-di-tebing-uluwatu-ke-kejaksaan-jadi-barbuk-investasi-ilegal-net89/",
-   "cat": "Ekonomi",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "13ca329f84",
-   "img0": "https://koranjuri.com/wp-content/uploads/2026/12/IMG-20261227-WA0006-700x350.jpg"
-  },
-  {
-   "title": "Lapas Wonogiri Terseret Kasus Sabu Solo, Polisi dan BNN Turun Tangan, Siapa Dalangnya?",
-   "source": "Laman 2 » JOGLOSEMAR NEWS",
-   "domain": "joglosemarnews.com",
-   "url": "https://joglosemarnews.com/2026/12/lapas-wonogiri-terseret-kasus-sabu-solo-polisi-dan-bnn-turun-tangan-siapa-dalangnya/",
-   "published": "2026-12-27T01:31:53Z",
-   "img": "data/img/e0f1749134.jpg",
-   "desc": "WONOGIRI, JOGLOSEMARNEWS.COM – Dugaan peredaran narkotika jenis sabu di Kota Solo yang dikendalikan dari dalam Lapas Kelas IIB Wonogiri langsung ditindaklanjuti aparat gabungan. Polisi bersama Badan Narkotika Nasional Kabupaten (BNNK) dan petugas lapas lantas menggelar operasi pemberantasan narkoba. Langkah ini menyusul pengungkapan dua kasus peredaran sabu oleh Satresnarkoba...",
-   "src": "https://joglosemarnews.com/2026/12/lapas-wonogiri-terseret-kasus-sabu-solo-polisi-dan-bnn-turun-tangan-siapa-dalangnya/",
-   "cat": "Kriminal",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Narkoba"
-   ],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "e0f1749134",
-   "img0": "https://joglosemarnews.com/images/2026/12/IMG-20261227-WA0015.webp"
-  },
-  {
-   "title": "Agenda Solo Hari Ini Minggu 27 Desember 2026 : Ada Solo Art Market Hingga Bedoyo Street Food",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdnVDR2pYLUg1UTlKS1ptN2VyZTZhRDRfR1hpZXZLRHNDN3IxcHFsTmdjRndjZTNEVUNSWmNvbkhxd1lNOFZFbWtQeEQxZ2Q5dXN5YkZRbFVkVGgtVlRnR2JyOEI0S3BCY3ByYlBZWk5jTDJjNjhBdlFFUlFrQS1ZYTZGbHJoRGxOekxnZzg5bzBaR1AyM0UwRTgyZ3dSc2t2TmU3SEg0YzZlTDhKd3VqUTVDWWhNa3l3R3B1el9GRWZFbC1KMGlBRVVB?oc=5",
-   "published": "2026-12-27T01:23:07Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "6f4620854f"
-  },
-  {
-   "title": "Pagelaran Midhang Kesenian Kuda Kepang Ismoyo Jati Purworejo Hidupkan Seni di Tengah Efisiensi",
-   "source": "Koranjuri.com",
-   "domain": "koranjuri.com",
-   "url": "https://koranjuri.com/pagelaran-midhang-kesenian-kuda-kepang-ismoyo-jati-purworejo-hidupkan-seni-di-tengah-efisiensi/",
-   "published": "2026-12-27T01:02:20Z",
-   "img": "data/img/110b736c64.jpg",
-   "desc": "KORANJURI.COM - Halaman Kecamatan Purwodadi dipadati warga pada Sabtu malam (26/12/2026) dalam gelaran Pagelaran Midhang Tahun 2026 yang dibawakan Padepokan Sen",
-   "src": "https://koranjuri.com/pagelaran-midhang-kesenian-kuda-kepang-ismoyo-jati-purworejo-hidupkan-seni-di-tengah-efisiensi/",
-   "cat": "Budaya & Wisata",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "110b736c64",
-   "img0": "https://koranjuri.com/wp-content/uploads/2026/12/IMG-20261227-WA0001-700x350.jpg"
-  },
-  {
-   "title": "SBY Sentil Pemburu Kekuasaan: Jangan Akali Konstitusi, Cara Meraih Jabatan Harus Halal",
-   "source": "Laman 2 » JOGLOSEMAR NEWS",
-   "domain": "joglosemarnews.com",
-   "url": "https://joglosemarnews.com/2026/12/sby-sentil-pemburu-kekuasaan-jangan-akali-konstitusi-cara-meraih-jabatan-harus-halal/",
-   "published": "2026-12-27T01:00:34Z",
-   "img": "data/img/09f96b43f0.jpg",
-   "desc": "JAKARTA, JOGLOSEMARNEWS.COM – Perebutan kekuasaan tidak boleh menjadi pembenaran untuk menghalalkan segala cara, apalagi sampai mempermainkan konstitusi. Etika dalam memperoleh jabatan publik harus menjadi prinsip yang tidak bisa ditawar oleh siapa pun yang ingin memimpin bangsa. Pesan tegas itu disampaikan Presiden ke-6 RI, Susilo Bambang Yudhoyono (SBY), saat berbicara...",
-   "src": "https://joglosemarnews.com/2026/12/sby-sentil-pemburu-kekuasaan-jangan-akali-konstitusi-cara-meraih-jabatan-harus-halal/",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "09f96b43f0",
-   "img0": "https://joglosemarnews.com/images/2023/12/SBY.jpeg"
-  },
-  {
-   "title": "Prakiraan Cuaca Jateng Hari Ini: Purwokerto-Sragen Hujan Lebat",
-   "source": "rmol jateng",
-   "domain": "rmoljawatengah.id",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVBQWmVBYlNWdjdjeGxSclp5R2hneDE2MHZ4Tmprem9FSnNIZ016VHc3b21LMWw5U1dLQm9rODg4aldrZUdFNV9lc2dHTEtKYk5vTmNMNnVuLWoyM0lneWFibkJjVmF1WThqd1Q0aEhidjEwMFBDTVJZaWdyUWJhSzIxMUppMU9JcXl6bzFnbzRZX1ZkRlE?oc=5",
-   "published": "2026-12-27T00:23:27Z",
-   "cat": "Bencana & Cuaca",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "0aef1b9363"
-  },
-  {
-   "title": "GT Purwomartani Terpadat di Tol Jogja-Solo, 6.594 Kendaraan Melintas",
-   "source": "Espos.id",
-   "domain": "regional.espos.id",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3gxcUhJVWZzbk9paGtlQUpYSGtjRnZwSlNJeTNITVRHaTVpb09mdVcyNTEtdEdFR19tY2xqT1oyVE1rQnkxSUJINTIycHlJaWY5OEhCNjR3R2lkMEV6UkFUaXBCM1h0SnF0TmdyY0VCNktyaEpZNnJWUUt3ZDQ5d3J1ZXk4bHpvZW4zQVJTa1F4YzZzS2g4NlZ0b3d5MG9jNFHSAacBQVVfeXFMTnJZUlY2a0c3RDFBVU83dHItal90WVhOQkhqTWVyVW9GNzhoZ25sWGxpbEp1RkNPUkpXb3BpZTg3T2MtWUdqbFFURzF3bnNnLWo0NmtRdGlYOHd0UUJPUVJuRC04V0lKYW02Y3V0bFdMY0lIamQ2SGVuVEttSTRWYng4MWk4cEl4WkJILUNZbmxHZFg1ZklVcUtCQ2xadUNtbTdPcV84NUE?oc=5",
-   "published": "2026-12-27T00:19:00Z",
-   "cat": "Lalu Lintas",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "843041c419"
-  },
-  {
-   "title": "Tri Suharyanto Pamerkan Enam Patung Bertema Satwa di Pakuwon Mall Jogja, Ada Kritik Politik Lewat Koalisi Babi",
-   "source": "Laman 2 » JOGLOSEMAR NEWS",
-   "domain": "joglosemarnews.com",
-   "url": "https://joglosemarnews.com/2026/12/tri-suharyanto-pamerkan-enam-patung-bertema-satwa-di-pakuwon-mall-jogja-ada-kritik-politik-lewat-koalisi-babi/",
-   "published": "2026-12-26T23:00:02Z",
-   "img": "data/img/83df9ff4be.jpg",
-   "desc": "YOGYAKARTA, JOGLOSEMARNEWS.COM – Enam karya patung seniman asal Yogyakarta, Tri Suharyanto, tampil dalam ajang Jogja International Art Fair (JIAF) kedua di Pakuwon Mall Jogja, 24–28 Desember 2026. Mengangkat dunia satwa sebagai sumber inspirasi, karya-karya tersebut tidak sekadar menampilkan bentuk artistik, tetapi juga menyampaikan pesan tentang sejarah, kehidupan sosial,...",
-   "src": "https://joglosemarnews.com/2026/12/tri-suharyanto-pamerkan-enam-patung-bertema-satwa-di-pakuwon-mall-jogja-ada-kritik-politik-lewat-koalisi-babi/",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "83df9ff4be",
-   "img0": "https://joglosemarnews.com/images/2026/12/2612-Patung1.jpg"
-  },
-  {
-   "title": "Pemkot Solo Tutup Slamet Riyadi, 13 Panggung Rayakan Tahun Baru",
-   "source": "JournalArta",
-   "domain": "journalarta.com",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRjV0QUhIb1hjd3BVNEU5dFhiOU9RVWdJUnM3OFh2OU5YQU0xWm85VDgxdHQ3Rnd6cDh2eF9DS3pOUFp6enhiZVdiaW5kd2hDMkhqM0FOcUVNNUsxb3V5cWd1cHdOR0pIanZxSXJIdm9yc1AwTG1WNXZGNk5CeUp6LVp4MTZJQ0Z5eGtPU2tSTEg3ZWZMUzJ2Uw?oc=5",
-   "published": "2026-12-26T22:14:00Z",
-   "cat": "Pemkot & Politik",
-   "kec": "Banjarsari",
-   "places": [
-    "Jl. Slamet Riyadi"
-   ],
-   "topics": [
-    "Nataru"
-   ],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "89dc102e37"
-  },
-  {
-   "title": "12 Tempat Makan Enak Dekat Pura Mangkunegaran Solo",
-   "source": "https://www.rakyatpos.id/",
-   "domain": "rakyatpos.id",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMUROUnFLdUN1aDJGMkVFUlF4YmgtUnU1azBsVUVOcDNDc0pHaTNEOHZmYnRhNXA5QVRmSjI3Y0ViRGhRS0hXemwyU2FrNWNBOVZrVDNOdFpJZEJJSmMxeHRUelRBRlZ6LXhVWmp3cjl3NTZfLUNfNld1S0Vpb2RoRTgzY1Q5ZEVtVUVkYnAwSlN2dw?oc=5",
-   "published": "2026-12-26T21:07:01Z",
-   "cat": "Budaya & Wisata",
-   "kec": "Banjarsari",
-   "places": [
-    "Mangkunegaran"
-   ],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "8fcb7b929f"
-  },
-  {
-   "title": "Dua Supra X 125 Tabrakan di Karangmojo, Pelajar 19 Tahun Patah Tulang, Petani Cedera Kepala",
-   "source": "Laman 2 » JOGLOSEMAR NEWS",
-   "domain": "joglosemarnews.com",
-   "url": "https://joglosemarnews.com/2026/12/dua-supra-x-125-tabrakan-di-karangmojo-pelajar-19-tahun-patah-tulang-petani-cedera-kepala/",
-   "published": "2026-12-26T20:00:23Z",
-   "img": "data/img/a6ac43cc79.jpg",
-   "desc": "GUNUNGKIDUL, JOGLOSEMARNEWS.COM – Manuver mendahului kendaraan di jalan lurus berujung kecelakaan lalu lintas di Jalan Wonosari-Karangmojo, tepatnya di Dusun Ngipak, Kalurahan Ngipak, Kapanewon Karangmojo, Gunungkidul, Jumat (25/12/2026) pagi. Dua sepeda motor Honda Supra X 125 yang melaju dari arah berlawanan bertabrakan setelah salah satu pengendara berusaha menyalip...",
-   "src": "https://joglosemarnews.com/2026/12/dua-supra-x-125-tabrakan-di-karangmojo-pelajar-19-tahun-patah-tulang-petani-cedera-kepala/",
-   "cat": "Pendidikan",
-   "kec": "",
-   "places": [],
-   "topics": [
-    "Kecelakaan"
-   ],
-   "scope": "raya",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "a6ac43cc79",
-   "img0": "https://joglosemarnews.com/images/2025/08/1808-Ilustrasi-tabrakan-adu-banteng.jpeg"
-  },
-  {
-   "title": "Gubernur Ahmad Luhtfi - Tribun Solo",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tdkdaSEpId25LekFiVkZOaURXMDQyaWY2dmFHRHEtaUtYdk55d2RrM0VCSHV0WjZiSUJGbzBkOHdsNzRxTFdLSXYybWw1Z3hvTHM4UkJzSWF6eVZyUDBJZmtjdw?oc=5",
-   "published": "2026-12-26T19:16:33Z",
-   "cat": "Pemkot & Politik",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "289e3d7389"
-  },
-  {
-   "title": "Mahasiswa UNISRI Magang di BPKAD Kota Surakarta",
-   "source": "Kompasiana.com",
-   "domain": "kompasiana.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlRfZk5ESWR3R1U3d3BjVnBIYUFKeWRPQmpBczgxdjhmcFdoelBvdVRjWmJxamZCVUFabEpaLUoyTzlxYWR2ZEhPdHVSeU0wWlJ1REphaTk4b3M1dDg0SDBrLTRxNzFzaXVqMkJGXzU3VEZzWGZKcTZ6NUFwbUZKMlZwNE56NllaaGpScFlQXzVobUUzZnAzSDR6M3kzRFp6dTBpbEdGeHZPd2s1ZWIxUXdrcUMzSUZ3?oc=5",
-   "published": "2026-12-26T18:10:08Z",
-   "cat": "Pendidikan",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "63f9a4517d"
-  },
-  {
-   "title": "TKII Al Abidin Boyolali - Tribun Solo",
-   "source": "Tribunsolo.com",
-   "domain": "solo.tribunnews.com",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ibDBkQ19mMkNuaV9jUjZzN1REVlJ5Q2dZOC0wSHZacGF6Q2lvRjViekJQXy1rMXp2Vkh6Z0RIeWdJN2FDSFBnb21DLVo4bzhuYlRCVEd5alhJcVQ3bnYyck82emUxUQ?oc=5",
-   "published": "2026-12-26T17:51:43Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": true,
-   "also": [],
-   "hot": 1,
-   "id": "36ebb586e9"
-  },
-  {
-   "title": "Mengasah Kompetensi Manajemen SDM di Balik Dinamika Gudang BBW Store Solo",
-   "source": "Kompasiana.com",
-   "domain": "kompasiana.com",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNnR1aFhZd2tIQmZLM3p5OUU1eFZDcFlCNWtXcTNROS1iWXI1UVJGMzdGZ2EyWGU2MGtzNGdKV1dDMVRuZDdEOTNiMENpdW9BdktKTk1HZEEyMzduTFhadXpZYURUMHFEQ3JuVXhXYkR0OFVEY3J4ZURjeFpHSUlJcU9nb2E2ZHd5UVZuQVA4MFJ3blVaTTh4cGVYdXVaRjNHQnZDYlNlZUlwbnl6SGZHZHRJbkh6WHB4bmJkSk9QbWRiYWxzZ2FSQjBtbDhZRHYzVFVxZFMtbw?oc=5",
-   "published": "2026-12-26T17:14:55Z",
-   "cat": "Umum",
-   "kec": "",
-   "places": [],
-   "topics": [],
-   "scope": "kota",
-   "strict": false,
-   "also": [],
-   "hot": 1,
-   "id": "0e672ecb75"
   }
  ]
 }
